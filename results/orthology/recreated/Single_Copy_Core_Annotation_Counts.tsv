@@ -1,0 +1,358 @@
+Orthogroup	Protein_Annotation	Number_of_Proteins	Annotation_Flag
+OG0000292	DMT family transporter	11	Annotated
+OG0000292	eamA-like transporter family protein	5	Annotated
+OG0000292	membrane protein	2	Annotated
+OG0000292	putative membrane protein	2	Annotated
+OG0000301	Npt1/Npt2 family nucleotide transporter	10	Annotated
+OG0000301	ADP/ATP carrier family protein	5	Annotated
+OG0000301	ATP/ADP translocase	2	Annotated
+OG0000301	TLC ATP/ADP transporter family protein	2	Annotated
+OG0000301	NTP/NDP exchange transporter	1	Annotated
+OG0000302	5-aminolevulinate synthase	13	Annotated
+OG0000302	5-aminolevulinic acid synthase	7	Annotated
+OG0000303	type IV secretion system protein	8	Annotated
+OG0000303	trbL/VirB6 plasmid conjugal transfer family protein	7	Annotated
+OG0000303	type VI secretion protein	3	Annotated
+OG0000303	TrbL/VirB6 family protein	2	Annotated
+OG0000306	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG	13	Annotated
+OG0000306	tRNA uridine 5-carboxymethylaminomethyl modification enzyme GidA	7	Annotated
+OG0000307	dTMP kinase	11	Annotated
+OG0000307	thymidylate kinase	9	Annotated
+OG0000308	cell division protein ZapE	13	Annotated
+OG0000308	ATPase associated with various cellular activities family protein	3	Annotated
+OG0000308	bacterial dnaA family protein	3	Annotated
+OG0000308	archaeal ATPase family protein	1	Annotated
+OG0000309	uroporphyrinogen-III synthase	3	Annotated
+OG0000309	Uncharacterised protein	2	Annotated
+OG0000309	hypothetical protein QU601_001117	1	Hypothetical
+OG0000309	hypothetical protein ACA351_04835	1	Hypothetical
+OG0000309	hypothetical protein ACA349_00515	1	Hypothetical
+OG0000309	hypothetical protein ACA347_02930	1	Hypothetical
+OG0000309	hypothetical protein ACA348_12295	1	Hypothetical
+OG0000309	hypothetical protein ACJ0HW_08640	1	Hypothetical
+OG0000309	hypothetical protein OTSKATO_0050	1	Hypothetical
+OG0000309	hypothetical protein OTSGILL_0833	1	Hypothetical
+OG0000309	hypothetical protein OTSTA763_0644	1	Hypothetical
+OG0000309	hypothetical protein OTSUT76_0730	1	Hypothetical
+OG0000309	hypothetical protein OTSTA716_0561	1	Hypothetical
+OG0000309	hypothetical protein OTSSIDO_0440	1	Hypothetical
+OG0000309	hypothetical protein OTUT144_0014	1	Hypothetical
+OG0000309	hypothetical protein F0363_00300	1	Hypothetical
+OG0000309	hypothetical protein QU600_001068	1	Hypothetical
+OG0000310	ribosome biogenesis GTPase Der	13	Annotated
+OG0000310	ribosome-associated GTPase EngA	7	Annotated
+OG0000311	DNA polymerase I	19	Annotated
+OG0000311	5'-3' exonuclease, C-terminal SAM fold family protein	1	Annotated
+OG0000320	peptide chain release factor N(5)-glutamine methyltransferase	11	Annotated
+OG0000320	protein-(glutamine-N5) methyltransferase, release factor-specific	7	Annotated
+OG0000320	bifunctional methyltransferase domain protein	1	Annotated
+OG0000320	putative protoporphyrinogen oxidase	1	Annotated
+OG0000321	tRNA pseudouridine(38-40) synthase TruA	13	Annotated
+OG0000321	tRNA pseudouridine(38-40) synthase	7	Annotated
+OG0000322	50S ribosomal protein L13	13	Annotated
+OG0000322	ribosomal protein L13	7	Annotated
+OG0000323	30S ribosomal protein S9	13	Annotated
+OG0000323	ribosomal S9/S16 family protein	7	Annotated
+OG0000324	Uncharacterised protein	2	Annotated
+OG0000324	hypothetical protein QU601_001343	1	Hypothetical
+OG0000324	hypothetical protein ACA351_05680	1	Hypothetical
+OG0000324	hypothetical protein ACA349_12745	1	Hypothetical
+OG0000324	hypothetical protein ACA347_03275	1	Hypothetical
+OG0000324	hypothetical protein ACA350_07930	1	Hypothetical
+OG0000324	hypothetical protein ACA348_01440	1	Hypothetical
+OG0000324	hypothetical protein ACV3CP_06950	1	Hypothetical
+OG0000324	hypothetical protein ACV3CQ_06985	1	Hypothetical
+OG0000324	hypothetical protein ACJ0HW_09710	1	Hypothetical
+OG0000324	hypothetical protein OTSKATO_1175	1	Hypothetical
+OG0000324	hypothetical protein OTSGILL_1552	1	Hypothetical
+OG0000324	hypothetical protein OTSTA763_0434	1	Hypothetical
+OG0000324	hypothetical protein OTSUT76_1652	1	Hypothetical
+OG0000324	hypothetical protein OTSTA716_0320	1	Hypothetical
+OG0000324	hypothetical protein OTSSIDO_0690	1	Hypothetical
+OG0000324	hypothetical protein OTUT144_0387	1	Hypothetical
+OG0000324	hypothetical protein F0363_01275	1	Hypothetical
+OG0000324	hypothetical protein QU600_000387	1	Hypothetical
+OG0000325	ParA family protein	10	Annotated
+OG0000325	sporulation initiation inhibitor protein soj	5	Annotated
+OG0000325	chromosome partitioning protein ParA	2	Annotated
+OG0000325	cobQ/CobB/MinD/ParA nucleotide binding domain protein	2	Annotated
+OG0000325	AAA family ATPase	1	Annotated
+OG0000326	16S rRNA (guanine(527)-N(7))-methyltransferase RsmG	11	Annotated
+OG0000326	16S rRNA (guanine(527)-N(7))-methyltransferase GidB	7	Annotated
+OG0000326	16S rRNA methyltransferase	2	Annotated
+OG0000327	twin-arginine translocase subunit TatC	13	Annotated
+OG0000327	twin arginine-targeting protein translocase TatC	7	Annotated
+OG0000333	peptidylprolyl isomerase	13	Annotated
+OG0000333	PPIC-type PPIASE domain protein	6	Annotated
+OG0000333	putative peptidylprolyl isomerase domain protein	1	Annotated
+OG0000334	folylpolyglutamate synthase/dihydrofolate synthase family protein	7	Annotated
+OG0000334	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	6	Annotated
+OG0000334	bifunctional FolC family protein	6	Annotated
+OG0000334	folylpolyglutamate synthase domain protein	1	Annotated
+OG0000336	Uncharacterised protein	2	Annotated
+OG0000336	hypothetical protein QU601_001597	1	Hypothetical
+OG0000336	hypothetical protein ACA351_06785	1	Hypothetical
+OG0000336	hypothetical protein ACA349_11670	1	Hypothetical
+OG0000336	hypothetical protein ACA347_04470	1	Hypothetical
+OG0000336	hypothetical protein ACA350_03870	1	Hypothetical
+OG0000336	hypothetical protein ACA348_10365	1	Hypothetical
+OG0000336	hypothetical protein ACV3CP_06705	1	Hypothetical
+OG0000336	hypothetical protein ACV3CQ_06730	1	Hypothetical
+OG0000336	hypothetical protein ACJ0HW_03815	1	Hypothetical
+OG0000336	hypothetical protein OTSKATO_0555	1	Hypothetical
+OG0000336	hypothetical protein OTSGILL_0778	1	Hypothetical
+OG0000336	hypothetical protein OTSTA763_0558	1	Hypothetical
+OG0000336	hypothetical protein OTSUT76_0604	1	Hypothetical
+OG0000336	hypothetical protein OTSTA716_0177	1	Hypothetical
+OG0000336	hypothetical protein OTSSIDO_0635	1	Hypothetical
+OG0000336	hypothetical protein OTUT144_0571	1	Hypothetical
+OG0000336	hypothetical protein F0363_02605	1	Hypothetical
+OG0000336	hypothetical protein QU600_000328	1	Hypothetical
+OG0000337	Uncharacterised protein	2	Annotated
+OG0000337	hypothetical protein QU601_001598	1	Hypothetical
+OG0000337	hypothetical protein ACA351_06790	1	Hypothetical
+OG0000337	hypothetical protein ACA349_11665	1	Hypothetical
+OG0000337	hypothetical protein ACA347_04475	1	Hypothetical
+OG0000337	hypothetical protein ACA350_03865	1	Hypothetical
+OG0000337	hypothetical protein ACA348_10360	1	Hypothetical
+OG0000337	hypothetical protein ACV3CP_06700	1	Hypothetical
+OG0000337	hypothetical protein ACV3CQ_06725	1	Hypothetical
+OG0000337	hypothetical protein ACJ0HW_03820	1	Hypothetical
+OG0000337	hypothetical protein OTSKATO_0554	1	Hypothetical
+OG0000337	hypothetical protein OTSGILL_0777	1	Hypothetical
+OG0000337	hypothetical protein OTSTA763_0559	1	Hypothetical
+OG0000337	hypothetical protein OTSUT76_0603	1	Hypothetical
+OG0000337	hypothetical protein OTSTA716_0178	1	Hypothetical
+OG0000337	hypothetical protein OTSSIDO_0634	1	Hypothetical
+OG0000337	hypothetical protein OTUT144_0570	1	Hypothetical
+OG0000337	hypothetical protein F0363_02610	1	Hypothetical
+OG0000337	hypothetical protein QU600_000327	1	Hypothetical
+OG0000338	alanine--tRNA ligase	19	Annotated
+OG0000338	tRNA synthetases class II family protein	1	Annotated
+OG0000340	DNA repair protein RadA	20	Annotated
+OG0000341	RsmD family RNA methyltransferase	8	Annotated
+OG0000341	RNA methyltransferase, RsmD family	5	Annotated
+OG0000341	16S rRNA (guanine(966)-N(2))-methyltransferase RsmD	2	Annotated
+OG0000341	SAM-dependent methyltransferase	2	Annotated
+OG0000341	D12 class N6 adenine-specific DNA methyltransferase family protein	1	Annotated
+OG0000341	conserved hypothetical 95 family protein	1	Hypothetical
+OG0000341	methyltransferase domain-containing protein	1	Annotated
+OG0000342	3-hydroxyacyl-ACP dehydratase FabZ	10	Annotated
+OG0000342	beta-hydroxyacyl-(acyl-carrier-protein) dehydratase FabZ	4	Annotated
+OG0000342	beta-hydroxyacyl-ACP dehydratase	3	Annotated
+OG0000342	fabA-like domain protein	3	Annotated
+OG0000344	site-specific tyrosine recombinase XerD	13	Annotated
+OG0000344	phage integrase family protein	7	Annotated
+OG0000345	DUF2497 domain-containing protein	11	Annotated
+OG0000345	Uncharacterised protein	2	Annotated
+OG0000345	hypothetical protein OTSKATO_0584	1	Hypothetical
+OG0000345	hypothetical protein OTSGILL_0735	1	Hypothetical
+OG0000345	hypothetical protein OTSTA763_0580	1	Hypothetical
+OG0000345	hypothetical protein OTSUT76_0359	1	Hypothetical
+OG0000345	hypothetical protein OTSTA716_0673	1	Hypothetical
+OG0000345	hypothetical protein OTSSIDO_0164	1	Hypothetical
+OG0000345	hypothetical protein OTUT144_1887	1	Hypothetical
+OG0000346	SsrA-binding protein SmpB	11	Annotated
+OG0000346	ssrA-binding protein	7	Annotated
+OG0000346	SsrA-binding protein	2	Annotated
+OG0000347	lipoyl synthase	19	Annotated
+OG0000347	radical SAM superfamily protein	1	Annotated
+OG0000348	type II toxin-antitoxin system RatA family toxin	11	Annotated
+OG0000348	polyketide cyclase / dehydrase and lipid transport family protein	7	Annotated
+OG0000348	ubiquinone-binding protein	2	Annotated
+OG0000356	HU family DNA-binding protein	11	Annotated
+OG0000356	bacterial DNA-binding family protein	7	Annotated
+OG0000356	DNA-binding protein	2	Annotated
+OG0000357	SurA N-terminal domain-containing protein	10	Annotated
+OG0000357	surA N-terminal domain protein	7	Annotated
+OG0000357	Chaperone SurA	2	Annotated
+OG0000357	hypothetical protein F0363_03725	1	Hypothetical
+OG0000358	RIP metalloprotease RseP	6	Annotated
+OG0000358	M50 family metallopeptidase	5	Annotated
+OG0000358	RIP metalloprotease	5	Annotated
+OG0000358	zinc metalloprotease	2	Annotated
+OG0000358	peptidase M50 family protein	1	Annotated
+OG0000358	site-2 protease family protein	1	Annotated
+OG0000368	ribosome recycling factor	18	Annotated
+OG0000368	ribosome-recycling factor	2	Annotated
+OG0000369	NADH-quinone oxidoreductase subunit NuoG	10	Annotated
+OG0000369	NADH dehydrogenase (quinone), G subunit	7	Annotated
+OG0000369	NADH-quinone oxidoreductase subunit G	3	Annotated
+OG0000380	proline--tRNA ligase	20	Annotated
+OG0000381	Uncharacterised protein	2	Annotated
+OG0000381	hypothetical protein QU601_000136	1	Hypothetical
+OG0000381	hypothetical protein ACA351_02690	1	Hypothetical
+OG0000381	hypothetical protein ACA349_04385	1	Hypothetical
+OG0000381	hypothetical protein ACA347_00285	1	Hypothetical
+OG0000381	hypothetical protein ACA350_00140	1	Hypothetical
+OG0000381	hypothetical protein ACA348_04065	1	Hypothetical
+OG0000381	hypothetical protein ACV3CP_00705	1	Hypothetical
+OG0000381	hypothetical protein ACV3CQ_01095	1	Hypothetical
+OG0000381	hypothetical protein ACJ0HW_06615	1	Hypothetical
+OG0000381	hypothetical protein OTSKATO_0658	1	Hypothetical
+OG0000381	hypothetical protein OTSGILL_1461	1	Hypothetical
+OG0000381	hypothetical protein OTSTA763_0273	1	Hypothetical
+OG0000381	hypothetical protein OTSUT76_0291	1	Hypothetical
+OG0000381	hypothetical protein OTSTA716_0035	1	Hypothetical
+OG0000381	hypothetical protein OTSSIDO_0131	1	Hypothetical
+OG0000381	hypothetical protein OTUT144_0475	1	Hypothetical
+OG0000381	hypothetical protein F0363_05735	1	Hypothetical
+OG0000381	hypothetical protein QU600_001913	1	Hypothetical
+OG0000382	phosphoglycerate kinase	13	Annotated
+OG0000382	phosphoglycerate kinase family protein	7	Annotated
+OG0000383	type I glyceraldehyde-3-phosphate dehydrogenase	13	Annotated
+OG0000383	glyceraldehyde-3-phosphate dehydrogenase, type I	6	Annotated
+OG0000383	glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain protein	1	Annotated
+OG0000384	virB4 protein precursor	11	Annotated
+OG0000384	cagE, TrbE, VirB, component of type IV transporter system family protein	7	Annotated
+OG0000384	VirB4 family type IV secretion/conjugal transfer ATPase	2	Annotated
+OG0000388	glutamine synthetase	11	Annotated
+OG0000388	glutamine synthetase, catalytic domain protein	7	Annotated
+OG0000388	type I glutamate--ammonia ligase	2	Annotated
+OG0000389	peptidoglycan editing factor PgeF	11	Annotated
+OG0000389	multi-copper polyphenol oxidoreductase laccase family protein	7	Annotated
+OG0000389	Laccase domain protein YfiH	2	Annotated
+OG0000390	DsbA family protein	10	Annotated
+OG0000390	DSBA-like thioredoxin domain protein	7	Annotated
+OG0000390	thiol:disulfide interchange protein	2	Annotated
+OG0000390	thioredoxin domain-containing protein	1	Annotated
+OG0000391	ribonuclease HI	11	Annotated
+OG0000391	RNase H family protein	7	Annotated
+OG0000391	ribonuclease H	2	Annotated
+OG0000392	NADH-ubiquinone oxidoreductase subunit NDUFA12 family protein	10	Annotated
+OG0000392	NADH ubiquinone oxidoreductase	2	Annotated
+OG0000392	hypothetical protein OTSKATO_1005	1	Hypothetical
+OG0000392	hypothetical protein OTSGILL_1040	1	Hypothetical
+OG0000392	hypothetical protein OTSTA763_0156	1	Hypothetical
+OG0000392	hypothetical protein OTSUT76_0558	1	Hypothetical
+OG0000392	hypothetical protein OTSTA716_1178	1	Hypothetical
+OG0000392	hypothetical protein OTSSIDO_0140	1	Hypothetical
+OG0000392	hypothetical protein OTUT144_0442	1	Hypothetical
+OG0000392	NADH:ubiquinone oxidoreductase	1	Annotated
+OG0000393	outer membrane lipid asymmetry maintenance protein MlaD	13	Annotated
+OG0000393	mce related family protein	7	Annotated
+OG0000394	excinuclease ABC subunit UvrA	11	Annotated
+OG0000394	excinuclease ABC subunit A	8	Annotated
+OG0000394	ABC transporter family protein	1	Annotated
+OG0000395	RDD family protein	20	Annotated
+OG0000403	Na+/H+ antiporter subunit E	10	Annotated
+OG0000403	na+/H+ ion antiporter subunit	6	Annotated
+OG0000403	sodium:proton antiporter	3	Annotated
+OG0000403	putative membrane protein	1	Annotated
+OG0000404	CDP-alcohol phosphatidyltransferase family protein	9	Annotated
+OG0000404	phosphatidylcholine/phosphatidylserine synthase	8	Annotated
+OG0000404	CDP-diacylglycerol--serine O-phosphatidyltransferase	2	Annotated
+OG0000404	putative membrane protein	1	Annotated
+OG0000405	phosphatidylserine decarboxylase	13	Annotated
+OG0000405	phosphatidylserine decarboxylase family protein	7	Annotated
+OG0000406	demethoxyubiquinone hydroxylase family protein	11	Annotated
+OG0000406	ubiquinone biosynthesis COQ7 family protein	5	Annotated
+OG0000406	ubiquinone biosynthesis protein UbiB	2	Annotated
+OG0000406	ferritin-like domain protein	2	Annotated
+OG0000407	disulfide bond formation protein B	13	Annotated
+OG0000407	disulfide bond formation DsbB family protein	7	Annotated
+OG0000408	lysine--tRNA ligase	18	Annotated
+OG0000408	tRNA synthetases class I family protein	2	Annotated
+OG0000409	triose-phosphate isomerase	18	Annotated
+OG0000409	triosephosphate isomerase family protein	2	Annotated
+OG0000410	SurA N-terminal domain-containing protein	9	Annotated
+OG0000410	surA N-terminal domain protein	7	Annotated
+OG0000410	peptidylprolyl isomerase	3	Annotated
+OG0000410	peptidyl-prolyl cis-trans isomerase	1	Annotated
+OG0000417	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis GTPase MnmE	13	Annotated
+OG0000417	tRNA modification GTPase TrmE	6	Annotated
+OG0000417	tRNA modification GTPase MnmE domain protein	1	Annotated
+OG0000418	tyrosine recombinase XerC	11	Annotated
+OG0000418	phage integrase family protein	6	Annotated
+OG0000418	recombinase XerC	2	Annotated
+OG0000418	putative tyrosine recombinase xerC 2	1	Annotated
+OG0000419	RNA polymerase-binding protein DksA	20	Annotated
+OG0000420	inorganic diphosphatase	11	Annotated
+OG0000420	inorganic pyrophosphatase	9	Annotated
+OG0000421	DNA polymerase III subunit delta'	13	Annotated
+OG0000421	DNA polymerase III, delta subunit	7	Annotated
+OG0000422	RNA pseudouridylate synthase family protein	7	Annotated
+OG0000422	RluA family pseudouridine synthase	6	Annotated
+OG0000422	pseudouridine synthase	5	Annotated
+OG0000422	ribosomal large subunit pseudouridine synthase	2	Annotated
+OG0000427	transporter associated domain-containing protein	10	Annotated
+OG0000427	hemolysin C	7	Annotated
+OG0000427	magnesium transporter	2	Annotated
+OG0000427	CBS domain-containing protein	1	Annotated
+OG0000428	S9 family peptidase	13	Annotated
+OG0000428	prolyl oligopeptidase family protein	7	Annotated
+OG0000429	30S ribosomal protein S20	13	Annotated
+OG0000429	ribosomal protein S20	7	Annotated
+OG0000430	50S ribosomal protein L17	13	Annotated
+OG0000430	ribosomal protein L17	7	Annotated
+OG0000431	DNA-directed RNA polymerase subunit alpha	13	Annotated
+OG0000431	DNA-directed RNA polymerase, alpha subunit	7	Annotated
+OG0000432	30S ribosomal protein S11	20	Annotated
+OG0000433	30S ribosomal protein S13	19	Annotated
+OG0000433	putative 30S ribosomal protein S13	1	Annotated
+OG0000434	adenylate kinase family protein	15	Annotated
+OG0000434	adenylate kinase	3	Annotated
+OG0000434	nucleoside monophosphate kinase	2	Annotated
+OG0000435	preprotein translocase subunit SecY	13	Annotated
+OG0000435	preprotein translocase, SecY subunit	5	Annotated
+OG0000435	secY translocase family protein	2	Annotated
+OG0000443	histidine phosphotransferase family protein	10	Annotated
+OG0000443	histidine phosphotransferase	3	Annotated
+OG0000443	hypothetical protein OTSKATO_0676	1	Hypothetical
+OG0000443	hypothetical protein OTSGILL_1833	1	Hypothetical
+OG0000443	hypothetical protein OTSTA763_1114	1	Hypothetical
+OG0000443	hypothetical protein OTSUT76_0153	1	Hypothetical
+OG0000443	hypothetical protein OTSTA716_0410	1	Hypothetical
+OG0000443	hypothetical protein OTSSIDO_0320	1	Hypothetical
+OG0000443	hypothetical protein OTUT144_1961	1	Hypothetical
+OG0000445	signal recognition particle protein	19	Annotated
+OG0000445	cobQ/CobB/MinD/ParA nucleotide binding domain protein	1	Annotated
+OG0000446	divalent-cation tolerance protein CutA	13	Annotated
+OG0000446	cutA1 divalent ion tolerance family protein	7	Annotated
+OG0000447	Uncharacterised protein	2	Annotated
+OG0000447	hypothetical protein QU601_000668	1	Hypothetical
+OG0000447	hypothetical protein ACA351_07410	1	Hypothetical
+OG0000447	hypothetical protein ACA349_01500	1	Hypothetical
+OG0000447	hypothetical protein ACA347_04750	1	Hypothetical
+OG0000447	hypothetical protein ACA350_09015	1	Hypothetical
+OG0000447	hypothetical protein ACA348_01805	1	Hypothetical
+OG0000447	hypothetical protein ACV3CP_07420	1	Hypothetical
+OG0000447	hypothetical protein ACV3CQ_07465	1	Hypothetical
+OG0000447	hypothetical protein ACJ0HW_02085	1	Hypothetical
+OG0000447	hypothetical protein OTSKATO_0668	1	Hypothetical
+OG0000447	hypothetical protein OTSGILL_0409	1	Hypothetical
+OG0000447	hypothetical protein OTSTA763_1206	1	Hypothetical
+OG0000447	hypothetical protein OTSUT76_0113	1	Hypothetical
+OG0000447	hypothetical protein OTSTA716_0749	1	Hypothetical
+OG0000447	hypothetical protein OTSSIDO_0505	1	Hypothetical
+OG0000447	hypothetical protein OTUT144_0725	1	Hypothetical
+OG0000447	hypothetical protein F0363_08510	1	Hypothetical
+OG0000447	hypothetical protein QU600_000998	1	Hypothetical
+OG0000448	guanylate kinase	20	Annotated
+OG0000450	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase	11	Annotated
+OG0000450	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase family protein	7	Annotated
+OG0000450	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	2	Annotated
+OG0000451	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase	11	Annotated
+OG0000451	UDP-N-acetylmuramyl-tripeptide synthetase family protein	6	Annotated
+OG0000451	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	2	Annotated
+OG0000451	mur ligase middle domain protein	1	Annotated
+OG0000452	molecular chaperone DnaJ	13	Annotated
+OG0000452	chaperone protein DnaJ	7	Annotated
+OG0000453	glutamate--tRNA ligase	18	Annotated
+OG0000453	glutamate--tRNA ligase 2	2	Annotated
+OG0000454	MFS transporter	12	Annotated
+OG0000454	sugar (and other) transporter family protein	6	Annotated
+OG0000454	putative membrane protein	1	Annotated
+OG0000454	MHS family MFS transporter	1	Annotated
+OG0000459	class II fumarate hydratase	13	Annotated
+OG0000459	fumarate hydratase, class II	6	Annotated
+OG0000459	lyase family protein	1	Annotated
+OG0000462	protein translocase subunit SecF	13	Annotated
+OG0000462	protein-export membrane protein SecF	7	Annotated
+OG0000464	preprotein translocase subunit SecA	13	Annotated
+OG0000464	preprotein translocase, SecA subunit	7	Annotated
+OG0000465	DNA recombination protein RmuC	13	Annotated
+OG0000465	rmuC family protein	7	Annotated
+OG0000467	UbiD family decarboxylase	11	Annotated
+OG0000467	ubiD decarboxylase family protein	7	Annotated
+OG0000467	3-polyprenyl-4-hydroxybenzoate decarboxylase	2	Annotated

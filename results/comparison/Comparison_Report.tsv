@@ -1,0 +1,25 @@
+Reference_Set	Reference_File	Recreated_File	Reference_Records	Recreated_Records	Only_In_Reference	Only_In_Recreated	Differing_Cells	Columns_That_Differ	Status
+historical	results/orthology/historical/Single_Copy_Core_Orthogroup_Master.tsv	results/orthology/recreated/Single_Copy_Core_Orthogroup_Master.tsv	87	87	0	0	0		MATCH
+historical	results/orthology/historical/Single_Copy_Core_Proteins_87_OGs.faa	results/orthology/recreated/Single_Copy_Core_Proteins_87_OGs.faa	1740	1740	0	0	0		MATCH
+historical	results/essentiality/historical/DEG_BLASTP_filtered.tsv	results/essentiality/recreated/DEG_BLASTP_filtered.tsv	13800	13800	0	0	0		MATCH
+historical	results/essentiality/historical/DEG_BLASTP_annotated.tsv	results/essentiality/recreated/DEG_BLASTP_annotated.tsv	13800	13800	0	0	0		MATCH
+historical	results/essentiality/historical/DEG_BLASTP_best_per_query.tsv	results/essentiality/recreated/DEG_BLASTP_best_per_query.tsv	1165	1165	0	0	218	Alignment_Length; COG; Class; DEG_ID; DEG_Length; Evalue; Function; Gene_Name; Identity; Organism; Query_Coverage	DIFFERS
+historical	results/essentiality/historical/DEG_Orthogroup_Essentiality_Summary.tsv	results/essentiality/recreated/DEG_Orthogroup_Essentiality_Summary.tsv	61	61	0	0	15	Average_Coverage; Average_Identity; Best_DEG_ID; Best_Organism	DIFFERS
+historical	results/essentiality/historical/DEG_53_Candidate_Genes.tsv	results/essentiality/recreated/DEG_Candidate_Genes.tsv	53	53	0	0	1	Best_DEG_ID	DIFFERS
+historical	results/essentiality/historical/DEG_53_Candidate_Proteins.faa	results/essentiality/recreated/DEG_Candidate_Proteins.faa	1060	1060	0	0	0		MATCH
+historical	results/human_homology/historical/Human_Homology_Protein_Summary.tsv	results/human_homology/recreated/Human_Homology_Protein_Summary.tsv	1060	1060	53	53	0		DIFFERS
+historical	results/human_homology/historical/Human_Homology_Orthogroup_Summary.tsv	results/human_homology/recreated/Human_Homology_Orthogroup_Summary.tsv	53	53	0	0	63	Best_Evalue; Best_Human_Protein; Best_Percent_Identity; Best_Query_Coverage; Proteins_With_Human_Hits; Strong_Homology_Proteins	DIFFERS
+historical	results/human_homology/historical/Human_No_Qualifying_Hit_Orthogroups.tsv	results/human_homology/recreated/Human_No_Qualifying_Hit_Orthogroups.tsv	32	31	1	0	0		DIFFERS
+historical	results/final_candidates/historical/Step4_candidate_OGs.txt	results/essentiality/recreated/DEG_Candidate_Genes.tsv	53	53	0	0	0		MATCH
+historical	results/final_candidates/historical/Step4_32_No_Human_Hit_OGs.txt	results/human_homology/recreated/Human_No_Qualifying_Hit_Orthogroups.tsv	32	31	1	0	0		DIFFERS
+historical	results/final_candidates/historical/Step4_2_NonHumanHomology_31_OGs.txt	results/final_candidates/recreated/Final_Prioritized_Drug_Target_Candidates.tsv	31	31	0	0	0		MATCH
+historical	results/final_candidates/historical/Step4_2_NonHumanHomology_31_OGs.faa	results/final_candidates/recreated/Final_Prioritized_Candidate_Proteins.faa	620	620	0	0	0		MATCH
+historical	results/final_candidates/historical/Step4_32_No_Human_Hit_Proteins.faa	results/final_candidates/recreated/Final_Prioritized_Candidate_Proteins.faa	640	620	20	0	0		DIFFERS
+previous_recreation	results/essentiality/previous_recreation/DEG_BLASTP_filtered_recreated.tsv	results/essentiality/recreated/DEG_BLASTP_filtered.tsv	13800	13800	0	0	0		MATCH
+previous_recreation	results/essentiality/previous_recreation/DEG_BLASTP_best_per_query_recreated.tsv	results/essentiality/recreated/DEG_BLASTP_best_per_query.tsv	1165	1165	0	0	0		MATCH
+previous_recreation	results/essentiality/previous_recreation/DEG_Orthogroup_Essentiality_Summary_recreated.tsv	results/essentiality/recreated/DEG_Orthogroup_Essentiality_Summary.tsv	61	61	0	0	0		MATCH
+previous_recreation	results/human_homology/previous_recreation/Human_Homology_Protein_Summary_recreated.tsv	results/human_homology/recreated/Human_Homology_Protein_Summary.tsv	1060	1060	0	0	0		MATCH
+previous_recreation	results/human_homology/previous_recreation/Human_Homology_Orthogroup_Summary_recreated.tsv	results/human_homology/recreated/Human_Homology_Orthogroup_Summary.tsv	53	53	0	0	0		MATCH
+previous_recreation	results/human_homology/previous_recreation/Human_No_Qualifying_Hit_Orthogroups_recreated.tsv	results/human_homology/recreated/Human_No_Qualifying_Hit_Orthogroups.tsv	31	31	0	0	0		MATCH
+previous_recreation	results/final_candidates/previous_recreation/Final_Prioritized_Drug_Target_Candidates.tsv	results/final_candidates/recreated/Final_Prioritized_Drug_Target_Candidates.tsv	31	31	0	0	14	Average_Coverage; Average_Identity; Best_DEG_ID; Best_Organism; Proteins_With_Human_Hits	DIFFERS
+previous_recreation	results/final_candidates/previous_recreation/Final_Prioritized_Candidate_Proteins.faa	results/final_candidates/recreated/Final_Prioritized_Candidate_Proteins.faa	620	620	0	0	0		MATCH

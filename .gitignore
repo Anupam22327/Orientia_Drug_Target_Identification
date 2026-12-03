@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+~$*
+# Locally downloaded BLAST databases and new search outputs (large)
+databases/*
+!databases/README.md

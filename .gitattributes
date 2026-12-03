@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Keep research data byte-identical (checksums are verified)
+data/** -text
+results/** -text
+legacy/** -text
+*.xlsx binary

@@ -1,0 +1,21 @@
+File	Strain_Labels_In_Headers	Proteins	Total_Residues	Min_Length	Max_Length	Nonstandard_Residues	MAG_Annotated_Proteins	Proteins_In_Orthogroups	Proteins_Not_In_Orthogroups	SHA256
+10protein.faa	Orientia tsutsugamushi	1627	455724	24	2271	0	0	1572	55	c9593eac470d248e1bffee8e92a86499b3b4237c999fbb4b686135b9668440aa
+11protein.faa	Orientia tsutsugamushi	1764	481447	17	1639	0	0	1733	31	5d15dc5b40f3cddb0f42498c25d9d0ce4d8efd7fefcb1918ea8855ae98194c07
+12protein.faa	Orientia tsutsugamushi	1899	547445	23	1657	0	0	1765	134	108b70406f2314ca2da0b075601f49db642c7d90337bfa79bb28e185d5ffd16d
+13protein.faa	Orientia tsutsugamushi	1848	512519	23	1639	0	0	1797	51	519b223bb596a15b719d1b23262f3ce52d4b8b2e5ed48ca1e4882e60c79609f2
+14protein.faa	Orientia tsutsugamushi	1767	477848	20	2288	0	0	1671	96	311c8855d77100fb123b7d2f43cfca5c026871f0f554b9df473aff195d5b2668
+15protein.faa	Orientia tsutsugamushi	1850	523346	20	2235	0	0	1753	97	6f5124a309277e0265651263ac7968b3ff0aca461ae8d22467696f4aac50799f
+16protein.faa	Orientia tsutsugamushi	1627	437630	19	1641	0	0	1606	21	7af0a3d94c21679645f2e7379975b08080fd6ba3ef97873302848e68ead4bc24
+17protein.faa	Orientia tsutsugamushi	1705	462674	23	1641	0	0	1668	37	210cafacf60e4b7b5814bc3804cc1361b59b5292b0381773947a2f4a9b63f1f6
+18protein.faa	Orientia tsutsugamushi	2436	555075	16	1641	0	2436	2351	85	7dc35dda9395dfeb33974b44094eb2ca59d7ed9c9692bdfd4c446fc2c033df5f
+19protein.faa	Orientia tsutsugamushi	2198	530599	29	1641	0	0	2078	120	a3c4fb0c40c3250bcc2c61e49df8189aaf614ce9fc6a6df4ca711e3f94d88928
+1protein.faa	Orientia tsutsugamushi str. Kato PP	1562	360508	26	1641	0	0	1474	88	b66f8edd21af0f67466fc28ba0ff7154a9f4b971c1323e7363c99ad7b127e050
+20protein.faa	Orientia tsutsugamushi	2212	543376	29	1641	0	0	2153	59	d4abc7e615a615d416ff6acc374d769e01c5d368a6292956d42b9286a6d8c0b3
+2protein.faa	Orientia tsutsugamushi str. Gilliam	2940	472134	25	2080	3	0	2605	335	08efe9e105ce3e6e8e0feb1aa2a5e9b02e8dcaa56e5daec5304cac131c3a531f
+3protein.faa	Orientia tsutsugamushi str. TA763	3000	613640	28	1641	0	0	2870	130	4ca2dc74e6a63593cbd000bcf5473e227a98b0877cfbb8d6df3bd6120c923fde
+4protein.faa	Orientia tsutsugamushi str. UT76	4151	724975	25	1641	0	0	3704	447	52e070c3fbc2c0bdb4cb25a37a7850cec20fc22c38e754b5bc1d7158527bef7e
+5protein.faa	Orientia tsutsugamushi str. TA716	2788	553038	24	2227	0	0	2610	178	12dc08d94912e1e53b1c6b04c306f9eb5f7bcb21f5d96f3225b229be5754da8c
+6protein.faa	Orientia tsutsugamushi str. Sido	917	184160	23	1209	0	0	831	86	8022a36a33ddfedf6d3044b221be0aaf4807eeb68e960b0d9586095437e494e1
+7protein.faa	Orientia tsutsugamushi str. UT144	2173	423885	24	1600	0	0	1980	193	0e7eb108e982a0e6fe47c0952f04c926a82619290053cccf808da14b94ec0587
+8protein.faa	Orientia tsutsugamushi	1326	398166	24	2274	0	0	1294	32	bc84eae7a82cbe0bccb27ded1f37955715052a9c7ca56262b233e072a1a65085
+9protein.faa	Orientia tsutsugamushi	1738	461314	17	1641	0	0	1648	90	a2737ab98719bbabe1358b22b7c3e3094ffb3adb8d24e90be545e29e3403ec50

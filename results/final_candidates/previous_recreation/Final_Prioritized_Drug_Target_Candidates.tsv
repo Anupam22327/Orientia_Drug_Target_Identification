@@ -1,0 +1,32 @@
+Orthogroup	Strains_With_DEG_Hit	Protein_Hits	Average_Identity	Average_Coverage	Best_DEG_ID	Best_Gene_Name	Best_Function	Best_Organism	Proteins_With_Human_Hits	Strong_Homology_Proteins	Human_Homology_Flag	Best_Human_Protein	Best_Human_Description
+OG0000307	20	20	37.4027	93.1	DEG10460250	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264	0	0	NO_STRONG_HIT		
+OG0000310	20	20	40.2571	99	DEG10200205	engA	GTP-binding protein EngA	Caulobacter crescentus	0	0	NO_STRONG_HIT		
+OG0000320	20	20	31.2854	89.65	DEG10410134	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Rhodopseudomonas palustris CGA009	18	0	NO_STRONG_HIT	Q9Y5R4	MTRF1L release factor glutamine methyltransferase OS=Homo sapiens OX=9606 GN=HEMK1 PE=1 SV=1
+OG0000321	20	20	32.3784	97.95	DEG10050599	truA	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20	19	0	NO_STRONG_HIT	A0ACP2DGB2	Pseudouridine synthase like 1 OS=Homo sapiens OX=9606 GN=PUSL1 PE=4 SV=1
+OG0000325	20	20	50.9248	95.85	DEG10280298	-	chromosome segregation ATPase	Sphingomonas wittichii RW1	0	0	NO_STRONG_HIT		
+OG0000326	20	20	32.6726	79	DEG10500213	gidB	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176	0	0	NO_STRONG_HIT		
+OG0000327	20	20	38.756	95.2	DEG10410309	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000340	20	20	42.5576	98	DEG10050571	radA	DNA repair protein RadA	Haemophilus influenzae Rd KW20	0	0	NO_STRONG_HIT		
+OG0000341	20	20	31.172	93.95	DEG10180524	yhhF/rsmD	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I	0	0	NO_STRONG_HIT		
+OG0000342	20	20	41.0743	85.15	DEG10400241	fabZ	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942	0	0	NO_STRONG_HIT		
+OG0000344	20	20	34.4656	95.3	DEG10100295	xerD	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv	0	0	NO_STRONG_HIT		
+OG0000346	20	20	52.4137	98.35	DEG10410283	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000348	20	20	32.3033	95	DEG10360278	-	hypothetical protein	Pseudomonas aeruginosa PAO1	19	0	NO_STRONG_HIT	B8ZZV9	Coenzyme Q-binding protein COQ10 homolog B, mitochondrial OS=Homo sapiens OX=9606 GN=COQ10B PE=3 SV=1
+OG0000358	20	20	32.2215	97.45	DEG10410329	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000368	20	20	48.6325	96.5	DEG10410332	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000394	20	20	50.5335	99.1	DEG10020067	uvrA	exinuclease ABC subunit A	Staphylococcus aureus N315	19	0	NO_STRONG_HIT	A0ACI8UD81	ATP binding cassette subfamily B member 10 OS=Homo sapiens OX=9606 GN=ABCB10 PE=4 SV=1
+OG0000404	20	20	38.3476	94	DEG10410243	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000405	20	20	55.1156	90.9	DEG10410242	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000408	20	20	49.9612	98.95	DEG10410536	lysK	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000418	20	20	37.743	71.1	DEG10440014	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978	0	0	NO_STRONG_HIT		
+OG0000419	20	20	50	90	DEG10440015	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978	0	0	NO_STRONG_HIT		
+OG0000428	20	20	36.2739	70	DEG10270142	ptrBb	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III	19	0	NO_STRONG_HIT	P48147	Prolyl endopeptidase OS=Homo sapiens OX=9606 GN=PREP PE=1 SV=2
+OG0000429	20	20	43.678	97	DEG10200004	rpsT	30S ribosomal protein S20	Caulobacter crescentus	0	0	NO_STRONG_HIT		
+OG0000430	20	20	64.286	87	DEG10460163	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264	19	0	NO_STRONG_HIT	A0ACI8T3R4	Large ribosomal subunit protein bL17m OS=Homo sapiens OX=9606 GN=MRPL17 PE=3 SV=1
+OG0000431	20	20	55.0726	99	DEG10450203	rpoA	DNA-directed RNA polymerase alpha subunit	NC_003062	0	0	NO_STRONG_HIT		
+OG0000435	20	20	51.2371	99.05	DEG10410389	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009	0	0	NO_STRONG_HIT		
+OG0000450	20	20	31.5557	95.45	DEG10450241	murF	UDP-MurNAc-pentapeptide synthetase	NC_003062	0	0	NO_STRONG_HIT		
+OG0000451	20	20	33.8629	93.65	DEG10460380	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264	0	0	NO_STRONG_HIT		
+OG0000462	20	20	37.8578	98	DEG10200291	-	protein translocase subunit SecF	Caulobacter crescentus	0	0	NO_STRONG_HIT		
+OG0000464	20	20	49.2486	98.95	DEG10200375	-	preprotein translocase subunit SecA	Caulobacter crescentus	0	0	NO_STRONG_HIT		
+OG0000467	20	20	53.0787	98.9	DEG10360315	-	hypothetical protein	Pseudomonas aeruginosa PAO1	0	0	NO_STRONG_HIT		

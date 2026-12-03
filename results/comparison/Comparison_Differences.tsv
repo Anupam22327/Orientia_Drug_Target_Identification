@@ -1,0 +1,440 @@
+Reference_Set	Reference_File	Key	Column	Reference_Value	Recreated_Value
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	Evalue	3.50e-139	2.07e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|10protein.faa|XAF74560.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	Evalue	3.07e-139	2.18e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|11protein.faa|XEO01683.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	Evalue	3.07e-139	2.18e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|13protein.faa|XEO06723.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	Evalue	2.05e-138	1.02e-138
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|18protein.faa|MIL4502544.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	Evalue	3.50e-139	2.07e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|8protein.faa|QES96460.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	Evalue	3.25e-139	2.36e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|9protein.faa|XAF71923.1	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	DEG_ID	DEG10200168	DEG10280418
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	Identity	46.135	46.898
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	Alignment_Length	401	403
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	DEG_Length	408	404
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	Evalue	4.55e-139	2.14e-139
+historical	DEG_BLASTP_best_per_query.tsv	OG0000302|Kato	Organism	Caulobacter crescentus	Sphingomonas wittichii RW1
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	DEG_ID	DEG10050563	DEG10180206
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Identity	30.357	30.350
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Alignment_Length	280	257
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	DEG_Length	292	277
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Query_Coverage	94	89
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Evalue	3.57e-35	3.17e-35
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Gene_Name	hemK	hemK/prmC
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Function	HemK	Protein methyltranferase hemK (EC 2.1.1.-)
+historical	DEG_BLASTP_best_per_query.tsv	OG0000320|Gilliam|KJV52386.1	Organism	Haemophilus influenzae Rd KW20	Escherichia coli MG1655 I
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	DEG_ID	DEG10020299	DEG10500213
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Identity	32.099	35.079
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Alignment_Length	162	191
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	DEG_Length	239	188
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Query_Coverage	77	94
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Evalue	4.07e-17	1.69e-17
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	COG	COG0357M	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Class	General function prediction only (R)	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Function	Glucose inhibited division protein B	methyltransferase GidB
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|16protein.faa|MHV9375990.1	Organism	Staphylococcus aureus N315	Campylobacter jejuni subsp. jejuni 81-176
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	DEG_ID	DEG10020299	DEG10500213
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Identity	32.099	35.079
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Alignment_Length	162	191
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	DEG_Length	239	188
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Query_Coverage	77	94
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Evalue	4.07e-17	1.69e-17
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	COG	COG0357M	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Class	General function prediction only (R)	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Function	Glucose inhibited division protein B	methyltransferase GidB
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|17protein.faa|MHV9404379.1	Organism	Staphylococcus aureus N315	Campylobacter jejuni subsp. jejuni 81-176
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	DEG_ID	DEG10020299	DEG10500213
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Identity	32.298	35.079
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Alignment_Length	161	191
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	DEG_Length	239	188
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Query_Coverage	76	94
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Evalue	4.42e-17	1.70e-17
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	COG	COG0357M	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Class	General function prediction only (R)	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Function	Glucose inhibited division protein B	methyltransferase GidB
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|8protein.faa|QES95713.1	Organism	Staphylococcus aureus N315	Campylobacter jejuni subsp. jejuni 81-176
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	DEG_ID	DEG10020299	DEG10500213
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Identity	32.099	35.079
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Alignment_Length	162	191
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	DEG_Length	239	188
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Query_Coverage	77	94
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Evalue	4.07e-17	1.69e-17
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	COG	COG0357M	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Class	General function prediction only (R)	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Function	Glucose inhibited division protein B	methyltransferase GidB
+historical	DEG_BLASTP_best_per_query.tsv	OG0000326|Kato	Organism	Staphylococcus aureus N315	Campylobacter jejuni subsp. jejuni 81-176
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	DEG_ID	DEG10200253	DEG10400241
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	Identity	42.958	39.161
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	Alignment_Length	142	143
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	DEG_Length	159	155
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	Evalue	2.21e-38	1.30e-38
+historical	DEG_BLASTP_best_per_query.tsv	OG0000342|Sido|KJW05143.1	Organism	Caulobacter crescentus	Synechococcus elongatus PCC 7942
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	DEG_ID	DEG10410174	DEG10460126
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	Identity	44.308	45.231
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	Evalue	9.11e-100	8.82e-100
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	COG	COG0057	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	Function	glyceraldehyde-3-phosphate dehydrogenase	type I glyceraldehyde-3-phosphate dehydrogenase
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|15protein.faa|XEO10117.1	Organism	Rhodopseudomonas palustris CGA009	Brevundimonas subvibrioides ATCC 15264
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	DEG_ID	DEG10020194	DEG10460126
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Identity	46.341	45.538
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Alignment_Length	328	325
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	DEG_Length	341	335
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Evalue	3.13e-100	2.58e-100
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Gene_Name	gapB	gapA
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	COG	COG0057G	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Class	Carbohydrate transport and metabolism (G)	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Function	Glyceraldehyde-3-phosphate dehydrogenase 2	type I glyceraldehyde-3-phosphate dehydrogenase
+historical	DEG_BLASTP_best_per_query.tsv	OG0000383|18protein.faa|MIL4503348.1	Organism	Staphylococcus aureus N315	Brevundimonas subvibrioides ATCC 15264
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|10protein.faa|XAF74647.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Query_Coverage	89	92
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Evalue	7.88e-58	3.45e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|11protein.faa|XEO01616.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|12protein.faa|XEO04261.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Query_Coverage	89	92
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Evalue	7.88e-58	3.45e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|13protein.faa|XEO06576.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|14protein.faa|XEO07332.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|15protein.faa|XEO09795.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|16protein.faa|MHV9375657.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|17protein.faa|MHV9404010.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|18protein.faa|MIL4502663.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|19protein.faa|SPM45068.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|Kato	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|TA716|KJV76505.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	DEG_ID	DEG10410366	DEG10450097
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Identity	43.085	41.753
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Alignment_Length	188	194
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Query_Coverage	85	88
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Evalue	1.09e-57	5.36e-58
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Gene_Name	-	gmk
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	COG	COG0194	-
+historical	DEG_BLASTP_best_per_query.tsv	OG0000448|UT76|KJV97320.1	Organism	Rhodopseudomonas palustris CGA009	NC_003062
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000448	Average_Identity	42.6445	41.7787
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000448	Average_Coverage	86.45	88.4
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000342	Average_Identity	41.0743	40.8845
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000342	Average_Coverage	85.15	85.3
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000334	Average_Coverage	96.4211	96.42
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000326	Average_Identity	32.6726	33.2587
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000326	Average_Coverage	79	82.45
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000404	Best_DEG_ID	DEG10410243	DEG10280061
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000404	Best_Organism	Rhodopseudomonas palustris CGA009	Sphingomonas wittichii RW1
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000383	Average_Identity	45.7698	45.7758
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000417	Average_Coverage	98.8947	98.89
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000320	Average_Identity	31.2854	31.285
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000320	Average_Coverage	89.65	89.4
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000311	Average_Coverage	96.9474	96.95
+historical	DEG_Orthogroup_Essentiality_Summary.tsv	OG0000302	Average_Identity	46.6748	46.9418
+historical	DEG_53_Candidate_Genes.tsv	OG0000404	Best_DEG_ID	DEG10410243	DEG10280061
+historical	Human_Homology_Protein_Summary.tsv	OG0000302|Kato PP|KJV56844.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000306|Kato PP|KJV57035.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000307|Kato PP|KJV57037.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000310|Kato PP|KJV57056.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000320|Kato PP|KJV53928.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000321|Kato PP|KJV53929.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000322|Kato PP|KJV53925.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000323|Kato PP|KJV53924.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000325|Kato PP|KJV54634.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000326|Kato PP|KJV54635.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000327|Kato PP|KJV54632.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000338|Kato PP|KJV55766.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000340|Kato PP|KJV55703.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000341|Kato PP|KJV55689.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000342|Kato PP|KJV55704.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000344|Kato PP|KJV55688.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000346|Kato PP|KJV55690.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000347|Kato PP|KJV55697.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000348|Kato PP|KJV55687.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000358|Kato PP|KJV56233.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000368|Kato PP|KJV56723.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000369|Kato PP|KJV56712.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000380|Kato PP|KJV55480.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000382|Kato PP|KJV55482.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000383|Kato PP|KJV55486.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000391|Kato PP|KJV54590.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000392|Kato PP|KJV54598.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000394|Kato PP|KJV53626.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000404|Kato PP|KJV56079.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000405|Kato PP|KJV56069.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000406|Kato PP|KJV56083.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000408|Kato PP|KJV50627.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000409|Kato PP|KJV53447.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000418|Kato PP|KJV56326.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000419|Kato PP|KJV56344.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000420|Kato PP|KJV56327.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000428|Kato PP|KJV56861.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000429|Kato PP|KJV56842.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000430|Kato PP|KJV56863.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000431|Kato PP|KJV56846.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000432|Kato PP|KJV56865.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000434|Kato PP|KJV56856.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000435|Kato PP|KJV56828.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000445|Kato PP|KJV55420.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000448|Kato PP|KJV55426.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000450|Kato PP|KJV56329.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000451|Kato PP|KJV56322.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000452|Kato PP|KJV56313.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000453|Kato PP|KJV56414.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000459|Kato PP|KJV55415.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000462|Kato PP|KJV54631.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000464|Kato PP|KJV55753.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000467|Kato PP|KJV56701.1	ONLY_IN_REFERENCE		
+historical	Human_Homology_Protein_Summary.tsv	OG0000302|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000306|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000307|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000310|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000320|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000321|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000322|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000323|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000325|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000326|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000327|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000338|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000340|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000341|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000342|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000344|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000346|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000347|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000348|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000358|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000368|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000369|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000380|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000382|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000383|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000391|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000392|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000394|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000404|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000405|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000406|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000408|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000409|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000418|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000419|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000420|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000428|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000429|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000430|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000431|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000432|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000434|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000435|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000445|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000448|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000450|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000451|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000452|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000453|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000459|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000462|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000464|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Protein_Summary.tsv	OG0000467|Kato	ONLY_IN_RECREATED		
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000394	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000338	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000338	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000369	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000369	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000306	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000306	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000459	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000459	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000380	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000380	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000380	Best_Percent_Identity	34.524	34.286
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000380	Best_Evalue	8.67e-78	6.71e-78
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000445	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000445	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000347	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000347	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000302	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000302	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000452	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000452	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000453	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000453	Best_Percent_Identity	28.221	28.041
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000453	Best_Evalue	1.02e-48	9.62e-49
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000382	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000382	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000428	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000383	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000383	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000383	Best_Evalue	3.78e-71	3.32e-71
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000420	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000420	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000420	Best_Evalue	2.22e-10	2.07e-10
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000322	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000322	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000322	Best_Evalue	1.13e-20	1.09e-20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000448	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000448	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000430	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000391	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000391	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000323	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000323	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Best_Human_Protein	A0ACI8SRK0	A0ACI8SRJ2
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Best_Percent_Identity	36.364	35.897
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Best_Query_Coverage	87	93
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000432	Best_Evalue	2.76e-15	2.10e-15
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000409	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000409	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000320	Proteins_With_Human_Hits	18	19
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000320	Best_Percent_Identity	25.287	26.054
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000320	Best_Evalue	1.06e-17	9.16e-18
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000321	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000434	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000434	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000406	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000406	Strong_Homology_Proteins	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000348	Proteins_With_Human_Hits	19	20
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000392	Proteins_With_Human_Hits	6	7
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000392	Best_Percent_Identity	34.409	33.333
+historical	Human_Homology_Orthogroup_Summary.tsv	OG0000392	Best_Evalue	6.43e-06	4.76e-06
+historical	Human_No_Qualifying_Hit_Orthogroups.tsv	OG0000453	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_OGs.txt	OG0000453	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|10protein.faa|XAF74717.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|11protein.faa|XEO03122.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|12protein.faa|XEO05027.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|13protein.faa|XEO06866.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|14protein.faa|XEO08566.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|15protein.faa|XEO10422.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|16protein.faa|MHV9375703.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|17protein.faa|MHV9404056.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|18protein.faa|MIL4502738.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|19protein.faa|SPM44830.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|20protein.faa|SPP24915.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|8protein.faa|QES96580.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|9protein.faa|XAF73381.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|Gilliam|KJV52166.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|Kato PP|KJV56414.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|Sido|KJW04811.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|TA716|KJV76981.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|TA763|KJV75403.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|UT144|KJW06356.1	ONLY_IN_REFERENCE		
+historical	Step4_32_No_Human_Hit_Proteins.faa	OG0000453|UT76|KJV96942.1	ONLY_IN_REFERENCE		
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000320	Average_Identity	31.2854	31.285
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000320	Average_Coverage	89.65	89.4
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000320	Proteins_With_Human_Hits	18	19
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000321	Proteins_With_Human_Hits	19	20
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000326	Average_Identity	32.6726	33.2587
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000326	Average_Coverage	79	82.45
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000342	Average_Identity	41.0743	40.8845
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000342	Average_Coverage	85.15	85.3
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000348	Proteins_With_Human_Hits	19	20
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000394	Proteins_With_Human_Hits	19	20
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000404	Best_DEG_ID	DEG10410243	DEG10280061
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000404	Best_Organism	Rhodopseudomonas palustris CGA009	Sphingomonas wittichii RW1
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000428	Proteins_With_Human_Hits	19	20
+previous_recreation	Final_Prioritized_Drug_Target_Candidates.tsv	OG0000430	Proteins_With_Human_Hits	19	20

@@ -1,0 +1,1166 @@
+Orientia_Protein	DEG_ID	Identity	Alignment_Length	Query_Length	DEG_Length	Query_Coverage	Evalue	Bit_Score	Gene_Name	COG	Class	Function	Organism
+OG0000302|10protein.faa|XAF74560.1	DEG10200168	46.135	401	403	408	99	3.50e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|11protein.faa|XEO01683.1	DEG10200168	46.135	401	403	408	99	3.07e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|12protein.faa|XEO03697.1	DEG10280418	47.395	403	403	404	99	3.24e-140	404	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|13protein.faa|XEO06723.1	DEG10200168	46.135	401	403	408	99	3.07e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|14protein.faa|XEO07405.1	DEG10280418	46.898	403	403	404	99	3.93e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|15protein.faa|XEO09120.1	DEG10280418	46.898	403	403	404	99	1.27e-139	403	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|16protein.faa|MHV9375462.1	DEG10280418	46.898	403	403	404	99	4.89e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|17protein.faa|MHV9403772.1	DEG10280418	46.898	403	403	404	99	4.89e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|18protein.faa|MIL4502544.1	DEG10200168	46.135	401	403	408	99	2.05e-138	400	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|19protein.faa|SPM46294.1	DEG10280418	47.146	403	403	404	99	2.10e-140	405	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|20protein.faa|SPP25227.1	DEG10200168	45.885	401	403	408	99	2.69e-138	400	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|8protein.faa|QES96460.1	DEG10200168	46.135	401	403	408	99	3.50e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|9protein.faa|XAF71923.1	DEG10200168	46.135	401	403	408	99	3.25e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|Gilliam|KJV51625.1	DEG10200168	46.135	401	403	408	99	5.78e-139	401	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|Kato	DEG10200168	46.135	401	403	408	99	4.55e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|Sido|KJV99985.1	DEG10280418	50.000	284	282	404	99	3.83e-99	295	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|TA716|KJV77668.1	DEG10280418	47.146	403	403	404	99	6.96e-140	404	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|TA763|KJV76013.1	DEG10200168	45.885	401	403	408	99	2.69e-138	400	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000302|UT144|KJW07785.1	DEG10280418	46.898	403	403	404	99	4.63e-139	402	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000302|UT76|KJV97395.1	DEG10200168	46.468	269	273	408	99	1.78e-97	290	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+OG0000306|10protein.faa|XAF73454.1	DEG10120264	50.081	619	622	627	98	0.0	554	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|11protein.faa|XEO02914.1	DEG10120264	49.919	619	622	627	98	0.0	557	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|12protein.faa|XEO04145.1	DEG10120264	50.242	619	622	627	98	0.0	558	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|13protein.faa|XEO06319.1	DEG10120264	49.919	619	622	627	98	0.0	557	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|14protein.faa|XEO06913.1	DEG10120264	49.758	619	622	627	98	0.0	555	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|15protein.faa|XEO09541.1	DEG10120264	50.242	619	622	627	98	0.0	555	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|16protein.faa|MHV9375865.1	DEG10120264	50.727	619	622	627	98	0.0	558	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|17protein.faa|MHV9404257.1	DEG10120264	50.727	619	622	627	98	0.0	558	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|18protein.faa|MIL4503636.1	DEG10120264	49.919	619	622	627	98	0.0	548	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|19protein.faa|SPM46019.1	DEG10120264	49.758	619	622	627	98	0.0	555	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|20protein.faa|SPP24034.1	DEG10120264	50.565	619	622	627	98	0.0	560	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|8protein.faa|QES95578.1	DEG10120264	50.081	619	622	627	98	0.0	554	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|9protein.faa|XAF73305.1	DEG10120264	50.081	619	622	627	98	0.0	553	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|Gilliam|KJV53327.1	DEG10120264	49.438	623	622	627	98	0.0	552	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|Kato	DEG10120264	49.111	619	622	627	98	0.0	553	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|Sido|KJW03685.1	DEG10120264	49.057	530	530	627	98	2.02e-150	444	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|TA716|KJV76858.1	DEG10120264	50.081	619	622	627	98	0.0	557	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|TA763|KJV75218.1	DEG10120264	50.565	619	622	627	98	0.0	560	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|UT144|KJW07919.1	DEG10120264	49.758	619	622	627	98	0.0	555	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000306|UT76|KJV93183.1	DEG10120264	49.919	619	622	627	98	0.0	548	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+OG0000307|10protein.faa|XAF73455.1	DEG10460250	37.561	205	217	208	93	3.17e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|11protein.faa|XEO02913.1	DEG10460250	37.198	207	217	208	94	1.62e-44	146	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|12protein.faa|XEO04144.1	DEG10460250	37.561	205	217	208	93	1.01e-43	144	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|13protein.faa|XEO06320.1	DEG10460250	37.198	207	217	208	94	1.62e-44	146	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|14protein.faa|XEO06912.1	DEG10460250	37.561	205	217	208	93	4.99e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|15protein.faa|XEO09542.1	DEG10460250	37.561	205	217	208	93	1.09e-44	147	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|16protein.faa|MHV9375864.1	DEG10460250	37.073	205	217	208	93	2.06e-43	144	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|17protein.faa|MHV9404256.1	DEG10460250	37.073	205	217	208	93	2.06e-43	144	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|18protein.faa|MIL4503637.1	DEG10460250	37.561	205	217	208	93	1.57e-44	146	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|19protein.faa|SPM46020.1	DEG10460250	37.073	205	217	208	93	1.81e-43	144	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|20protein.faa|SPP24035.1	DEG10460250	37.561	205	217	208	93	4.99e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|8protein.faa|QES95579.1	DEG10460250	37.561	205	217	208	93	3.17e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|9protein.faa|XAF73306.1	DEG10460250	37.561	205	217	208	93	3.17e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|Gilliam|KJV53335.1	DEG10460250	37.561	205	217	208	93	4.99e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|Kato	DEG10460250	37.561	205	217	208	93	3.17e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|Sido|KJW03687.1	DEG10460250	37.073	205	217	208	93	8.66e-44	144	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|TA716|KJV76876.1	DEG10460250	37.073	205	217	208	93	7.05e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|TA763|KJV75180.1	DEG10460250	37.561	205	217	208	93	4.99e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|UT144|KJW07920.1	DEG10460250	37.561	205	217	208	93	4.99e-44	145	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000307|UT76|KJV93174.1	DEG10460250	37.561	205	217	208	93	1.57e-44	146	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000310|10protein.faa|XAF73458.1	DEG10200205	40.440	455	454	588	99	1.55e-113	345	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|11protein.faa|XEO02910.1	DEG10200205	40.879	455	454	588	99	4.34e-114	346	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|12protein.faa|XEO04141.1	DEG10200205	40.659	455	454	588	99	2.40e-114	347	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|13protein.faa|XEO06323.1	DEG10200205	40.879	455	454	588	99	4.34e-114	346	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|14protein.faa|XEO06909.1	DEG10200205	39.911	451	454	588	99	4.30e-112	341	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|15protein.faa|XEO09545.1	DEG10200205	40.440	455	454	588	99	6.69e-112	340	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|16protein.faa|MHV9375861.1	DEG10200205	39.911	451	454	588	99	6.69e-112	340	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|17protein.faa|MHV9404253.1	DEG10200205	39.911	451	454	588	99	6.69e-112	340	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|18protein.faa|MIL4503640.1	DEG10200205	39.911	451	454	588	99	1.40e-111	340	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|19protein.faa|SPM46023.1	DEG10200205	40.133	451	454	588	99	2.65e-112	342	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|20protein.faa|SPP24038.1	DEG10200205	40.355	451	454	588	99	3.39e-112	341	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|8protein.faa|QES95582.1	DEG10200205	40.440	455	454	588	99	1.55e-113	345	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|9protein.faa|XAF73309.1	DEG10410374	39.468	451	454	459	99	7.95e-113	338	-	COG1160	-	GTPase Der	Rhodopseudomonas palustris CGA009
+OG0000310|Gilliam|KJV53303.1	DEG10200205	40.576	451	454	588	99	5.94e-113	343	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|Kato	DEG10200205	40.659	455	454	588	99	1.12e-113	345	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|Sido|KJW03690.1	DEG10200205	40.000	455	454	588	99	2.05e-113	344	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|TA716|KJV76871.1	DEG10200205	40.576	451	454	588	99	3.25e-112	341	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|TA763|KJV75182.1	DEG10200205	40.355	451	454	588	99	3.39e-112	341	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|UT144|KJW07923.1	DEG10200205	40.576	451	454	588	99	1.15e-111	340	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+OG0000310|UT76|KJV93202.1	DEG10410374	39.062	384	383	459	99	1.57e-91	281	-	COG1160	-	GTPase Der	Rhodopseudomonas palustris CGA009
+OG0000311|10protein.faa|XAF73459.1	DEG10130376	33.692	929	889	920	98	1.17e-171	521	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|11protein.faa|XEO02909.1	DEG10130376	33.800	929	890	920	98	7.84e-173	524	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|12protein.faa|XEO04140.1	DEG10130376	33.692	929	911	920	96	1.72e-170	518	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|13protein.faa|XEO06324.1	DEG10130376	33.800	929	890	920	98	7.84e-173	524	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|14protein.faa|XEO06908.1	DEG10130376	34.015	929	889	920	98	8.29e-173	524	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|15protein.faa|XEO09546.1	DEG10130376	34.230	929	910	920	96	5.77e-173	525	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|16protein.faa|MHV9375860.1	DEG10130376	33.477	929	889	920	98	3.25e-170	517	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|17protein.faa|MHV9404252.1	DEG10130376	33.656	930	889	920	98	3.86e-170	517	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|18protein.faa|MIL4503641.1	DEG10130376	33.800	929	889	920	98	9.52e-171	518	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|19protein.faa|SPM46024.1	DEG10290388	33.690	935	910	922	97	1.73e-170	518	polA	COG0749L	-	DNA polymerase I PolA	Shewanella oneidensis MR-1
+OG0000311|20protein.faa|SPP24039.1	DEG10130376	33.800	929	910	920	96	5.38e-172	522	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|8protein.faa|QES95583.1	DEG10130376	33.692	929	889	920	98	1.17e-171	521	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|9protein.faa|XAF73310.1	DEG10130376	33.584	929	910	920	96	3.46e-169	515	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|Kato	DEG10130376	33.763	930	910	920	96	1.23e-170	519	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|Sido|KJW03689.1	DEG10290388	34.118	935	910	922	97	6.44e-173	525	polA	COG0749L	-	DNA polymerase I PolA	Shewanella oneidensis MR-1
+OG0000311|TA716|KJV76855.1	DEG10130376	34.017	926	906	920	96	7.22e-173	525	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|TA763|KJV75216.1	DEG10130376	33.800	929	910	920	96	5.38e-172	522	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|UT144|KJW07924.1	DEG10130376	33.800	929	910	920	96	1.49e-170	518	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000311|UT76|KJV93175.1	DEG10130376	34.372	931	910	920	96	2.90e-171	520	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000320|10protein.faa|XAF73627.1	DEG10050563	32.000	250	288	292	84	5.40e-33	121	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|11protein.faa|XEO03012.1	DEG10050563	30.996	271	288	292	91	4.36e-34	124	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|12protein.faa|XEO03979.1	DEG10050563	30.996	271	288	292	91	6.71e-34	124	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|13protein.faa|XEO06362.1	DEG10050563	30.996	271	288	292	91	4.36e-34	124	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|14protein.faa|XEO07178.1	DEG10050563	31.365	271	288	292	91	4.95e-35	127	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|15protein.faa|XEO09744.1	DEG10050563	31.365	271	288	292	91	5.27e-35	127	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|16protein.faa|MHV9375585.1	DEG10050563	32.000	250	288	292	84	6.39e-33	121	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|17protein.faa|MHV9403936.1	DEG10050563	32.000	250	288	292	84	6.39e-33	121	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|18protein.faa|MIL4503791.1	DEG10050563	30.822	292	288	292	98	1.11e-34	125	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|19protein.faa|SPM46405.1	DEG10410134	30.000	270	288	289	93	3.71e-43	148	-	COG2890	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Rhodopseudomonas palustris CGA009
+OG0000320|20protein.faa|SPP23642.1	DEG10050563	32.000	275	288	292	91	1.71e-33	122	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|8protein.faa|QES95703.1	DEG10050563	32.000	250	288	292	84	5.40e-33	121	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|9protein.faa|XAF72803.1	DEG10050563	30.627	271	288	292	91	1.19e-33	123	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|Gilliam|KJV52386.1	DEG10050563	30.357	280	288	292	94	3.57e-35	127	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|Kato	DEG10050563	30.627	271	288	292	91	1.02e-33	123	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|Sido|KJV99949.1	DEG10410134	30.409	171	170	289	97	1.82e-24	95.1	-	COG2890	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Rhodopseudomonas palustris CGA009
+OG0000320|TA716|KJV77308.1	DEG10050563	31.365	271	288	292	91	5.92e-35	126	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|TA763|KJV75470.1	DEG10050563	32.000	275	288	292	91	1.71e-33	122	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+OG0000320|UT144|KJW07557.1	DEG10180206	30.739	257	288	277	89	3.88e-35	127	hemK/prmC	COG2890J	-	Protein methyltranferase hemK (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000320|UT76|KJV85871.1	DEG10180206	33.043	115	151	277	76	7.65e-17	73.9	hemK/prmC	COG2890J	-	Protein methyltranferase hemK (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000321|10protein.faa|XAF73628.1	DEG10050599	32.246	276	283	269	98	3.33e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|11protein.faa|XEO03011.1	DEG10050599	32.364	275	282	269	98	8.01e-41	141	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|12protein.faa|XEO03978.1	DEG10050599	32.364	275	282	269	98	8.01e-41	141	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|13protein.faa|XEO06361.1	DEG10050599	32.364	275	282	269	98	8.01e-41	141	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|14protein.faa|XEO07177.1	DEG10050599	32.609	276	283	269	98	9.58e-42	143	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|15protein.faa|XEO09743.1	DEG10050599	32.364	275	282	269	98	4.01e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|16protein.faa|MHV9375584.1	DEG10050599	32.246	276	283	269	98	2.84e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|17protein.faa|MHV9403935.1	DEG10050599	32.246	276	283	269	98	2.84e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|18protein.faa|MIL4503792.1	DEG10050599	32.246	276	283	269	98	3.52e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|19protein.faa|SPM46406.1	DEG10050599	32.609	276	283	269	98	9.58e-42	143	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|20protein.faa|SPP23641.1	DEG10050599	32.246	276	283	269	98	2.90e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|8protein.faa|QES95704.1	DEG10050599	32.246	276	283	269	98	3.52e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|9protein.faa|XAF72802.1	DEG10050599	32.246	276	283	269	98	2.90e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|Gilliam|KJV52417.1	DEG10050599	32.246	276	283	269	98	2.34e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|Kato	DEG10050599	32.246	276	283	269	98	2.84e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|Sido|KJV99954.1	DEG10050599	33.579	271	278	269	97	2.01e-42	145	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|TA716|KJV77317.1	DEG10050599	32.364	275	282	269	98	4.18e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|TA763|KJV75495.1	DEG10050599	32.246	276	283	269	98	2.90e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|UT144|KJW07558.1	DEG10050599	32.246	276	283	269	98	5.16e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000321|UT76|KJV85862.1	DEG10050599	32.246	276	283	269	98	3.52e-41	142	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+OG0000322|10protein.faa|XAF73629.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|11protein.faa|XEO03010.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|12protein.faa|XEO03977.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|13protein.faa|XEO06360.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|14protein.faa|XEO07176.1	DEG10410299	57.419	155	160	154	97	1.79e-61	186	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|15protein.faa|XEO09742.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|16protein.faa|MHV9375583.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|17protein.faa|MHV9403934.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|18protein.faa|MIL4503793.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|19protein.faa|SPM46407.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|20protein.faa|SPP23640.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|8protein.faa|QES95705.1	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|9protein.faa|XAF72801.1	DEG10410299	56.774	155	160	154	97	2.42e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|Gilliam|KJV52391.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|Kato	DEG10410299	57.419	155	160	154	97	1.60e-62	188	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|Sido|KJV99950.1	DEG10410299	58.993	139	158	154	88	6.52e-57	174	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|TA716|KJV77288.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|TA763|KJV75474.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|UT144|KJW07559.1	DEG10410299	57.419	155	160	154	97	1.63e-61	186	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000322|UT76|KJV85870.1	DEG10410299	57.419	155	160	154	97	5.15e-62	187	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000323|10protein.faa|XAF73630.1	DEG10410300	53.049	164	163	160	100	1.94e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|11protein.faa|XEO03009.1	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|12protein.faa|XEO03976.1	DEG10410300	53.049	164	163	160	100	1.15e-50	158	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|13protein.faa|XEO06359.1	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|14protein.faa|XEO07175.1	DEG10410300	53.659	164	163	160	100	2.05e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|15protein.faa|XEO09741.1	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|16protein.faa|MHV9375582.1	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|17protein.faa|MHV9403933.1	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|18protein.faa|MIL4503794.1	DEG10410300	53.049	164	163	160	100	4.08e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|19protein.faa|SPM46408.1	DEG10410300	53.049	164	163	160	100	1.53e-50	158	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|20protein.faa|SPP23639.1	DEG10410300	53.049	164	163	160	100	3.82e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|8protein.faa|QES95706.1	DEG10410300	53.049	164	163	160	100	1.94e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|9protein.faa|XAF72800.1	DEG10410300	53.049	164	163	160	100	4.51e-50	157	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|Gilliam|KJV52395.1	DEG10410300	53.049	164	163	160	100	3.82e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|Kato	DEG10410300	53.049	164	163	160	100	8.39e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|Sido|KJV99951.1	DEG10410300	53.049	164	163	160	100	3.95e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|TA716|KJV77286.1	DEG10410300	53.049	164	163	160	100	6.11e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|TA763|KJV75504.1	DEG10410300	53.049	164	163	160	100	3.82e-51	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|UT144|KJW07560.1	DEG10410300	53.049	164	163	160	100	2.61e-50	157	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000323|UT76|KJV85872.1	DEG10410300	53.049	164	163	160	100	4.08e-51	159	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000325|10protein.faa|XAF73645.1	DEG10280298	50.980	255	265	259	96	5.28e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|11protein.faa|XEO02933.1	DEG10280298	51.373	255	265	259	96	1.07e-93	275	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|12protein.faa|XEO04104.1	DEG10280298	50.980	255	265	259	96	6.28e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|13protein.faa|XEO06300.1	DEG10280298	51.373	255	265	259	96	1.07e-93	275	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|14protein.faa|XEO08410.1	DEG10280298	51.373	255	265	259	96	8.62e-95	278	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|15protein.faa|XEO09457.1	DEG10280298	50.980	255	265	259	96	3.26e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|16protein.faa|MHV9375991.1	DEG10280298	51.373	255	265	259	96	1.44e-94	278	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|17protein.faa|MHV9404380.1	DEG10280298	51.373	255	265	259	96	1.44e-94	278	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|18protein.faa|MIL4503806.1	DEG10280298	50.588	255	265	259	96	2.43e-93	275	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|19protein.faa|SPM44789.1	DEG10280298	51.373	255	265	259	96	4.68e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|20protein.faa|SPP24852.1	DEG10280298	50.980	255	265	259	96	5.28e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|8protein.faa|QES95712.1	DEG10280298	51.373	255	265	259	96	2.48e-95	280	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|9protein.faa|XAF71766.1	DEG10280298	50.980	255	265	259	96	1.62e-94	277	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|Gilliam|KJV51100.1	DEG10280298	51.373	255	265	259	96	1.18e-94	278	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|Kato	DEG10280298	51.373	255	265	259	96	1.44e-94	278	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|Sido|KJW05803.1	DEG10280298	47.514	181	194	259	93	1.69e-58	183	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|TA716|KJV76916.1	DEG10280298	50.980	255	265	259	96	5.28e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|TA763|KJV74124.1	DEG10280298	50.980	255	265	259	96	5.28e-94	276	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|UT144|KJW07088.1	DEG10280298	50.588	255	265	259	96	1.16e-93	275	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000325|UT76|KJV85796.1	DEG10280298	50.588	255	265	259	96	2.43e-93	275	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000326|10protein.faa|XAF73646.1	DEG10020299	32.298	161	198	239	76	4.11e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|11protein.faa|XEO02932.1	DEG10500213	35.602	191	198	188	94	4.56e-18	77.0	gidB	-	-	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176
+OG0000326|12protein.faa|XEO04103.1	DEG10020299	32.099	162	198	239	77	3.95e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|13protein.faa|XEO06301.1	DEG10500213	35.602	191	198	188	94	4.56e-18	77.0	gidB	-	-	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176
+OG0000326|14protein.faa|XEO08409.1	DEG10020299	32.099	162	198	239	77	3.67e-17	75.9	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|15protein.faa|XEO09458.1	DEG10020299	32.298	161	198	239	76	3.71e-17	75.9	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|16protein.faa|MHV9375990.1	DEG10020299	32.099	162	198	239	77	4.07e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|17protein.faa|MHV9404379.1	DEG10020299	32.099	162	198	239	77	4.07e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|18protein.faa|MIL4503807.1	DEG10020299	32.298	161	198	239	76	5.48e-17	75.1	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|19protein.faa|SPM44790.1	DEG10020299	32.099	162	198	239	77	4.56e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|20protein.faa|SPP24853.1	DEG10020299	32.298	161	198	239	76	4.11e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|8protein.faa|QES95713.1	DEG10020299	32.298	161	198	239	76	4.42e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|9protein.faa|XAF71765.1	DEG10020299	32.099	162	198	239	77	3.67e-17	75.9	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|Gilliam|KJV51082.1	DEG10020299	32.099	162	198	239	77	3.67e-17	75.9	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|Kato	DEG10020299	32.099	162	198	239	77	4.07e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|Sido|KJW05801.1	DEG10500213	34.973	183	193	188	91	4.82e-17	74.3	gidB	-	-	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176
+OG0000326|TA716|KJV76934.1	DEG10020299	32.298	161	198	239	76	4.11e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|TA763|KJV74120.1	DEG10020299	32.298	161	198	239	76	4.11e-17	75.5	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|UT144|KJW07089.1	DEG10020299	32.099	162	198	239	77	3.67e-17	75.9	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000326|UT76|KJV85802.1	DEG10020299	32.298	161	198	239	76	5.48e-17	75.1	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+OG0000327|10protein.faa|XAF73647.1	DEG10410309	38.462	247	255	271	96	2.02e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|11protein.faa|XEO02931.1	DEG10410309	38.462	247	255	271	96	3.32e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|12protein.faa|XEO04102.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|13protein.faa|XEO06302.1	DEG10410309	38.462	247	255	271	96	3.32e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|14protein.faa|XEO08408.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|15protein.faa|XEO09459.1	DEG10410309	39.831	236	255	271	92	3.58e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|16protein.faa|MHV9375989.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|17protein.faa|MHV9404378.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|18protein.faa|MIL4503808.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|19protein.faa|SPM44792.1	DEG10410309	38.866	247	255	271	96	9.62e-51	166	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|20protein.faa|SPP24854.1	DEG10410309	39.831	236	255	271	92	3.58e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|8protein.faa|QES95714.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|9protein.faa|XAF71764.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|Gilliam|KJV51098.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|Kato	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|Sido|KJW05817.1	DEG10410309	38.462	247	255	271	96	6.53e-51	166	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|TA716|KJV76922.1	DEG10410309	39.831	236	255	271	92	3.58e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|TA763|KJV74127.1	DEG10410309	39.831	236	255	271	92	3.58e-50	164	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|UT144|KJW07091.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000327|UT76|KJV85799.1	DEG10410309	38.462	247	255	271	96	1.61e-50	165	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000334|10protein.faa|XAF73796.1	DEG10410028	37.875	433	446	442	96	3.19e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|11protein.faa|XEO01524.1	DEG10410028	36.952	433	446	442	96	3.79e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|12protein.faa|XEO03824.1	DEG10410028	36.721	433	446	442	96	1.09e-89	278	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|13protein.faa|XEO06532.1	DEG10410028	36.952	433	446	442	96	3.79e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|14protein.faa|XEO08283.1	DEG10410028	36.952	433	446	442	96	1.38e-89	278	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|15protein.faa|XEO09290.1	DEG10410028	37.182	433	446	442	96	1.42e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|16protein.faa|MHV9375552.1	DEG10410028	37.644	433	446	442	96	6.64e-92	284	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|17protein.faa|MHV9403902.1	DEG10410028	37.644	433	446	442	96	6.64e-92	284	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|18protein.faa|MIL4502931.1	DEG10410028	37.413	433	446	442	96	2.75e-91	282	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|19protein.faa|SPM45544.1	DEG10410028	36.952	433	443	442	97	2.90e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|20protein.faa|SPP25395.1	DEG10410028	36.952	433	443	442	97	1.57e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|8protein.faa|QES95829.1	DEG10410028	37.875	433	446	442	96	3.19e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|9protein.faa|XAF72764.1	DEG10410028	36.721	433	446	442	96	3.29e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|Gilliam|KJV53427.1	DEG10410028	36.490	433	443	442	97	2.20e-87	272	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|Kato	DEG10410028	37.413	433	443	442	97	8.52e-91	281	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|TA716|KJV77534.1	DEG10410028	36.952	433	443	442	97	7.72e-90	278	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|TA763|KJV75304.1	DEG10410028	36.952	433	443	442	97	1.57e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|UT144|KJW07651.1	DEG10410028	37.097	434	443	442	97	3.16e-90	280	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000334|UT76|KJV94931.1	DEG10410028	37.558	434	443	442	97	3.80e-91	282	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000338|10protein.faa|XAF73805.1	DEG10450201	47.300	852	888	887	95	0.0	835	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|11protein.faa|XEO01532.1	DEG10450201	46.901	855	888	887	95	0.0	832	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|12protein.faa|XEO03815.1	DEG10450201	47.251	855	888	887	95	0.0	838	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|13protein.faa|XEO06541.1	DEG10450201	46.901	855	888	887	95	0.0	832	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|14protein.faa|XEO08274.1	DEG10450201	46.948	852	888	887	95	0.0	832	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|15protein.faa|XEO09281.1	DEG10450201	47.418	852	888	887	95	0.0	837	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|16protein.faa|MHV9375543.1	DEG10450201	47.018	855	888	887	95	0.0	833	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|17protein.faa|MHV9403893.1	DEG10450201	47.018	855	888	887	95	0.0	833	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|18protein.faa|MIL4502940.1	DEG10450201	47.018	855	888	887	95	0.0	833	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|19protein.faa|SPM45553.1	DEG10450201	47.300	852	888	887	95	0.0	835	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|20protein.faa|SPP25404.1	DEG10450201	47.251	855	888	887	95	0.0	834	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|8protein.faa|QES95837.1	DEG10450201	47.300	852	888	887	95	0.0	835	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|9protein.faa|XAF72755.1	DEG10450201	47.300	852	888	887	95	0.0	837	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|Gilliam|KJV53383.1	DEG10450201	47.183	852	851	887	99	0.0	836	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|Kato	DEG10450201	47.251	855	888	887	95	0.0	836	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|Sido|KJW01648.1	DEG10450201	48.842	475	476	887	99	7.50e-157	466	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|TA716|KJV77522.1	DEG10450201	47.251	855	888	887	95	0.0	836	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|TA763|KJV75293.1	DEG10450201	47.251	855	888	887	95	0.0	834	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|UT144|KJW07373.1	DEG10450201	47.300	852	888	887	95	0.0	835	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000338|UT76|KJV94917.1	DEG10450201	52.500	680	686	887	99	0.0	748	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+OG0000340|10protein.faa|XAF73877.1	DEG10050571	42.601	446	451	458	98	3.02e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|11protein.faa|XEO02477.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|12protein.faa|XEO03802.1	DEG10050571	42.377	446	451	458	98	1.05e-122	363	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|13protein.faa|XEO05834.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|14protein.faa|XEO08252.1	DEG10050571	42.601	446	451	458	98	5.43e-123	364	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|15protein.faa|XEO09234.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|16protein.faa|MHV9376081.1	DEG10050571	42.601	446	451	458	98	3.96e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|17protein.faa|MHV9404470.1	DEG10050571	42.601	446	451	458	98	3.96e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|18protein.faa|MIL4502973.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|19protein.faa|SPM45118.1	DEG10050571	42.377	446	451	458	98	9.23e-123	364	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|20protein.faa|SPP25430.1	DEG10050571	42.152	446	451	458	98	4.10e-121	360	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|8protein.faa|QES95886.1	DEG10050571	42.601	446	451	458	98	3.02e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|9protein.faa|XAF72732.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|Gilliam|KJV53506.1	DEG10050571	42.377	446	451	458	98	4.43e-121	360	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|Kato	DEG10050571	42.601	446	451	458	98	1.82e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|Sido|KJW05156.1	DEG10050571	43.304	448	451	458	98	5.03e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|TA716|KJV76663.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|TA763|KJV75299.1	DEG10050571	42.152	446	451	458	98	4.10e-121	360	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|UT144|KJW07369.1	DEG10050571	42.601	446	451	458	98	1.04e-122	363	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000340|UT76|KJV97022.1	DEG10050571	42.601	446	451	458	98	2.65e-123	365	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000341|10protein.faa|XAF73878.1	DEG10180524	31.183	186	190	198	94	4.66e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|11protein.faa|XEO02476.1	DEG10180524	30.645	186	190	198	94	7.92e-30	107	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|12protein.faa|XEO03801.1	DEG10180524	30.645	186	190	198	94	7.92e-30	107	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|13protein.faa|XEO05833.1	DEG10180524	30.645	186	190	198	94	7.92e-30	107	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|14protein.faa|XEO08253.1	DEG10180524	31.183	186	190	198	94	4.66e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|15protein.faa|XEO09235.1	DEG10050260	32.044	181	190	193	93	6.20e-30	107	HI0767	COG0742L	-	hypothetical protein	Haemophilus influenzae Rd KW20
+OG0000341|16protein.faa|MHV9376082.1	DEG10180524	30.645	186	189	198	94	4.64e-30	108	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|17protein.faa|MHV9404471.1	DEG10180524	30.645	186	189	198	94	4.64e-30	108	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|18protein.faa|MIL4502974.1	DEG10180524	31.720	186	190	198	94	1.32e-31	112	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|19protein.faa|SPM45119.1	DEG10180524	30.108	186	190	198	94	2.83e-30	108	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|20protein.faa|SPP25429.1	DEG10180524	31.720	186	190	198	94	5.13e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|8protein.faa|QES95887.1	DEG10180524	31.183	186	190	198	94	4.66e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|9protein.faa|XAF72733.1	DEG10180524	31.183	186	190	198	94	2.78e-31	111	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|Gilliam|KJV53480.1	DEG10180524	31.183	186	190	198	94	4.03e-30	108	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|Kato	DEG10180524	30.108	186	190	198	94	2.28e-30	109	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|Sido|KJW05149.1	DEG10180524	31.720	186	190	198	94	8.89e-32	112	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|TA716|KJV76645.1	DEG10180524	31.720	186	190	198	94	9.56e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|TA763|KJV75342.1	DEG10180524	31.720	186	190	198	94	5.13e-31	110	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|UT144|KJW07370.1	DEG10180524	31.720	186	190	198	94	7.82e-32	112	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000341|UT76|KJV97023.1	DEG10180524	31.720	186	190	198	94	1.32e-31	112	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000342|10protein.faa|XAF73879.1	DEG10400241	40.876	137	167	155	82	2.41e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|11protein.faa|XEO02475.1	DEG10400241	40.559	143	161	155	89	3.36e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|12protein.faa|XEO03800.1	DEG10400241	40.559	143	161	155	89	3.36e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|13protein.faa|XEO05832.1	DEG10400241	40.559	143	161	155	89	3.36e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|14protein.faa|XEO08254.1	DEG10400241	41.606	137	167	155	82	5.15e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|15protein.faa|XEO09236.1	DEG10400241	41.606	137	167	155	82	5.15e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|16protein.faa|MHV9376083.1	DEG10400241	40.559	143	161	155	89	5.91e-39	128	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|17protein.faa|MHV9404472.1	DEG10400241	40.559	143	161	155	89	5.91e-39	128	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|18protein.faa|MIL4502975.1	DEG10400241	40.876	137	163	155	84	3.21e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|19protein.faa|SPM45120.1	DEG10400241	40.559	143	161	155	89	9.39e-40	130	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|20protein.faa|SPP25428.1	DEG10400241	41.606	137	167	155	82	7.19e-40	131	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|8protein.faa|QES95888.1	DEG10400241	40.876	137	167	155	82	2.41e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|9protein.faa|XAF72734.1	DEG10400241	40.146	137	167	155	82	1.18e-37	125	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|Gilliam|KJV53492.1	DEG10450151	42.759	145	167	154	85	8.53e-39	128	fabZ	-	-	(3R)-Hydroxymyristoyl-(acyl carrier protein)- Dehydratase	NC_003062
+OG0000342|Kato	DEG10400241	39.860	143	161	155	89	2.65e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|Sido|KJW05143.1	DEG10200253	42.958	142	163	159	85	2.21e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Caulobacter crescentus
+OG0000342|TA716|KJV76652.1	DEG10400241	41.606	137	163	155	84	2.38e-39	129	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|TA763|KJV75329.1	DEG10400241	41.606	137	167	155	82	7.19e-40	131	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|UT144|KJW07371.1	DEG10400241	40.876	137	163	155	84	3.21e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000342|UT76|KJV96995.1	DEG10400241	40.876	137	163	155	84	3.21e-38	127	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000344|10protein.faa|XAF73882.1	DEG10100295	33.871	310	309	311	97	4.59e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|11protein.faa|XEO03129.1	DEG10100295	33.548	310	309	311	97	5.09e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|12protein.faa|XEO03797.1	DEG10100295	33.871	310	309	311	97	9.41e-52	171	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|13protein.faa|XEO06875.1	DEG10100295	33.548	310	309	311	97	5.09e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|14protein.faa|XEO08257.1	DEG10100295	33.871	310	309	311	97	8.78e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|15protein.faa|XEO09239.1	DEG10100295	33.548	310	309	311	97	2.14e-51	171	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|16protein.faa|MHV9376086.1	DEG10440014	40.625	256	309	250	83	4.24e-52	171	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000344|17protein.faa|MHV9404475.1	DEG10440014	40.625	256	309	250	83	4.24e-52	171	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000344|18protein.faa|MIL4502978.1	DEG10100295	33.871	310	309	311	97	1.11e-50	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|19protein.faa|SPM45123.1	DEG10100295	33.548	310	329	311	91	8.63e-51	170	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|20protein.faa|SPP25425.1	DEG10100295	33.871	310	309	311	97	7.28e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|8protein.faa|QES95891.1	DEG10100295	33.871	310	309	311	97	4.59e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|9protein.faa|XAF73358.1	DEG10100295	33.871	310	309	311	97	5.61e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|Gilliam|KJV53509.1	DEG10100295	33.871	310	309	311	97	6.72e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|Kato	DEG10100295	33.548	310	309	311	97	5.09e-51	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|Sido|KJW05145.1	DEG10100295	33.871	310	309	311	97	3.83e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|TA716|KJV76661.1	DEG10100295	33.871	310	309	311	97	1.11e-50	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|TA763|KJV75311.1	DEG10100295	33.871	310	309	311	97	7.28e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|UT144|KJW07594.1	DEG10100295	33.871	310	309	311	97	4.74e-52	172	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000344|UT76|KJV97040.1	DEG10100295	33.871	310	309	311	97	1.10e-50	169	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000346|10protein.faa|XAF73891.1	DEG10410283	51.656	151	153	157	99	6.87e-56	171	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|11protein.faa|XEO02464.1	DEG10410283	52.318	151	153	157	99	1.54e-56	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|12protein.faa|XEO03788.1	DEG10410283	52.318	151	153	157	99	1.54e-56	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|13protein.faa|XEO05821.1	DEG10410283	52.318	151	153	157	99	1.54e-56	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|14protein.faa|XEO08266.1	DEG10410283	52.318	151	153	157	99	4.43e-56	172	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|15protein.faa|XEO09248.1	DEG10410283	52.318	151	153	157	99	1.89e-56	172	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|16protein.faa|MHV9376095.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|17protein.faa|MHV9404484.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|18protein.faa|MIL4502987.1	DEG10410283	51.656	151	153	157	99	6.87e-56	171	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|19protein.faa|SPM45132.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|20protein.faa|SPP25416.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|8protein.faa|QES95900.1	DEG10410283	51.656	151	153	157	99	6.87e-56	171	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|9protein.faa|XAF72744.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|Gilliam|KJV53463.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|Kato	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|Sido|KJV98884.1	DEG10410283	52.980	151	153	157	99	4.87e-57	174	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|TA716|KJV76658.1	DEG10410283	52.318	151	153	157	99	1.49e-56	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|TA763|KJV75306.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|UT144|KJW07574.1	DEG10410283	52.318	151	153	157	99	9.59e-57	173	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000346|UT76|KJV85717.1	DEG10410283	55.556	126	147	157	86	4.37e-48	151	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000347|10protein.faa|XAF73893.1	DEG10200224	66.434	286	302	325	95	4.84e-149	420	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|11protein.faa|XEO02462.1	DEG10200224	66.434	286	302	325	95	3.77e-149	420	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|12protein.faa|XEO03786.1	DEG10200224	66.434	286	302	325	95	1.04e-148	419	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|13protein.faa|XEO05819.1	DEG10200224	66.434	286	302	325	95	3.77e-149	420	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|14protein.faa|XEO08268.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|15protein.faa|XEO09250.1	DEG10200224	66.434	286	302	325	95	4.84e-149	420	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|16protein.faa|MHV9376097.1	DEG10200224	66.084	286	302	325	95	1.53e-148	419	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|17protein.faa|MHV9404486.1	DEG10200224	66.084	286	302	325	95	1.53e-148	419	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|18protein.faa|MIL4502989.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|19protein.faa|SPM45134.1	DEG10200224	66.434	286	302	325	95	2.08e-148	418	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|20protein.faa|SPP25414.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|8protein.faa|QES95902.1	DEG10200224	66.434	286	302	325	95	4.84e-149	420	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|9protein.faa|XAF72746.1	DEG10200224	67.133	286	302	325	95	3.83e-150	422	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|Gilliam|KJV53468.1	DEG10200224	67.949	234	239	325	98	2.15e-120	344	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|Kato	DEG10200224	66.783	286	302	325	95	8.41e-150	422	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|Sido|KJV97821.1	DEG10200224	67.133	286	302	325	95	4.27e-150	422	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|TA716|KJV70588.1	DEG10200224	66.783	286	302	325	95	5.61e-150	422	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|TA763|KJV75361.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|UT144|KJW07576.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000347|UT76|KJV85718.1	DEG10200224	66.783	286	302	325	95	1.11e-149	421	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+OG0000348|10protein.faa|XAF73894.1	DEG10360278	32.639	144	148	144	95	5.24e-23	87.4	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|11protein.faa|XEO02461.1	DEG10360278	32.639	144	148	144	95	3.83e-23	87.4	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|12protein.faa|XEO03785.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|13protein.faa|XEO05818.1	DEG10360278	32.639	144	148	144	95	3.83e-23	87.4	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|14protein.faa|XEO08269.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|15protein.faa|XEO09251.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|16protein.faa|MHV9376098.1	DEG10360278	31.250	144	148	144	95	2.10e-22	85.5	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|17protein.faa|MHV9404487.1	DEG10360278	31.250	144	148	144	95	2.10e-22	85.5	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|18protein.faa|MIL4502990.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|19protein.faa|SPM45135.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|20protein.faa|SPP25413.1	DEG10360278	31.944	144	148	144	95	7.72e-23	86.7	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|8protein.faa|QES95903.1	DEG10360278	32.639	144	148	144	95	5.24e-23	87.4	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|9protein.faa|XAF72747.1	DEG10360278	32.639	144	148	144	95	5.47e-23	87.0	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|Gilliam|KJV53500.1	DEG10360278	31.944	144	148	144	95	1.06e-22	86.3	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|Kato	DEG10360278	31.944	144	148	144	95	1.06e-22	86.3	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|Sido|KJV97824.1	DEG10360278	33.566	143	148	144	95	4.13e-23	87.4	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|TA716|KJV70587.1	DEG10360278	31.250	144	148	144	95	1.05e-21	84.0	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|TA763|KJV75337.1	DEG10360278	31.944	144	148	144	95	7.72e-23	86.7	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|UT144|KJW07577.1	DEG10360278	31.944	144	148	144	95	1.56e-22	85.9	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000348|UT76|KJV85733.1	DEG10360278	32.639	144	148	144	95	2.89e-23	87.8	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000356|10protein.faa|XAF73978.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|11protein.faa|XEO01508.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|12protein.faa|XEO04606.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|13protein.faa|XEO06516.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|14protein.faa|XEO08222.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|15protein.faa|XEO10138.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|16protein.faa|MHV9374627.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|17protein.faa|MHV9403049.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|18protein.faa|MIL4503011.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|19protein.faa|SPM45935.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|20protein.faa|SPP23895.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|8protein.faa|QES95970.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|9protein.faa|XAF72297.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|Gilliam|KJV52927.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|Kato	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|TA716|KJV76352.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|TA763|KJV75762.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|UT144|KJW07855.1	DEG10010160	42.222	90	102	92	88	7.45e-21	78.6	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000356|UT76|KJV93353.1	DEG10010160	42.222	90	102	92	88	8.30e-21	78.2	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000358|10protein.faa|XAF73981.1	DEG10410329	31.880	367	353	383	98	1.81e-50	172	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|11protein.faa|XEO01512.1	DEG10410329	32.153	367	353	383	98	3.52e-50	171	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|12protein.faa|XEO04610.1	DEG10410329	31.608	367	353	383	98	1.02e-49	169	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|13protein.faa|XEO06520.1	DEG10410329	32.153	367	353	383	98	3.52e-50	171	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|14protein.faa|XEO08226.1	DEG10410329	31.608	367	353	383	98	3.37e-49	168	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|15protein.faa|XEO10142.1	DEG10410329	31.880	367	353	383	98	1.35e-51	174	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|16protein.faa|MHV9374623.1	DEG10410329	31.608	367	353	383	98	9.30e-50	170	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|17protein.faa|MHV9403053.1	DEG10410329	31.608	367	353	383	98	9.30e-50	170	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|18protein.faa|MIL4503007.1	DEG10410329	31.608	367	353	383	98	7.99e-49	167	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|19protein.faa|SPM45931.1	DEG10410329	31.880	367	353	383	98	2.82e-50	171	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|20protein.faa|SPP23899.1	DEG10410329	31.880	367	353	383	98	1.40e-49	169	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|8protein.faa|QES95974.1	DEG10410329	31.880	367	353	383	98	1.81e-50	172	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|9protein.faa|XAF72300.1	DEG10410329	31.608	367	353	383	98	1.87e-49	169	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|Gilliam|KJV52886.1	DEG10410329	41.243	177	188	383	87	1.54e-35	127	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|Kato	DEG10410329	31.608	367	353	383	98	9.30e-50	170	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|Sido|KJW01942.1	DEG10410329	31.250	368	354	383	98	4.87e-47	162	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|TA716|KJV70162.1	DEG10410329	31.880	367	353	383	98	9.71e-51	172	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|TA763|KJV75764.1	DEG10410329	31.880	367	353	383	98	1.40e-49	169	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|UT144|KJW07859.1	DEG10410329	31.608	367	353	383	98	7.77e-50	170	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000358|UT76|KJV93370.1	DEG10410329	31.608	367	353	383	98	7.99e-49	167	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000368|10protein.faa|XAF74132.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|11protein.faa|XEO02271.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|12protein.faa|XEO03164.1	DEG10410332	48.619	181	187	186	97	5.62e-59	181	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|13protein.faa|XEO05628.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|14protein.faa|XEO07603.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|15protein.faa|XEO09007.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|16protein.faa|MHV9375025.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|17protein.faa|MHV9403562.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|18protein.faa|MIL4503229.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|19protein.faa|SPM46144.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|20protein.faa|SPP24438.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|8protein.faa|QES96104.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|9protein.faa|XAF72486.1	DEG10410332	48.619	181	187	186	97	3.84e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|Gilliam|KJV54254.1	DEG10410332	48.889	180	207	186	87	3.50e-59	183	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|Kato	DEG10410332	48.066	181	187	186	97	7.07e-58	179	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|Sido|KJW00060.1	DEG10410332	49.171	181	187	186	97	1.18e-59	183	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|TA716|KJV77449.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|TA763|KJV75068.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|UT144|KJW07183.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000368|UT76|KJV96880.1	DEG10410332	48.619	181	187	186	97	4.33e-59	182	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000369|10protein.faa|XAF74133.1	DEG10450117	47.902	691	679	693	99	0.0	676	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|11protein.faa|XEO02270.1	DEG10450117	47.612	691	679	693	99	0.0	673	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|12protein.faa|XEO03165.1	DEG10450117	47.612	691	679	693	99	0.0	671	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|13protein.faa|XEO05627.1	DEG10450117	47.612	691	679	693	99	0.0	673	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|14protein.faa|XEO07604.1	DEG10450117	47.757	691	679	693	99	0.0	673	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|15protein.faa|XEO09006.1	DEG10450117	47.612	691	679	693	99	0.0	673	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|16protein.faa|MHV9375026.1	DEG10450117	47.467	691	679	693	99	0.0	669	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|17protein.faa|MHV9403561.1	DEG10450117	47.467	691	679	693	99	0.0	669	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|18protein.faa|MIL4503230.1	DEG10450117	47.908	693	678	693	100	0.0	673	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|19protein.faa|SPM46145.1	DEG10450117	47.763	693	678	693	100	0.0	670	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|20protein.faa|SPP24439.1	DEG10450117	48.052	693	679	693	99	0.0	676	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|8protein.faa|QES96105.1	DEG10450117	47.908	693	678	693	100	0.0	674	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|9protein.faa|XAF72487.1	DEG10450117	47.902	691	679	693	99	0.0	676	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|Gilliam|KJV54288.1	DEG10450117	47.323	691	679	693	99	0.0	669	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|Kato	DEG10450117	47.612	691	679	693	99	0.0	671	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|Sido|KJW01926.1	DEG10450117	47.033	691	679	693	99	0.0	661	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|TA716|KJV77474.1	DEG10450117	48.052	693	679	693	99	0.0	674	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|TA763|KJV75099.1	DEG10450117	48.052	693	679	693	99	0.0	676	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|UT144|KJW07184.1	DEG10450117	47.612	691	679	693	99	0.0	672	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000369|UT76|KJV96861.1	DEG10450117	50.962	520	517	693	99	0.0	557	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000380|10protein.faa|XAF74242.1	DEG10200267	51.936	439	433	443	99	3.76e-169	481	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|11protein.faa|XEO02624.1	DEG10200267	51.936	439	433	443	99	7.72e-169	480	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|12protein.faa|XEO04589.1	DEG10200267	52.392	439	433	443	99	2.51e-169	481	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|13protein.faa|XEO05980.1	DEG10200267	51.936	439	433	443	99	7.72e-169	480	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|14protein.faa|XEO07758.1	DEG10200267	52.620	439	433	443	99	7.72e-171	485	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|15protein.faa|XEO10120.1	DEG10200267	52.620	439	433	443	99	7.72e-171	485	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|16protein.faa|MHV9374645.1	DEG10200267	52.392	439	433	443	99	1.03e-169	482	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|17protein.faa|MHV9403031.1	DEG10200267	52.392	439	433	443	99	1.03e-169	482	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|18protein.faa|MIL4503345.1	DEG10200267	51.708	439	433	443	99	3.09e-168	478	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|19protein.faa|SPM44484.1	DEG10200267	52.045	440	433	443	99	9.50e-169	480	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|20protein.faa|SPP23875.1	DEG10200267	52.392	439	433	443	99	7.23e-170	483	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|8protein.faa|QES96198.1	DEG10200267	52.164	439	433	443	99	1.59e-169	482	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|9protein.faa|XAF72280.1	DEG10200267	52.392	439	434	443	99	7.11e-170	483	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|Gilliam|KJV52499.1	DEG10200267	52.392	439	433	443	99	2.25e-170	484	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|Kato	DEG10200267	52.727	440	433	443	99	7.15e-171	485	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|Sido|KJW05690.1	DEG10200267	52.164	439	433	443	99	3.48e-169	481	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|TA716|KJV77726.1	DEG10200267	52.392	439	433	443	99	2.62e-170	484	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|TA763|KJV75722.1	DEG10200267	52.392	439	433	443	99	7.23e-170	483	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|UT144|KJW07480.1	DEG10200267	52.392	439	433	443	99	1.03e-169	482	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000380|UT76|KJV97078.1	DEG10200267	51.708	439	433	443	99	3.09e-168	478	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000382|10protein.faa|XAF74244.1	DEG10410173	47.236	398	406	398	98	1.27e-120	355	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|11protein.faa|XEO02626.1	DEG10410173	46.582	395	404	398	98	4.02e-119	350	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|12protein.faa|XEO04587.1	DEG10410173	46.076	395	404	398	98	4.54e-117	345	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|13protein.faa|XEO05982.1	DEG10410173	46.582	395	404	398	98	4.02e-119	350	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|14protein.faa|XEO07760.1	DEG10410173	46.329	395	404	398	98	5.64e-118	348	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|15protein.faa|XEO10118.1	DEG10410173	47.595	395	404	398	98	3.88e-121	356	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|16protein.faa|MHV9374647.1	DEG10410173	47.739	398	406	398	98	4.29e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|17protein.faa|MHV9403029.1	DEG10410173	47.739	398	406	398	98	4.29e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|18protein.faa|MIL4503347.1	DEG10410173	47.236	398	406	398	98	1.69e-119	352	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|19protein.faa|SPM44486.1	DEG10410173	47.487	398	406	398	98	1.97e-120	354	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|20protein.faa|SPP23873.1	DEG10410173	47.487	398	406	398	98	3.09e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|8protein.faa|QES96200.1	DEG10410173	47.236	398	406	398	98	1.27e-120	355	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|9protein.faa|XAF72278.1	DEG10410173	47.990	398	406	398	98	3.37e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|Gilliam|KJV52521.1	DEG10410173	47.739	398	406	398	98	6.69e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|Kato	DEG10410173	47.990	398	406	398	98	3.37e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|Sido|KJW05694.1	DEG10010240	42.570	249	260	394	96	3.68e-68	214	pgk	COG0126G	glycolysis	phosphoglycerate kinase	Bacillus subtilis 168
+OG0000382|TA716|KJV77725.1	DEG10410173	47.595	395	404	398	98	1.38e-121	357	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|TA763|KJV75782.1	DEG10410173	47.487	398	406	398	98	3.09e-122	358	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|UT144|KJW07478.1	DEG10410173	47.487	398	406	398	98	1.00e-121	357	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000382|UT76|KJV97086.1	DEG10410173	47.236	398	406	398	98	1.69e-119	352	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000383|10protein.faa|XAF74245.1	DEG10460126	45.538	325	338	335	96	3.00e-100	298	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|11protein.faa|XEO02627.1	DEG10020194	46.037	328	338	341	96	6.78e-100	297	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|12protein.faa|XEO04586.1	DEG10020194	46.951	328	338	341	96	2.43e-101	301	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|13protein.faa|XEO05983.1	DEG10020194	46.037	328	338	341	96	6.78e-100	297	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|14protein.faa|XEO07761.1	DEG10020194	46.341	328	338	341	96	2.69e-100	298	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|15protein.faa|XEO10117.1	DEG10410174	44.308	325	338	335	96	9.11e-100	296	gapA	COG0057	-	glyceraldehyde-3-phosphate dehydrogenase	Rhodopseudomonas palustris CGA009
+OG0000383|16protein.faa|MHV9374648.1	DEG10460126	45.538	325	338	335	96	1.08e-100	299	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|17protein.faa|MHV9403028.1	DEG10460126	45.538	325	338	335	96	1.08e-100	299	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|18protein.faa|MIL4503348.1	DEG10020194	46.341	328	338	341	96	3.13e-100	298	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|19protein.faa|SPM44487.1	DEG10020194	46.341	328	338	341	96	4.84e-100	297	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|20protein.faa|SPP23872.1	DEG10020194	45.455	330	338	341	97	2.20e-98	293	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|8protein.faa|QES96201.1	DEG10460126	45.538	325	338	335	96	3.00e-100	298	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|9protein.faa|XAF72277.1	DEG10410174	44.615	325	338	335	96	5.12e-100	297	gapA	COG0057	-	glyceraldehyde-3-phosphate dehydrogenase	Rhodopseudomonas palustris CGA009
+OG0000383|Gilliam|KJV52508.1	DEG10020194	45.732	328	338	341	96	3.51e-98	293	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|Kato	DEG10460126	45.538	325	338	335	96	2.01e-100	298	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|Sido|KJW05700.1	DEG10460126	45.231	325	338	335	96	2.88e-100	298	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|TA716|KJV77734.1	DEG10460126	45.231	325	338	335	96	5.83e-100	297	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+OG0000383|TA763|KJV75753.1	DEG10020194	45.455	330	338	341	97	2.20e-98	293	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|UT144|KJW07477.1	DEG10020194	46.037	328	338	341	96	1.12e-99	296	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000383|UT76|KJV97076.1	DEG10280266	47.594	187	191	335	98	1.88e-58	185	-	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Sphingomonas wittichii RW1
+OG0000389|Sido|KJW01673.1	DEG10050079	35.616	73	77	244	94	3.54e-09	50.1	HI0175	COG1496S	-	hypothetical protein	Haemophilus influenzae Rd KW20
+OG0000391|10protein.faa|XAF74366.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|11protein.faa|XEO01765.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|12protein.faa|XEO04724.1	DEG10150188	56.250	144	168	148	86	1.29e-56	173	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|13protein.faa|XEO05082.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|14protein.faa|XEO07812.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|15protein.faa|XEO08774.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|16protein.faa|MHV9375314.1	DEG10150188	53.103	145	168	148	86	2.10e-54	168	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|17protein.faa|MHV9403266.1	DEG10150188	53.793	145	168	148	86	1.14e-55	171	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|18protein.faa|MIL4503551.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|19protein.faa|SPM45209.1	DEG10150188	55.556	144	168	148	86	2.40e-56	172	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|20protein.faa|SPP24158.1	DEG10150188	56.250	144	168	148	86	3.19e-56	172	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|8protein.faa|QES96290.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|9protein.faa|XAF72076.1	DEG10150188	56.250	144	168	148	86	8.87e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|Gilliam|KJV53026.1	DEG10150188	55.556	144	168	148	86	7.86e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|Kato	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|Sido|KJW05168.1	DEG10150188	55.556	144	168	148	86	3.40e-56	172	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|TA716|KJV74843.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|TA763|KJV75867.1	DEG10150188	56.250	144	168	148	86	3.19e-56	172	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|UT144|KJW07503.1	DEG10150188	54.861	144	168	148	86	1.05e-54	168	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000391|UT76|KJV94995.1	DEG10150188	56.250	144	168	148	86	8.39e-57	174	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000392|10protein.faa|XAF74367.1	DEG10460270	30.488	82	91	130	90	1.23e-14	63.2	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|11protein.faa|XEO01764.1	DEG10460270	30.088	113	120	130	94	1.21e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|12protein.faa|XEO04725.1	DEG10460270	30.088	113	120	130	94	1.21e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|13protein.faa|XEO05081.1	DEG10460270	30.088	113	120	130	94	1.21e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|14protein.faa|XEO07813.1	DEG10460270	30.088	113	120	130	94	9.21e-21	80.1	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|15protein.faa|XEO08773.1	DEG10280256	34.906	106	120	127	86	9.02e-16	67.0	-	COG3761C	-	NADH dehydrogenase	Sphingomonas wittichii RW1
+OG0000392|16protein.faa|MHV9375315.1	DEG10280256	39.286	84	91	127	89	1.73e-14	62.8	-	COG3761C	-	NADH dehydrogenase	Sphingomonas wittichii RW1
+OG0000392|17protein.faa|MHV9403265.1	DEG10280256	33.962	106	120	127	86	2.98e-15	65.9	-	COG3761C	-	NADH dehydrogenase	Sphingomonas wittichii RW1
+OG0000392|18protein.faa|MIL4503552.1	DEG10460270	30.973	113	120	130	94	3.29e-21	81.3	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|19protein.faa|SPM45210.1	DEG10460270	30.973	113	120	130	94	1.56e-21	82.0	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|20protein.faa|SPP24159.1	DEG10460270	30.088	113	120	130	94	1.22e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|8protein.faa|QES96291.1	DEG10460270	30.088	113	120	130	94	9.72e-21	80.1	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|9protein.faa|XAF72075.1	DEG10460270	30.088	113	120	130	94	1.18e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|Gilliam|KJV53064.1	DEG10460270	30.088	113	120	130	94	1.11e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|Kato	DEG10460270	30.088	113	120	130	94	1.23e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|Sido|KJW05175.1	DEG10280256	33.962	106	120	127	86	3.18e-15	65.9	-	COG3761C	-	NADH dehydrogenase	Sphingomonas wittichii RW1
+OG0000392|TA716|KJV74854.1	DEG10460270	30.088	113	120	130	94	1.18e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|TA763|KJV75891.1	DEG10460270	30.088	113	120	130	94	1.22e-20	79.7	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|UT144|KJW07502.1	DEG10460270	30.973	113	120	130	94	4.56e-21	80.9	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000392|UT76|KJV95003.1	DEG10460270	30.973	113	120	130	94	3.29e-21	81.3	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000394|10protein.faa|XAF74373.1	DEG10020067	50.000	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|11protein.faa|XEO02184.1	DEG10020067	50.157	953	956	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|12protein.faa|XEO04873.1	DEG10020067	50.000	954	957	948	99	0.0	991	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|13protein.faa|XEO05541.1	DEG10020067	50.157	953	956	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|14protein.faa|XEO07975.1	DEG10020067	50.157	953	956	948	99	0.0	984	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|15protein.faa|XEO10381.1	DEG10020067	50.210	954	957	948	99	0.0	991	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|16protein.faa|MHV9375179.1	DEG10020067	49.895	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|17protein.faa|MHV9403402.1	DEG10020067	49.895	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|18protein.faa|MIL4503559.1	DEG10020067	50.000	954	957	948	99	0.0	989	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|19protein.faa|SPM46476.1	DEG10020067	49.948	953	956	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|20protein.faa|SPP26231.1	DEG10020067	49.895	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|8protein.faa|QES96299.1	DEG10020067	50.000	954	957	948	99	0.0	989	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|9protein.faa|XAF72160.1	DEG10020067	50.105	954	957	948	99	0.0	990	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|Gilliam|KJV53121.1	DEG10020067	61.039	308	308	948	100	6.67e-130	391	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|Kato	DEG10020067	49.895	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|Sido|KJW00019.1	DEG10020067	49.895	954	957	948	99	0.0	991	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|TA716|KJV75574.1	DEG10020067	49.790	954	957	948	99	0.0	987	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|TA763|KJV73282.1	DEG10020067	49.895	954	957	948	99	0.0	988	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|UT144|KJW03972.1	DEG10020067	49.737	760	759	948	100	0.0	792	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000394|UT76|KJV94990.1	DEG10020067	50.000	954	957	948	99	0.0	989	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000404|10protein.faa|XAF74429.1	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|11protein.faa|XEO02075.1	DEG10410243	38.000	250	257	289	94	5.99e-47	157	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|12protein.faa|XEO03295.1	DEG10280061	37.143	245	257	265	94	2.02e-47	157	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Sphingomonas wittichii RW1
+OG0000404|13protein.faa|XEO05433.1	DEG10410243	38.000	250	257	289	94	5.99e-47	157	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|14protein.faa|XEO08027.1	DEG10410243	38.400	250	257	289	94	1.12e-46	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|15protein.faa|XEO10325.1	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|16protein.faa|MHV9375240.1	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|17protein.faa|MHV9403340.1	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|18protein.faa|MIL4504047.1	DEG10410243	38.710	248	257	289	94	6.50e-48	159	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|19protein.faa|SPM45243.1	DEG10410243	38.400	250	257	289	94	6.96e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|20protein.faa|SPP24704.1	DEG10280061	38.367	245	257	265	94	4.98e-48	159	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Sphingomonas wittichii RW1
+OG0000404|8protein.faa|QES96346.1	DEG10410243	38.400	250	257	289	94	5.27e-47	157	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|9protein.faa|XAF72596.1	DEG10410243	38.800	250	257	289	94	8.35e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|Gilliam|KJV53785.1	DEG10410243	38.800	250	257	289	94	8.35e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|Kato	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|Sido|KJW05725.1	DEG10410243	39.200	250	257	289	94	7.72e-48	159	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|TA716|KJV75375.1	DEG10280061	38.843	242	257	265	94	8.53e-48	158	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Sphingomonas wittichii RW1
+OG0000404|TA763|KJV74337.1	DEG10280061	38.367	245	257	265	94	4.98e-48	159	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Sphingomonas wittichii RW1
+OG0000404|UT144|KJW07388.1	DEG10410243	38.800	250	257	289	94	6.46e-47	156	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000404|UT76|KJV95104.1	DEG10410243	34.722	144	148	289	94	3.51e-19	80.5	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000405|10protein.faa|XAF74430.1	DEG10410242	55.024	209	230	232	91	1.67e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|11protein.faa|XEO03092.1	DEG10410242	54.762	210	231	232	91	1.38e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|12protein.faa|XEO04923.1	DEG10410242	55.502	209	231	232	90	2.86e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|13protein.faa|XEO06840.1	DEG10410242	54.762	210	231	232	91	1.38e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|14protein.faa|XEO08662.1	DEG10410242	55.238	210	231	232	91	3.23e-79	236	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|15protein.faa|XEO10437.1	DEG10410242	55.238	210	231	232	91	2.00e-79	237	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|16protein.faa|MHV9375241.1	DEG10410242	54.545	209	231	232	90	5.21e-77	231	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|17protein.faa|MHV9403339.1	DEG10410242	54.545	209	231	232	90	5.21e-77	231	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|18protein.faa|MIL4504048.1	DEG10410242	55.024	209	231	232	90	1.60e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|19protein.faa|SPM45244.1	DEG10410242	55.981	209	230	232	91	1.63e-79	237	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|20protein.faa|SPP24703.1	DEG10410242	54.545	209	230	232	91	5.92e-78	233	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|8protein.faa|QES96347.1	DEG10410242	55.024	209	230	232	91	1.67e-78	234	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|9protein.faa|XAF72597.1	DEG10410242	55.238	210	230	232	91	2.88e-79	236	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|Gilliam|KJV53759.1	DEG10410242	55.981	209	230	232	91	1.63e-79	237	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|Kato	DEG10410242	54.545	209	230	232	91	3.58e-77	231	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|Sido|KJW05714.1	DEG10410242	55.238	210	230	232	91	7.86e-79	235	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|TA716|KJV75364.1	DEG10410242	55.238	210	230	232	91	6.25e-79	235	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|TA763|KJV74327.1	DEG10410242	54.545	209	230	232	91	5.92e-78	233	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|UT144|KJW07389.1	DEG10410242	54.286	210	230	232	91	5.25e-78	233	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000405|UT76|KJV95093.1	DEG10410242	57.051	156	168	232	93	1.61e-57	178	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000406|10protein.faa|XAF74431.1	DEG10280255	38.182	165	181	163	91	6.69e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|11protein.faa|XEO02076.1	DEG10280255	37.576	165	181	163	91	5.57e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|12protein.faa|XEO03294.1	DEG10280255	37.576	165	181	163	91	4.29e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|13protein.faa|XEO05434.1	DEG10280255	37.576	165	181	163	91	5.57e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|14protein.faa|XEO08028.1	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|15protein.faa|XEO10324.1	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|16protein.faa|MHV9375242.1	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|17protein.faa|MHV9403338.1	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|18protein.faa|MIL4504049.1	DEG10280255	38.182	165	181	163	91	6.69e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|19protein.faa|SPM45245.1	DEG10280255	37.576	165	181	163	91	2.65e-35	120	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|20protein.faa|SPP24702.1	DEG10280255	37.576	165	181	163	91	1.23e-35	121	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|8protein.faa|QES96348.1	DEG10280255	38.182	165	181	163	91	6.69e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|9protein.faa|XAF72598.1	DEG10280255	37.576	165	181	163	91	1.23e-35	121	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|Gilliam|KJV53756.1	DEG10280255	37.576	165	181	163	91	1.23e-35	121	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|Kato	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|Sido|KJW05715.1	DEG10280255	38.182	165	181	163	91	1.02e-35	121	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|TA716|KJV75372.1	DEG10280255	38.182	165	181	163	91	7.46e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|TA763|KJV74339.1	DEG10280255	37.576	165	181	163	91	1.23e-35	121	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|UT144|KJW07390.1	DEG10280255	38.182	165	181	163	91	7.30e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000406|UT76|KJV95095.1	DEG10280255	38.182	165	181	163	91	6.69e-36	122	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000408|10protein.faa|XAF74433.1	DEG10410536	50.000	538	526	545	99	0.0	530	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|11protein.faa|XEO02078.1	DEG10410536	50.372	538	526	545	99	0.0	536	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|12protein.faa|XEO03293.1	DEG10410536	50.186	538	526	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|13protein.faa|XEO05436.1	DEG10410536	50.372	538	526	545	99	0.0	536	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|14protein.faa|XEO08030.1	DEG10410536	50.372	538	529	545	99	0.0	535	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|15protein.faa|XEO10322.1	DEG10410536	50.093	537	525	545	99	0.0	532	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|16protein.faa|MHV9375244.1	DEG10410536	50.279	537	525	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|17protein.faa|MHV9403336.1	DEG10410536	50.279	537	525	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|18protein.faa|MIL4504051.1	DEG10410536	50.186	538	526	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|19protein.faa|SPM45247.1	DEG10410536	50.093	539	527	545	99	0.0	529	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|20protein.faa|SPP24700.1	DEG10410536	50.186	538	529	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|8protein.faa|QES96350.1	DEG10410536	50.000	538	526	545	99	0.0	532	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|9protein.faa|XAF72600.1	DEG10410536	50.000	538	526	545	99	0.0	531	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|Gilliam|KJV53771.1	DEG10410536	48.177	384	374	545	99	3.83e-124	367	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|Kato	DEG10200022	46.667	300	303	552	98	6.77e-92	282	lysK	COG1384J	-	lysyl-tRNA synthetase	Caulobacter crescentus
+OG0000408|Sido|KJW05718.1	DEG10410536	50.372	538	526	545	99	0.0	535	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|TA716|KJV75370.1	DEG10410536	50.466	537	525	545	99	0.0	535	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|TA763|KJV74345.1	DEG10410536	50.186	538	529	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|UT144|KJW07392.1	DEG10410536	50.279	537	525	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000408|UT76|KJV95086.1	DEG10410536	50.659	531	522	545	99	0.0	533	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000409|10protein.faa|XAF74435.1	DEG10010239	32.932	249	249	253	98	1.97e-44	149	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|11protein.faa|XEO02080.1	DEG10010239	34.137	249	249	253	98	5.20e-45	150	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|12protein.faa|XEO03291.1	DEG10010239	33.735	249	249	253	98	4.60e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|13protein.faa|XEO05438.1	DEG10010239	34.137	249	249	253	98	5.20e-45	150	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|14protein.faa|XEO08032.1	DEG10010239	33.735	249	249	253	98	3.75e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|15protein.faa|XEO10318.1	DEG10010239	33.735	249	249	253	98	5.14e-45	150	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|16protein.faa|MHV9375246.1	DEG10010239	33.735	249	249	253	98	1.23e-44	149	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|17protein.faa|MHV9403334.1	DEG10010239	33.735	249	249	253	98	1.23e-44	149	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|18protein.faa|MIL4504053.1	DEG10010239	33.735	249	249	253	98	3.75e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|19protein.faa|SPM45249.1	DEG10010239	32.932	249	249	253	98	9.56e-44	147	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|20protein.faa|SPP24697.1	DEG10010239	33.333	249	249	253	98	2.46e-43	146	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|8protein.faa|QES96352.1	DEG10010239	33.735	249	249	253	98	3.75e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|9protein.faa|XAF72602.1	DEG10120349	35.317	252	249	253	97	1.61e-45	152	tpiA	COG0149G	energy metabolism	triosephosphate isomerase	Francisella novicida U112
+OG0000409|Gilliam|KJV53809.1	DEG10010239	36.842	133	136	253	97	4.28e-25	94.7	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|Kato	DEG10010239	33.735	249	249	253	98	3.75e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|Sido|KJW05724.1	DEG10010239	34.137	249	249	253	98	4.38e-46	153	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|TA716|KJV76436.1	DEG10010239	36.434	129	131	253	98	1.35e-23	90.9	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|TA763|KJV74336.1	DEG10010239	33.333	249	249	253	98	2.46e-43	146	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|UT144|KJW07394.1	DEG10010239	33.333	249	249	253	98	2.96e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000409|UT76|KJV95081.1	DEG10010239	33.735	249	249	253	98	3.75e-44	148	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+OG0000417|10protein.faa|XAF74502.1	DEG10050356	36.344	454	447	461	99	2.52e-87	273	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|11protein.faa|XEO02276.1	DEG10050356	38.865	458	447	461	99	1.17e-87	274	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|12protein.faa|XEO03622.1	DEG10050356	36.703	455	447	461	99	3.15e-87	273	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|13protein.faa|XEO05633.1	DEG10050356	38.865	458	447	461	99	1.17e-87	274	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|14protein.faa|XEO07674.1	DEG10050356	38.562	459	447	461	99	9.48e-88	274	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|15protein.faa|XEO10148.1	DEG10050356	38.428	458	447	461	99	2.54e-87	273	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|16protein.faa|MHV9374803.1	DEG10050356	36.044	455	447	461	99	1.25e-85	268	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|17protein.faa|MHV9403115.1	DEG10050356	36.703	455	447	461	99	2.49e-87	273	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|18protein.faa|MIL4502479.1	DEG10050356	36.564	454	447	461	99	2.59e-88	275	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|19protein.faa|SPM45649.1	DEG10050356	37.908	459	447	461	99	2.10e-86	270	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|20protein.faa|SPP23908.1	DEG10050356	38.210	458	447	461	99	2.62e-88	275	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|8protein.faa|QES96417.1	DEG10050356	36.344	454	447	461	99	2.52e-87	273	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|9protein.faa|XAF72306.1	DEG10050356	36.344	454	447	461	99	4.49e-87	272	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|Gilliam|KJV52215.1	DEG10050356	38.902	419	418	461	97	3.23e-79	251	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|Kato	DEG10050356	36.484	455	447	461	99	5.03e-88	275	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|TA716|KJV72819.1	DEG10050356	38.646	458	447	461	99	8.85e-89	276	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|TA763|KJV75740.1	DEG10050356	38.210	458	447	461	99	2.62e-88	275	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|UT144|KJW07235.1	DEG10050356	38.562	459	447	461	99	3.44e-89	278	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000417|UT76|KJV91362.1	DEG10050356	36.564	454	447	461	99	2.59e-88	275	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000418|10protein.faa|XAF74503.1	DEG10440014	37.445	227	312	250	71	4.26e-36	129	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|11protein.faa|XEO02277.1	DEG10440014	37.445	227	312	250	71	1.70e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|12protein.faa|XEO03623.1	DEG10440014	37.885	227	312	250	71	1.79e-37	132	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|13protein.faa|XEO05634.1	DEG10440014	37.445	227	312	250	71	1.70e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|14protein.faa|XEO07675.1	DEG10440014	37.445	227	312	250	71	1.70e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|15protein.faa|XEO10149.1	DEG10440014	37.885	227	312	250	71	1.22e-37	133	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|16protein.faa|MHV9374804.1	DEG10440014	37.004	227	312	250	71	6.64e-36	129	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|17protein.faa|MHV9403116.1	DEG10440014	37.445	227	312	250	71	1.27e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|18protein.faa|MIL4502480.1	DEG10440014	37.445	227	312	250	71	1.17e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|19protein.faa|SPM45648.1	DEG10440014	37.445	227	312	250	71	9.41e-37	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|20protein.faa|SPP23909.1	DEG10440014	37.445	227	312	250	71	1.76e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|8protein.faa|QES96418.1	DEG10440014	37.445	227	312	250	71	4.26e-36	129	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|9protein.faa|XAF72307.1	DEG10440014	37.445	227	312	250	71	1.56e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|Gilliam|KJV52213.1	DEG10440014	37.885	227	312	250	71	3.34e-37	132	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|Kato	DEG10440014	37.885	227	312	250	71	3.95e-37	132	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|Sido|KJW05812.1	DEG10440014	38.326	227	312	250	71	4.81e-38	134	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|TA716|KJV72824.1	DEG10440014	38.326	227	312	250	71	1.58e-38	135	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|TA763|KJV75735.1	DEG10440014	37.445	227	312	250	71	1.76e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|UT144|KJW07236.1	DEG10440014	37.445	227	312	250	71	1.70e-36	130	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000418|UT76|KJV91354.1	DEG10350013	40.323	62	85	310	73	6.10e-07	44.3	xerC	COG4973L	-	site-specific tyrosine recombinase XerC	Burkholderia pseudomallei K96243
+OG0000419|10protein.faa|XAF74504.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|11protein.faa|XEO02278.1	DEG10440015	50.000	128	143	148	90	1.17e-38	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|12protein.faa|XEO03624.1	DEG10440015	50.000	128	143	148	90	1.93e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|13protein.faa|XEO05635.1	DEG10440015	50.000	128	143	148	90	1.17e-38	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|14protein.faa|XEO07676.1	DEG10440015	50.000	128	143	148	90	1.17e-38	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|15protein.faa|XEO10150.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|16protein.faa|MHV9374805.1	DEG10440015	50.000	128	143	148	90	1.75e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|17protein.faa|MHV9403117.1	DEG10440015	50.000	128	143	148	90	1.17e-38	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|18protein.faa|MIL4502481.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|19protein.faa|SPM45647.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|20protein.faa|SPP23910.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|8protein.faa|QES96419.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|9protein.faa|XAF72308.1	DEG10440015	50.000	128	143	148	90	1.75e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|Gilliam|KJV52212.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|Kato	DEG10440015	50.000	128	143	148	90	1.75e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|Sido|KJW05798.1	DEG10440015	50.000	128	143	148	90	7.91e-39	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|TA716|KJV72825.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|TA763|KJV75716.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|UT144|KJW07237.1	DEG10440015	50.000	128	143	148	90	1.17e-38	127	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000419|UT76|KJV91346.1	DEG10440015	50.000	128	143	148	90	1.83e-38	126	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000420|10protein.faa|XAF74505.1	DEG10180595	56.140	171	175	176	98	4.53e-66	199	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|11protein.faa|XEO02279.1	DEG10180595	56.725	171	175	176	98	2.70e-67	202	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|12protein.faa|XEO03625.1	DEG10180595	56.725	171	175	176	98	2.18e-66	199	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|13protein.faa|XEO05636.1	DEG10180595	56.725	171	175	176	98	2.70e-67	202	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|14protein.faa|XEO07677.1	DEG10180595	56.140	171	175	176	98	5.83e-66	198	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|15protein.faa|XEO10151.1	DEG10180595	56.725	171	175	176	98	1.32e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|16protein.faa|MHV9374806.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|17protein.faa|MHV9403118.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|18protein.faa|MIL4502482.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|19protein.faa|SPM45646.1	DEG10180595	56.140	171	175	176	98	4.82e-67	201	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|20protein.faa|SPP23911.1	DEG10180595	56.725	171	175	176	98	2.18e-66	199	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|8protein.faa|QES96420.1	DEG10180595	56.140	171	175	176	98	4.53e-66	199	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|9protein.faa|XAF72309.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|Gilliam|KJV52192.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|Kato	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|Sido|KJW05797.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|TA716|KJV72820.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|TA763|KJV75767.1	DEG10180595	56.725	171	175	176	98	2.18e-66	199	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|UT144|KJW07238.1	DEG10180595	56.725	171	175	176	98	1.33e-66	200	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000420|UT76|KJV91348.1	DEG10200011	59.649	114	126	177	90	3.59e-46	146	-	COG0221C	-	inorganic pyrophosphatase	Caulobacter crescentus
+OG0000422|14protein.faa|XEO07679.1	DEG10050140	30.032	313	312	322	97	5.19e-33	123	rluC	COG0564J	-	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+OG0000422|19protein.faa|SPM45644.1	DEG10050140	30.682	264	312	322	83	1.66e-33	124	rluC	COG0564J	-	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+OG0000422|Kato	DEG10050140	31.061	264	312	322	83	1.37e-33	124	rluC	COG0564J	-	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+OG0000422|Sido|KJW05799.1	DEG10050140	30.682	264	312	322	83	9.00e-33	122	rluC	COG0564J	-	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+OG0000427|10protein.faa|XAF74551.1	DEG10110045	31.193	218	224	292	97	5.75e-27	103	ybeX	COG4535P	General function prediction only	hypothetical protein, containing CBS domain	Salmonella typhimurium LT2
+OG0000427|16protein.faa|MHV9375452.1	DEG10220068	30.275	218	247	442	83	1.92e-25	102	-	COG1253R	-	hypothetical protein	Porphyromonas gingivalis ATCC 33277
+OG0000427|Gilliam|KJV52674.1	DEG10220068	30.137	219	251	442	82	2.67e-25	102	-	COG1253R	-	hypothetical protein	Porphyromonas gingivalis ATCC 33277
+OG0000427|UT144|KJW06289.1	DEG10340195	30.830	253	304	439	81	3.61e-22	94.7	-	-	-	putative transmembrane CorC/HlyC family transporter associated protein	Bacteroides fragilis 638R
+OG0000427|UT76|KJV70053.1	DEG10340195	30.712	267	304	439	86	1.34e-22	95.9	-	-	-	putative transmembrane CorC/HlyC family transporter associated protein	Bacteroides fragilis 638R
+OG0000428|10protein.faa|XAF74561.1	DEG10270142	36.308	493	686	552	70	3.32e-104	327	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|11protein.faa|XEO01682.1	DEG10270142	36.308	493	686	552	70	1.10e-103	326	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|12protein.faa|XEO03698.1	DEG10270142	36.308	493	686	552	70	2.15e-104	328	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|13protein.faa|XEO06722.1	DEG10270142	36.308	493	686	552	70	1.10e-103	326	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|14protein.faa|XEO07404.1	DEG10270142	36.308	493	686	552	70	3.71e-105	330	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|15protein.faa|XEO09121.1	DEG10270142	36.308	493	686	552	70	2.23e-105	330	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|16protein.faa|MHV9375463.1	DEG10270142	36.308	493	686	552	70	2.86e-104	327	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|17protein.faa|MHV9403773.1	DEG10270142	36.308	493	686	552	70	2.86e-104	327	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|18protein.faa|MIL4502545.1	DEG10270142	36.308	493	686	552	70	4.64e-105	329	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|19protein.faa|SPM46293.1	DEG10270142	36.308	493	686	552	70	3.48e-105	330	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|20protein.faa|SPP25226.1	DEG10270142	36.105	493	686	552	70	1.22e-104	328	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|8protein.faa|QES96461.1	DEG10270142	36.308	493	686	552	70	3.32e-104	327	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|9protein.faa|XAF71922.1	DEG10270142	36.308	493	686	552	70	3.48e-105	330	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|Gilliam|KJV51643.1	DEG10270142	36.308	493	686	552	70	1.56e-104	328	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|Kato	DEG10270142	36.308	493	686	552	70	1.50e-105	331	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|Sido|KJV99988.1	DEG10270142	36.105	493	686	552	70	6.18e-105	329	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|TA716|KJV77630.1	DEG10270142	36.235	494	686	552	70	1.59e-104	328	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|TA763|KJV75954.1	DEG10270142	36.105	493	686	552	70	1.22e-104	328	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|UT144|KJW07786.1	DEG10270142	36.308	493	686	552	70	2.40e-105	330	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000428|UT76|KJV97387.1	DEG10270142	36.308	493	686	552	70	4.64e-105	329	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000429|10protein.faa|XAF74562.1	DEG10200004	43.678	87	90	96	97	8.30e-18	70.5	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|11protein.faa|XEO01681.1	DEG10200004	43.678	87	90	96	97	5.67e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|12protein.faa|XEO03699.1	DEG10200004	43.678	87	90	96	97	5.99e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|13protein.faa|XEO06721.1	DEG10200004	43.678	87	90	96	97	5.67e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|14protein.faa|XEO07403.1	DEG10200004	43.678	87	90	96	97	5.99e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|15protein.faa|XEO09122.1	DEG10200004	43.678	87	90	96	97	2.27e-18	71.6	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|16protein.faa|MHV9375464.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|17protein.faa|MHV9403774.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|18protein.faa|MIL4502546.1	DEG10200004	43.678	87	90	96	97	8.30e-18	70.5	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|19protein.faa|SPM46292.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|20protein.faa|SPP25225.1	DEG10200004	43.678	87	90	96	97	5.99e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|8protein.faa|QES96462.1	DEG10200004	43.678	87	90	96	97	8.30e-18	70.5	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|9protein.faa|XAF71921.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|Gilliam|KJV51646.1	DEG10200004	43.678	87	90	96	97	5.99e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|Kato	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|Sido|KJV99984.1	DEG10200004	43.678	87	90	96	97	6.25e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|TA716|KJV77610.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|TA763|KJV75969.1	DEG10200004	43.678	87	90	96	97	5.99e-18	70.9	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|UT144|KJW07787.1	DEG10200004	43.678	87	90	96	97	4.09e-18	71.2	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000429|UT76|KJV97457.1	DEG10200004	43.678	87	90	96	97	8.30e-18	70.5	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+OG0000430|10protein.faa|XAF74563.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|11protein.faa|XEO01680.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|12protein.faa|XEO03700.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|13protein.faa|XEO06720.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|14protein.faa|XEO07402.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|15protein.faa|XEO09123.1	DEG10460163	64.286	126	145	138	87	3.75e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|16protein.faa|MHV9375465.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|17protein.faa|MHV9403775.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|18protein.faa|MIL4502547.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|19protein.faa|SPM46291.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|20protein.faa|SPP25224.1	DEG10460163	64.286	126	145	138	87	7.23e-58	175	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|8protein.faa|QES96463.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|9protein.faa|XAF71920.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|Gilliam|KJV51637.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|Kato	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|Sido|KJV99983.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|TA716|KJV77637.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|TA763|KJV75952.1	DEG10460163	64.286	126	145	138	87	7.23e-58	175	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|UT144|KJW07788.1	DEG10460163	64.286	126	145	138	87	4.32e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000430|UT76|KJV97436.1	DEG10460163	64.286	126	145	138	87	3.55e-58	176	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000431|10protein.faa|XAF74564.1	DEG10450203	55.132	341	342	336	99	7.85e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|11protein.faa|XEO01679.1	DEG10450203	55.000	340	342	336	99	1.54e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|12protein.faa|XEO03701.1	DEG10450203	55.000	340	342	336	99	2.42e-132	379	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|13protein.faa|XEO06719.1	DEG10450203	55.000	340	342	336	99	1.54e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|14protein.faa|XEO07401.1	DEG10450203	55.132	341	342	336	99	1.15e-131	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|15protein.faa|XEO09124.1	DEG10450203	55.132	341	342	336	99	8.12e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|16protein.faa|MHV9375466.1	DEG10450203	55.000	340	342	336	99	1.37e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|17protein.faa|MHV9403776.1	DEG10450203	55.000	340	342	336	99	1.37e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|18protein.faa|MIL4502548.1	DEG10450203	55.132	341	342	336	99	7.85e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|19protein.faa|SPM46290.1	DEG10450203	55.132	341	342	336	99	1.15e-131	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|20protein.faa|SPP25223.1	DEG10450203	55.132	341	342	336	99	1.55e-131	377	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|8protein.faa|QES96464.1	DEG10450203	55.132	341	342	336	99	7.85e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|9protein.faa|XAF71919.1	DEG10450203	55.132	341	342	336	99	7.85e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|Gilliam|KJV51645.1	DEG10450203	55.294	340	342	336	99	3.42e-133	382	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|Kato	DEG10450203	55.000	340	342	336	99	1.37e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|Sido|KJV99991.1	DEG10450203	54.706	340	342	336	99	2.47e-131	377	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|TA716|KJV77615.1	DEG10450203	55.132	341	342	336	99	1.15e-131	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|TA763|KJV75949.1	DEG10450203	55.132	341	342	336	99	1.55e-131	377	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|UT144|KJW07789.1	DEG10450203	55.000	340	342	336	99	1.21e-132	380	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000431|UT76|KJV97384.1	DEG10450203	55.132	341	342	336	99	7.85e-132	378	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000432|10protein.faa|XAF74565.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|11protein.faa|XEO01678.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|12protein.faa|XEO03702.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|13protein.faa|XEO06718.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|14protein.faa|XEO07400.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|15protein.faa|XEO09125.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|16protein.faa|MHV9375467.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|17protein.faa|MHV9403777.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|18protein.faa|MIL4502549.1	DEG10460161	55.000	120	126	129	95	9.32e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|19protein.faa|SPM46289.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|20protein.faa|SPP25222.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|8protein.faa|QES96465.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|9protein.faa|XAF71918.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|Gilliam|KJV51641.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|Kato	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|Sido|KJV99986.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|TA716|KJV77609.1	DEG10460161	54.167	120	126	129	95	2.85e-49	152	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|TA763|KJV75959.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|UT144|KJW07790.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000432|UT76|KJV97428.1	DEG10460161	55.000	120	126	129	95	9.63e-50	154	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000433|10protein.faa|XAF74566.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|11protein.faa|XEO01677.1	DEG10280161	59.016	122	125	122	98	2.74e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|12protein.faa|XEO03703.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|13protein.faa|XEO06717.1	DEG10280161	59.016	122	125	122	98	2.74e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|14protein.faa|XEO07399.1	DEG10280161	58.197	122	125	122	98	7.03e-49	151	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|15protein.faa|XEO09126.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|16protein.faa|MHV9375468.1	DEG10280161	58.197	122	125	122	98	7.03e-49	151	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|17protein.faa|MHV9403778.1	DEG10280161	58.197	122	125	122	98	7.03e-49	151	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|18protein.faa|MIL4502550.1	DEG10280161	58.197	122	125	122	98	7.03e-49	151	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|19protein.faa|SPM46288.1	DEG10280161	58.197	122	125	122	98	4.02e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|20protein.faa|SPP25221.1	DEG10280161	59.016	122	125	122	98	2.74e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|8protein.faa|QES96466.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|9protein.faa|XAF71917.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|Kato	DEG10280161	58.197	122	125	122	98	7.03e-49	151	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|Sido|KJV99989.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|TA716|KJV77639.1	DEG10280161	58.197	122	125	122	98	3.94e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|TA763|KJV76056.1	DEG10280161	59.016	122	125	122	98	2.74e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|UT144|KJW07791.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000433|UT76|KJV97431.1	DEG10280161	59.016	122	125	122	98	4.20e-49	152	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000434|10protein.faa|XAF74567.1	DEG10140221	40.758	211	210	214	98	1.72e-41	139	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|11protein.faa|XEO01676.1	DEG10140221	40.758	211	210	214	98	1.91e-41	139	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|12protein.faa|XEO03704.1	DEG10140221	38.647	207	214	214	95	1.73e-40	136	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|13protein.faa|XEO06716.1	DEG10140221	40.758	211	210	214	98	1.91e-41	139	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|14protein.faa|XEO07398.1	DEG10140221	40.284	211	210	214	98	2.11e-41	138	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|15protein.faa|XEO09127.1	DEG10140221	40.284	211	210	214	98	6.27e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|16protein.faa|MHV9375469.1	DEG10140221	39.130	207	214	214	95	5.51e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|17protein.faa|MHV9403779.1	DEG10140221	39.130	207	214	214	95	1.01e-40	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|18protein.faa|MIL4502551.1	DEG10140221	40.758	211	210	214	98	1.72e-41	139	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|19protein.faa|SPM46287.1	DEG10140221	39.130	207	214	214	95	4.59e-41	138	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|20protein.faa|SPP25220.1	DEG10140221	40.284	211	210	214	98	2.53e-41	138	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|8protein.faa|QES96467.1	DEG10140221	39.614	207	214	214	95	2.88e-41	138	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|9protein.faa|XAF71916.1	DEG10140221	39.130	207	214	214	95	9.06e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|Gilliam|KJV51630.1	DEG10140221	41.346	208	202	214	100	3.13e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|Kato	DEG10140221	40.284	211	210	214	98	6.34e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|Sido|KJV99987.1	DEG10140221	39.130	207	214	214	95	3.84e-40	135	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|TA716|KJV77651.1	DEG10140221	39.130	207	214	214	95	4.79e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|TA763|KJV75950.1	DEG10140221	40.284	211	210	214	98	2.53e-41	138	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|UT144|KJW07792.1	DEG10140221	39.130	207	214	214	95	9.06e-41	137	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000434|UT76|KJV97406.1	DEG10140221	40.758	211	210	214	98	1.72e-41	139	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000435|10protein.faa|XAF74568.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|11protein.faa|XEO01675.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|12protein.faa|XEO03705.1	DEG10410389	51.501	433	435	443	99	9.52e-152	437	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|13protein.faa|XEO06715.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|14protein.faa|XEO07397.1	DEG10410389	51.270	433	435	443	99	7.74e-152	437	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|15protein.faa|XEO09128.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|16protein.faa|MHV9375470.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|17protein.faa|MHV9403780.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|18protein.faa|MIL4502552.1	DEG10410389	51.732	433	435	443	99	8.20e-153	439	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|19protein.faa|SPM46286.1	DEG10410389	51.740	431	434	443	99	9.49e-152	436	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|20protein.faa|SPP25219.1	DEG10410389	51.270	433	435	443	99	7.66e-152	437	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|8protein.faa|QES96468.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|9protein.faa|XAF71915.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|Gilliam|KJV51640.1	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|Kato	DEG10410389	51.501	433	435	443	99	2.63e-152	438	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|Sido|KJV99990.1	DEG10410389	51.429	175	175	443	100	1.45e-59	190	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|TA716|KJV77664.1	DEG10410389	50.808	433	435	443	99	1.13e-150	434	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|TA763|KJV75991.1	DEG10410389	51.270	433	435	443	99	7.66e-152	437	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|UT144|KJW07793.1	DEG10410389	46.980	149	150	443	99	1.07e-45	153	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000435|UT76|KJV97459.1	DEG10410389	51.732	433	435	443	99	8.20e-153	439	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000445|10protein.faa|XAF74644.1	DEG10280268	48.951	429	450	491	95	7.16e-150	434	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|11protein.faa|XEO01612.1	DEG10280268	48.951	429	450	491	95	3.16e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|12protein.faa|XEO04275.1	DEG10280268	49.184	429	450	491	95	1.37e-150	436	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|13protein.faa|XEO06579.1	DEG10280268	48.951	429	450	491	95	3.16e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|14protein.faa|XEO07329.1	DEG10280268	49.184	429	450	491	95	1.65e-150	436	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|15protein.faa|XEO09791.1	DEG10280268	49.184	429	450	491	95	8.21e-151	437	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|16protein.faa|MHV9375654.1	DEG10280268	49.184	429	450	491	95	4.20e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|17protein.faa|MHV9404007.1	DEG10280268	49.184	429	450	491	95	4.20e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|18protein.faa|MIL4502660.1	DEG10280268	48.951	429	450	491	95	1.15e-149	434	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|19protein.faa|SPM46455.1	DEG10280268	48.485	429	450	491	95	9.74e-149	431	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|20protein.faa|SPP25089.1	DEG10280268	48.951	429	450	491	95	2.90e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|8protein.faa|QES96524.1	DEG10280268	49.184	429	450	491	95	1.46e-150	436	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|9protein.faa|XAF73260.1	DEG10280268	48.951	429	450	491	95	7.16e-150	434	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|Gilliam|KJV53868.1	DEG10280268	48.252	429	450	491	95	3.32e-149	432	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|Kato	DEG10280268	49.184	429	450	491	95	8.21e-151	437	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|Sido|KJW01904.1	DEG10280268	49.184	429	450	491	95	3.48e-151	437	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|TA716|KJV73732.1	DEG10280268	48.485	429	450	491	95	9.74e-149	431	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|TA763|KJV74231.1	DEG10280268	48.951	429	450	491	95	2.90e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|UT144|KJW06921.1	DEG10280268	49.184	429	450	491	95	3.57e-150	435	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000445|UT76|KJV97308.1	DEG10280268	52.665	319	324	491	98	5.15e-119	350	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000448|10protein.faa|XAF74647.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|11protein.faa|XEO01616.1	DEG10410366	43.085	188	211	220	89	7.88e-58	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|12protein.faa|XEO04261.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|13protein.faa|XEO06576.1	DEG10410366	43.085	188	211	220	89	7.88e-58	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|14protein.faa|XEO07332.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|15protein.faa|XEO09795.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|16protein.faa|MHV9375657.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|17protein.faa|MHV9404010.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|18protein.faa|MIL4502663.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|19protein.faa|SPM45068.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|20protein.faa|SPP25092.1	DEG10450097	41.237	194	221	220	88	2.65e-56	177	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|8protein.faa|QES96527.1	DEG10450097	41.753	194	221	220	88	2.56e-58	182	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|9protein.faa|XAF73263.1	DEG10450097	41.753	194	221	220	88	1.77e-57	180	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|Gilliam|KJV53876.1	DEG10450097	41.753	194	221	220	88	3.82e-58	182	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|Kato	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|Sido|KJW01908.1	DEG10450097	43.299	194	221	220	88	1.90e-59	185	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|TA716|KJV76505.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000448|TA763|KJV74228.1	DEG10450097	41.237	194	221	220	88	2.65e-56	177	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|UT144|KJW07228.1	DEG10450097	41.753	194	221	220	88	1.03e-57	181	gmk	-	-	guanylate kinase	NC_003062
+OG0000448|UT76|KJV97320.1	DEG10410366	43.085	188	221	220	85	1.09e-57	181	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+OG0000450|10protein.faa|XAF74667.1	DEG10450241	31.263	467	469	477	97	3.17e-67	222	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|11protein.faa|XEO01818.1	DEG10410443	31.891	439	469	479	92	2.03e-65	217	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|12protein.faa|XEO03478.1	DEG10450241	31.263	467	469	477	97	1.87e-67	222	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|13protein.faa|XEO05138.1	DEG10410443	31.891	439	469	479	92	2.03e-65	217	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|14protein.faa|XEO08179.1	DEG10450241	31.624	468	471	477	97	5.32e-68	224	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|15protein.faa|XEO09062.1	DEG10410443	32.118	439	469	479	92	5.91e-66	218	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|16protein.faa|MHV9374798.1	DEG10450241	31.263	467	469	477	97	5.04e-67	221	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|17protein.faa|MHV9403110.1	DEG10450241	31.263	467	469	477	97	5.04e-67	221	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|18protein.faa|MIL4502683.1	DEG10410443	31.624	468	469	479	98	7.43e-68	223	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|19protein.faa|SPM46132.1	DEG10410443	31.624	468	469	479	98	4.04e-66	219	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|20protein.faa|SPP24512.1	DEG10410443	32.118	439	469	479	92	2.34e-66	219	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|8protein.faa|QES96545.1	DEG10450241	31.263	467	469	477	97	3.17e-67	222	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|9protein.faa|XAF72544.1	DEG10410443	31.891	439	469	479	92	1.04e-65	218	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|Gilliam|KJV54304.1	DEG10450241	31.263	467	469	477	97	1.97e-68	225	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|Kato	DEG10410443	32.574	439	469	479	92	5.41e-68	224	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|Sido|KJV99884.1	DEG10410443	30.556	468	469	479	98	4.90e-65	216	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|TA716|KJV77465.1	DEG10450241	30.835	467	469	477	97	1.55e-65	217	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|TA763|KJV74534.1	DEG10410443	32.118	439	469	479	92	2.34e-66	219	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000450|UT144|KJW07537.1	DEG10450241	31.049	467	469	477	97	2.61e-66	219	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000450|UT76|KJV97304.1	DEG10410443	31.624	468	469	479	98	7.43e-68	223	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+OG0000451|10protein.faa|XAF74668.1	DEG10460380	34.120	466	489	483	94	8.59e-87	273	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|11protein.faa|XEO01817.1	DEG10460380	33.691	466	489	483	94	8.23e-87	273	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|12protein.faa|XEO03477.1	DEG10460380	34.607	471	489	483	94	5.09e-87	274	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|13protein.faa|XEO05137.1	DEG10460380	33.691	466	489	483	94	8.23e-87	273	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|14protein.faa|XEO08178.1	DEG10460380	33.262	466	489	483	94	1.30e-83	265	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|15protein.faa|XEO09063.1	DEG10460380	34.120	466	501	483	92	5.16e-88	277	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|16protein.faa|MHV9374797.1	DEG10460380	33.906	466	489	483	94	3.16e-86	272	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|17protein.faa|MHV9403109.1	DEG10460380	33.906	466	489	483	94	3.16e-86	272	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|18protein.faa|MIL4502684.1	DEG10460380	33.906	466	489	483	94	2.95e-87	275	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|19protein.faa|SPM46133.1	DEG10460380	33.906	466	489	483	94	1.72e-86	273	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|20protein.faa|SPP24511.1	DEG10460380	33.691	466	489	483	94	2.80e-87	275	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|8protein.faa|QES96546.1	DEG10460380	33.906	466	489	483	94	9.92e-88	276	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|9protein.faa|XAF72543.1	DEG10460380	32.976	467	489	483	94	3.82e-84	266	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|Gilliam|KJV54200.1	DEG10460380	34.416	462	489	483	93	2.18e-86	273	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|Kato	DEG10460380	33.906	466	489	483	94	1.52e-87	275	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|Sido|KJV99880.1	DEG10460380	34.120	466	488	483	95	7.22e-86	271	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|TA716|KJV77436.1	DEG10460380	33.906	466	489	483	94	2.38e-87	275	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|TA763|KJV74513.1	DEG10460380	33.691	466	489	483	94	2.80e-87	275	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|UT144|KJW07536.1	DEG10460380	33.262	466	489	483	94	1.33e-83	265	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000451|UT76|KJV93098.1	DEG10410444	34.268	321	354	485	89	2.51e-47	166	-	COG0769	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Rhodopseudomonas palustris CGA009
+OG0000452|10protein.faa|XAF74672.1	DEG10450015	45.067	375	377	377	99	2.03e-125	365	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|11protein.faa|XEO01813.1	DEG10450015	45.067	375	377	377	99	1.63e-125	365	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|12protein.faa|XEO03473.1	DEG10450015	45.093	377	377	377	99	6.67e-126	366	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|13protein.faa|XEO05133.1	DEG10450015	45.067	375	377	377	99	1.63e-125	365	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|14protein.faa|XEO08174.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|15protein.faa|XEO09067.1	DEG10450015	45.333	375	377	377	99	4.76e-126	366	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|16protein.faa|MHV9374793.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|17protein.faa|MHV9403105.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|18protein.faa|MIL4502688.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|19protein.faa|SPM46137.1	DEG10450015	44.800	375	377	377	99	5.23e-125	364	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|20protein.faa|SPP24507.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|8protein.faa|QES96550.1	DEG10450015	45.067	375	377	377	99	2.03e-125	365	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|9protein.faa|XAF72539.1	DEG10450015	45.067	375	377	377	99	3.03e-125	364	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|Gilliam|KJV54197.1	DEG10450015	45.333	375	377	377	99	3.58e-126	367	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|Kato	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|Sido|KJW05772.1	DEG10450015	45.067	375	377	377	99	1.03e-124	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|TA716|KJV77447.1	DEG10450015	44.800	375	377	377	99	5.26e-124	361	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|TA763|KJV74538.1	DEG10450015	44.800	375	377	377	99	7.25e-125	363	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|UT144|KJW07532.1	DEG10450015	45.067	375	377	377	99	2.55e-125	365	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000452|UT76|KJV93097.1	DEG10450015	42.593	270	272	377	98	1.70e-84	256	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+OG0000453|10protein.faa|XAF74717.1	DEG10460193	41.333	450	448	449	99	1.55e-120	358	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|11protein.faa|XEO03122.1	DEG10460193	41.556	450	448	449	99	2.47e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|12protein.faa|XEO05027.1	DEG10460193	41.556	450	448	449	99	8.64e-122	361	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|13protein.faa|XEO06866.1	DEG10460193	41.556	450	448	449	99	2.47e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|14protein.faa|XEO08566.1	DEG10460193	41.333	450	448	449	99	2.03e-120	357	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|15protein.faa|XEO10422.1	DEG10460193	41.333	450	451	449	98	3.28e-120	357	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|16protein.faa|MHV9375703.1	DEG10460193	41.333	450	448	449	99	1.45e-120	358	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|17protein.faa|MHV9404056.1	DEG10460193	41.333	450	448	449	99	1.45e-120	358	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|18protein.faa|MIL4502738.1	DEG10460193	41.556	450	448	449	99	1.52e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|19protein.faa|SPM44830.1	DEG10460193	41.778	450	448	449	99	2.59e-122	362	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|20protein.faa|SPP24915.1	DEG10460193	41.778	450	448	449	99	4.60e-122	362	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|8protein.faa|QES96580.1	DEG10460193	41.333	450	448	449	99	1.55e-120	358	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|9protein.faa|XAF73381.1	DEG10460193	41.556	450	448	449	99	1.22e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|Gilliam|KJV52166.1	DEG10460193	41.111	450	448	449	99	3.84e-120	357	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|Kato	DEG10460193	41.556	450	448	449	99	1.33e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|Sido|KJW04811.1	DEG10460193	41.556	450	448	449	99	1.15e-120	358	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|TA716|KJV76981.1	DEG10460193	41.333	450	448	449	99	2.72e-120	357	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|TA763|KJV75403.1	DEG10460193	41.778	450	448	449	99	4.60e-122	362	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|UT144|KJW06356.1	DEG10460193	42.000	450	448	449	99	6.40e-123	364	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000453|UT76|KJV96942.1	DEG10460193	41.556	450	448	449	99	1.52e-121	360	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000459|10protein.faa|XAF74949.1	DEG10200306	59.348	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|11protein.faa|XEO03151.1	DEG10200306	59.565	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|12protein.faa|XEO04998.1	DEG10200306	59.565	460	464	463	99	0.0	559	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|13protein.faa|XEO06898.1	DEG10200306	59.565	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|14protein.faa|XEO07275.1	DEG10200306	58.913	460	466	463	99	0.0	555	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|15protein.faa|XEO10484.1	DEG10200306	59.130	460	464	463	99	0.0	553	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|16protein.faa|MHV9375649.1	DEG10200306	59.348	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|17protein.faa|MHV9404001.1	DEG10200306	59.348	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|18protein.faa|MIL4502611.1	DEG10200306	59.348	460	464	463	99	0.0	558	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|19protein.faa|SPM45046.1	DEG10200306	58.913	460	466	463	99	0.0	554	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|20protein.faa|SPP23752.1	DEG10200306	58.696	460	466	463	99	0.0	552	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|8protein.faa|QES96514.1	DEG10200306	59.130	460	466	463	99	0.0	556	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|9protein.faa|XAF73379.1	DEG10200306	58.696	460	464	463	99	0.0	551	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|Gilliam|KJV52014.1	DEG10460256	58.756	434	445	464	98	0.0	533	fumC	-	-	class II fumarate hydratase	Brevundimonas subvibrioides ATCC 15264
+OG0000459|Kato	DEG10200306	58.913	460	466	463	99	0.0	553	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|Sido|KJW03958.1	DEG10200306	58.478	460	466	463	99	0.0	551	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|TA716|KJV77180.1	DEG10200306	58.261	460	466	463	99	0.0	551	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|TA763|KJV74393.1	DEG10200306	58.696	460	466	463	99	0.0	552	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|UT144|KJW06006.1	DEG10200306	59.130	460	466	463	99	0.0	555	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000459|UT76|KJV97249.1	DEG10200306	60.494	162	166	463	98	6.15e-65	204	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+OG0000462|10protein.faa|XAF74982.1	DEG10200291	38.158	304	308	321	98	9.44e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|11protein.faa|XEO03038.1	DEG10200291	37.829	304	308	321	98	1.42e-68	215	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|12protein.faa|XEO04987.1	DEG10200291	37.624	303	308	321	98	5.16e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|13protein.faa|XEO06791.1	DEG10200291	37.829	304	308	321	98	1.42e-68	215	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|14protein.faa|XEO08565.1	DEG10200291	37.829	304	308	321	98	7.67e-68	213	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|15protein.faa|XEO09464.1	DEG10200291	37.500	304	308	321	98	2.39e-68	214	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|16protein.faa|MHV9375984.1	DEG10200291	37.500	304	308	321	98	1.35e-68	215	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|17protein.faa|MHV9404373.1	DEG10200291	37.500	304	308	321	98	1.35e-68	215	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|18protein.faa|MIL4503813.1	DEG10200291	38.158	304	308	321	98	9.04e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|19protein.faa|SPM44797.1	DEG10200291	38.158	304	308	321	98	6.76e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|20protein.faa|SPP24859.1	DEG10200291	37.829	304	308	321	98	1.05e-67	213	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|8protein.faa|QES96777.1	DEG10200291	38.158	304	308	321	98	9.44e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|9protein.faa|XAF73392.1	DEG10200291	38.158	304	308	321	98	3.16e-68	214	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|Gilliam|KJV51604.1	DEG10200291	37.500	304	308	321	98	2.60e-67	212	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|Kato	DEG10200291	38.158	304	308	321	98	3.34e-68	214	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|Sido|KJW05816.1	DEG10200291	37.624	303	308	321	98	1.76e-67	212	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|TA716|KJV76938.1	DEG10200291	38.158	304	308	321	98	6.76e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|TA763|KJV74126.1	DEG10200291	37.829	304	308	321	98	1.05e-67	213	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|UT144|KJW06211.1	DEG10200291	37.500	304	308	321	98	4.34e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000462|UT76|KJV73041.1	DEG10200291	38.158	304	308	321	98	9.04e-69	216	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000464|10protein.faa|XAF74994.1	DEG10200375	49.136	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|11protein.faa|XEO03051.1	DEG10200375	49.028	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|12protein.faa|XEO04964.1	DEG10200375	49.136	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|13protein.faa|XEO06802.1	DEG10200375	49.028	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|14protein.faa|XEO08549.1	DEG10200375	48.920	926	879	923	99	0.0	899	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|15protein.faa|XEO10482.1	DEG10200375	49.026	924	879	923	99	0.0	902	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|16protein.faa|MHV9375554.1	DEG10200375	49.026	924	879	923	99	0.0	903	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|17protein.faa|MHV9403905.1	DEG10200375	49.026	924	879	923	99	0.0	903	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|18protein.faa|MIL4502929.1	DEG10200375	49.136	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|19protein.faa|SPM45542.1	DEG10200375	49.136	926	880	923	99	0.0	905	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|20protein.faa|SPP25393.1	DEG10200375	48.920	926	880	923	99	0.0	900	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|8protein.faa|QES96791.1	DEG10200375	49.136	926	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|9protein.faa|XAF73360.1	DEG10200375	49.024	922	879	923	99	0.0	902	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|Gilliam|KJV53400.1	DEG10200375	48.812	926	879	923	99	0.0	902	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|Kato	DEG10200375	48.918	924	879	923	99	0.0	902	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|Sido|KJV97465.1	DEG10200375	48.701	924	881	923	99	0.0	897	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|TA716|KJV77542.1	DEG10200375	49.134	924	879	923	99	0.0	904	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|TA763|KJV75330.1	DEG10200375	48.920	926	879	923	99	0.0	901	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|UT144|KJW07649.1	DEG10200375	48.701	924	879	923	99	0.0	899	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000464|UT76|KJV94912.1	DEG10200375	54.108	706	696	923	98	0.0	788	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000467|10protein.faa|XAF75013.1	DEG10360315	53.024	496	497	488	99	0.0	567	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|11protein.faa|XEO02257.1	DEG10360315	53.024	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|12protein.faa|XEO03216.1	DEG10360315	53.024	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|13protein.faa|XEO05614.1	DEG10360315	53.024	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|14protein.faa|XEO07617.1	DEG10360315	52.823	496	497	488	99	0.0	566	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|15protein.faa|XEO08993.1	DEG10360315	53.024	496	497	488	99	0.0	567	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|16protein.faa|MHV9375040.1	DEG10360315	53.024	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|17protein.faa|MHV9403547.1	DEG10360315	53.024	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|18protein.faa|MIL4503244.1	DEG10360315	53.024	496	497	488	99	0.0	566	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|19protein.faa|SPM46161.1	DEG10360315	53.226	496	497	488	99	0.0	568	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|20protein.faa|SPP24454.1	DEG10360315	52.621	496	497	488	99	0.0	563	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|8protein.faa|QES96817.1	DEG10360315	53.024	496	497	488	99	0.0	567	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|9protein.faa|XAF72500.1	DEG10190267	54.286	490	497	497	98	0.0	563	ubiD	COG0043H	-	3-octaprenyl-4-hydroxybenzoate decarboxylase	Escherichia coli MG1655 II
+OG0000467|Gilliam|KJV54320.1	DEG10360315	53.024	496	497	488	99	0.0	567	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|Kato	DEG10360315	52.823	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|Sido|KJV97355.1	DEG10360315	52.621	496	497	488	99	0.0	565	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|TA716|KJV77440.1	DEG10190267	54.490	490	497	497	98	0.0	565	ubiD	COG0043H	-	3-octaprenyl-4-hydroxybenzoate decarboxylase	Escherichia coli MG1655 II
+OG0000467|TA763|KJV75092.1	DEG10360315	52.621	496	497	488	99	0.0	563	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|UT144|KJW07932.1	DEG10360315	52.800	500	499	488	99	0.0	563	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000467|UT76|KJV96853.1	DEG10360315	53.024	496	497	488	99	0.0	566	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1

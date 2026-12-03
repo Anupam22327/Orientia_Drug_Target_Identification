@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Identification and Prioritization of Potential Drug Targets in Orientia tsutsugamushi Using Comparative Orthology, Essentiality Evidence and Human Homology Screening"
+type: software
+authors:
+  - name: "Project author (name not supplied)"
+version: "1.0.0"
+keywords:
+  - Orientia tsutsugamushi
+  - comparative genomics
+  - orthology
+  - drug target screening

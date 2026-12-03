@@ -1,0 +1,10 @@
+name: orientia-targets
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.11
+  - openpyxl>=3.1
+  - pytest>=8
+  # Optional: needed only by scripts/blast/run_blastp.py
+  - blast

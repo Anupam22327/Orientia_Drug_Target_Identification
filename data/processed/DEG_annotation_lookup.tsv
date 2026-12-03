@@ -1,0 +1,773 @@
+DEG_ID	DEG_Length	Gene_Name	COG	Class	Function	Organism
+DEG10010008	212	tmk/tdk	COG0125F	pyrimidine biosynthesis	thymidylate kinase	Bacillus subtilis 168
+DEG10010021	483	gltX	COG0008J	tRNA synthetase	glutamyl-tRNA synthetase	Bacillus subtilis 168
+DEG10010056	217	adk	COG0563F	purine biosynthesis	adenylate kinase	Bacillus subtilis 168
+DEG10010060	121	rpsM	COG0099J	ribosomal protein	ribosomal protein S13	Bacillus subtilis 168
+DEG10010061	131	rpsK	COG0100J	ribosomal protein	ribosomal protein S11 (BS11)	Bacillus subtilis 168
+DEG10010064	145	rplM	COG0102J	ribosomal protein	ribosomal protein L13	Bacillus subtilis 168
+DEG10010065	130	rpsI	COG0103J	ribosomal protein	ribosomal protein S9	Bacillus subtilis 168
+DEG10010070	457	murF	COG0770M	peptidoglycan biosynthesis	UDP-N-acetylmuramoylalanyl-D-glutamyl-2,6-diaminopimelate-D-alanyl-D-alanine ligase	Bacillus subtilis 168
+DEG10010111	204	gmk	COG0194F	purine biosynthesis	guanylate kinase	Bacillus subtilis 168
+DEG10010123	446	ffh	COG0541U	secretion	signal recognition particle (SRP) like component	Bacillus subtilis 168
+DEG10010131	185	frr	COG0233J	translation	ribosome recycling factor	Bacillus subtilis 168
+DEG10010160	92	hbs	COG0776L	DNA packaging	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+DEG10010162	436	yphC/engA	COG1160R	GTP-binding	GTP-binding protein	Bacillus subtilis 168
+DEG10010189	878	alaS	COG0013J	tRNA synthetase	alanyl-tRNA synthetase	Bacillus subtilis 168
+DEG10010239	253	tpiA	COG0149G	glycolysis	triose phosphate isomerase	Bacillus subtilis 168
+DEG10010240	394	pgk	COG0126G	glycolysis	phosphoglycerate kinase	Bacillus subtilis 168
+DEG10020028	205	tmk	COG0125F	Nucleotide transport and metabolism	Thymidylate kinase homolog	Staphylococcus aureus N315
+DEG10020041	484	gltX	COG0008J	Translation, ribosomal structure, and biogenesis (J)	Glutamyl-tRNA synthetase (glutamate--tRNA ligase)	Staphylococcus aureus N315
+DEG10020067	948	uvrA	COG0178L	DNA replication/modification and repair	exinuclease ABC subunit A	Staphylococcus aureus N315
+DEG10020070	336	gap	COG0057G	Metabolism of carbohydrates and related molecules	glyceraldehyde-3-phosphate dehydrogenase	Staphylococcus aureus N315
+DEG10020071	396	pgk	COG0126G	Carbohydrate transport and metabolism (G)	Phosphoglycerate kinase	Staphylococcus aureus N315
+DEG10020072	253	tpi	COG0149G	Carbohydrate transport and metabolism (G)	Triose phosphate isomerase	Staphylococcus aureus N315
+DEG10020075	154	ssrP/smpB	COG0691O	Protein synthesis	ssrA-binding protein	Staphylococcus aureus N315
+DEG10020080	305	lipA	COG0320H	Coenzyme metabolism (F)	Lipoic acid synthetase	Staphylococcus aureus N315
+DEG10020124	455	ffh	COG0541U	Protein secretion	signal recognition particle homolog	Staphylococcus aureus N315
+DEG10020161	436	engA	COG1160R	Similar to unknown proteins	hypothetical protein, similar to GTP binding protein	Staphylococcus aureus N315
+DEG10020172	379	dnaJ	COG0484O	Post-translational modification, protein turnover, chaperones (O)	Molecular chaperones (contain C-terminal Zn finger domain)	Staphylococcus aureus N315
+DEG10020178	876	alaS	COG0013J	Protein synthesis	alanyl-tRNA synthetase	Staphylococcus aureus N315
+DEG10020194	341	gapB	COG0057G	Carbohydrate transport and metabolism (G)	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+DEG10020195	876	polA	COG0749L	DNA replication, recombination, and repair (L)	DNA polymerase I	Staphylococcus aureus N315
+DEG10020229	452	murF	COG0770M	Cell envelope biogenesis, outer membrane (M)	UDP-N-acetylmuramoylalanine-D-glutamyl-lysine-D-alanyl-D-alanine ligase	Staphylococcus aureus N315
+DEG10020248	145	rplM	COG0102J	Protein synthesis	50S ribosomal protein L13	Staphylococcus aureus N315
+DEG10020253	129	rpsK	COG0100J	Protein synthesis	30S ribosomal protein S11	Staphylococcus aureus N315
+DEG10020254	121	rpsM	COG0099J	Protein synthesis	30S ribosomal protein S13	Staphylococcus aureus N315
+DEG10020257	215	adk	COG0563F	Metabolism of nucleotides and nucleic acids	adenylate kinase	Staphylococcus aureus N315
+DEG10020299	239	gidB	COG0357M	General function prediction only (R)	Glucose inhibited division protein B	Staphylococcus aureus N315
+DEG10020300	625	gidA	COG0445D	Cell division	glucose inhibited division protein A	Staphylococcus aureus N315
+DEG10030088	392	pgk	COG0126G	-	phosphoglycerate kinase	Vibrio cholerae N16961
+DEG10030105	860	alaS	COG0013J	-	alanyl-tRNA synthetase	Vibrio cholerae N16961
+DEG10030118	130	rpsI	COG0103J	-	30S ribosomal protein S9	Vibrio cholerae N16961
+DEG10030123	148	VC0596	COG1734T	-	dnaK suppressor protein	Vibrio cholerae N16961
+DEG10030144	86	rpsT	COG0268J	-	30S ribosomal protein S20	Vibrio cholerae N16961
+DEG10030207	214	adk	COG0563F	-	adenylate kinase	Vibrio cholerae N16961
+DEG10030211	421	VC1001	COG0285H	-	folylpolyglutamate synthase/dihydrofolate synthase	Vibrio cholerae N16961
+DEG10030251	98	ihfA	COG0776L	-	integration host factor subunit alpha	Vibrio cholerae N16961
+DEG10030389	212	tmk	COG0125F	-	thymidylate kinase	Vibrio cholerae N16961
+DEG10030428	509	gltX	COG0008J	-	glutamyl-tRNA synthetase	Vibrio cholerae N16961
+DEG10030439	153	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Vibrio cholerae N16961
+DEG10030443	452	VC2253	COG0750M	-	hypothetical protein	Vibrio cholerae N16961
+DEG10030473	903	secA	COG0653U	-	preprotein translocase subunit SecA	Vibrio cholerae N16961
+DEG10030510	176	VC2545	COG0221C	-	inorganic pyrophosphatase	Vibrio cholerae N16961
+DEG10030511	128	rplQ	COG0203J	-	50S ribosomal protein L17	Vibrio cholerae N16961
+DEG10030512	330	VC2571	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Vibrio cholerae N16961
+DEG10030514	129	VC2573	COG0100J	-	30S ribosomal protein S11	Vibrio cholerae N16961
+DEG10030517	444	secY	COG0201U	-	preprotein translocase subunit SecY	Vibrio cholerae N16961
+DEG10050079	244	HI0175	COG1496S	-	hypothetical protein	Haemophilus influenzae Rd KW20
+DEG10050087	256	tatC	COG0805U	-	hypothetical protein	Haemophilus influenzae Rd KW20
+DEG10050106	325	secF	COG0341U	-	preprotein translocase subunit SecF	Haemophilus influenzae Rd KW20
+DEG10050140	322	rluC	COG0564J	-	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+DEG10050151	219	tmk/tdk	COG0125F	-	thymidylate kinase	Haemophilus influenzae Rd KW20
+DEG10050168	386	pgk	COG0126G	-	phosphoglycerate kinase	Haemophilus influenzae Rd KW20
+DEG10050171	475	aspA	COG1027E	-	aspartate ammonia-lyase	Haemophilus influenzae Rd KW20
+DEG10050260	193	HI0767	COG0742L	-	hypothetical protein	Haemophilus influenzae Rd KW20
+DEG10050286	129	rpsK/rpS11	COG0100J	-	30S ribosomal protein S11	Haemophilus influenzae Rd KW20
+DEG10050288	328	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Haemophilus influenzae Rd KW20
+DEG10050289	128	rplQ	COG0203J	-	50S ribosomal protein L17	Haemophilus influenzae Rd KW20
+DEG10050292	185	frr	COG0233J	-	ribosome recycling factor	Haemophilus influenzae Rd KW20
+DEG10050295	874	alaS	COG0013J	-	alanyl-tRNA synthetase	Haemophilus influenzae Rd KW20
+DEG10050343	161	smpB	COG0691O	-	SsrA-binding protein	Haemophilus influenzae Rd KW20
+DEG10050356	461	trmE	COG0486R	-	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+DEG10050386	148	fabZ	COG0764I	-	(3R)-hydroxymyristol (acyl carrier protein) dehydrase	Haemophilus influenzae Rd KW20
+DEG10050430	314	HI1201	COG2890J	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Haemophilus influenzae Rd KW20
+DEG10050505	464	fumC	COG0114C	-	fumarate hydratase	Haemophilus influenzae Rd KW20
+DEG10050526	130	rpsI	COG0103J	-	30S ribosomal protein S9	Haemophilus influenzae Rd KW20
+DEG10050563	292	hemK	COG2890J	-	HemK	Haemophilus influenzae Rd KW20
+DEG10050571	458	radA	COG1066O	-	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+DEG10050599	269	truA	COG0101J	-	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
+DEG10050642	208	gmk	COG0194F	-	guanylate kinase	Haemophilus influenzae Rd KW20
+DEG10060007	442	trmE	COG0486R	Protein synthesis	tRNA modification GTPase TrmE	Mycoplasma genitalium G37
+DEG10060046	145	smpB	COG0691O	Protein synthesis	SsrA-binding protein	Mycoplasma genitalium G37
+DEG10060142	214	adk	COG0563F	Purines, pyrimidines, nucleosides, and nucleotides	adenylate kinase	Mycoplasma genitalium G37
+DEG10060146	124	rpsM	COG0099J	Protein synthesis	ribosomal protein S13	Mycoplasma genitalium G37
+DEG10060153	244	truA	COG0101J	Protein synthesis	tRNA pseudouridine synthase A	Mycoplasma genitalium G37
+DEG10060176	308	MG_209	COG0564J	Protein synthesis	pseudouridine synthase, RluA family	Mycoplasma genitalium G37
+DEG10060241	411	pgk	COG0126G	Energy metabolism	phosphoglycerate kinase	Mycoplasma genitalium G37
+DEG10060242	337	gap	COG0057G	Energy metabolism	glyceraldehyde-3-phosphate dehydrogenase, type I	Mycoplasma genitalium G37
+DEG10060298	88	rpsT	COG0268J	Protein synthesis	ribosomal protein S20	Mycoplasma genitalium G37
+DEG10060312	612	gidA	COG0445D	Unknown function	glucose-inhibited division protein A	Mycoplasma genitalium G37
+DEG10060341	954	uvrA	COG0178L	DNA metabolism	excinuclease ABC, A subunit	Mycoplasma genitalium G37
+DEG10060350	244	tpiA	COG0149G	Energy metabolism	triosephosphate isomerase	Mycoplasma genitalium G37
+DEG10070030	398	pgk	COG0126G	-	phosphoglycerate kinase	Streptococcus pneumoniae
+DEG10070062	91	SP_1113	COG0776L	-	DNA-binding protein HU	Streptococcus pneumoniae
+DEG10070126	440	sulB	COG0285H	Coenzyme metabolism	Dihydrofolate synthetase	Streptococcus pneumoniae
+DEG10070195	259	tpi/tpiA	COG0149G	Carbohydrate transport and metabolism	Triose phosphate isomerase	Streptococcus pneumoniae
+DEG10070229	359	gapA	COG0057G	Carbohydrate transport and metabolism	Glyceraldehyde 3-phosphate dehydrogenase (phosphorylating)	Streptococcus pneumoniae
+DEG10070232	486	gltX	COG0008J	Translation, ribosomal structure and biogenesis	Glutamyl-tRNA synthetase (glutamate--tRNA ligase)	Streptococcus pneumoniae
+DEG10080009	89	rpsT	COG0268J	Protein Synthesis and Processing	30S ribosomal protein S20	Helicobacter pylori 26695
+DEG10080110	143	rnhA	COG0328L	DNA/RNA Synthesis and Processing	ribonuclease H	Helicobacter pylori 26695
+DEG10080188	253	HP1061	COG0805U	Conserve Hypothetical	hypothetical protein	Helicobacter pylori 26695
+DEG10080211	264	soj	COG1192D	Other	SpoOJ regulator (soj)	Helicobacter pylori 26695
+DEG10080248	116	rplQ	COG0203J	Protein Synthesis and Processing	50S ribosomal protein L17	Helicobacter pylori 26695
+DEG10080252	420	secY	COG0201U	Protein Synthesis and Processing	preprotein translocase subunit SecY	Helicobacter pylori 26695
+DEG10100040	395	dnaJ/dnaJ1	COG0484O	-	PROBABLE CHAPERONE PROTEIN DNAJ1	Mycobacterium tuberculosis H37Rv
+DEG10100163	474	fum/fumC	COG0114C	-	fumarate hydratase	Mycobacterium tuberculosis H37Rv
+DEG10100232	339	gap	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Mycobacterium tuberculosis H37Rv
+DEG10100233	412	pgk	COG0126G	-	phosphoglycerate kinase	Mycobacterium tuberculosis H37Rv
+DEG10100234	261	tpi/tpiA	COG0149G	-	triosephosphate isomerase	Mycobacterium tuberculosis H37Rv
+DEG10100295	311	xerD	COG4974L	-	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+DEG10100296	318	Rv1708	COG1192D	-	PUTATIVE INITIATION INHIBITOR PROTEIN	Mycobacterium tuberculosis H37Rv
+DEG10100350	311	lipA	COG0320H	-	lipoyl synthase	Mycobacterium tuberculosis H37Rv
+DEG10100375	382	dnaJ2	COG0484O	-	PROBABLE CHAPERONE PROTEIN DNAJ2	Mycobacterium tuberculosis H37Rv
+DEG10100385	86	rpsT	COG0268J	-	30S ribosomal protein S20	Mycobacterium tuberculosis H37Rv
+DEG10100514	949	secA/secA1	COG0653U	-	preprotein translocase subunit SecA	Mycobacterium tuberculosis H37Rv
+DEG10100612	347	parB/parA	COG1192D	-	PROBABLE CHROMOSOME PARTITIONING PROTEIN PARA	Mycobacterium tuberculosis H37Rv
+DEG10110006	495	murE	COG0769M	Cell wall/membrane/envelope biogenesis	meso-diaminopimelate-adding enzyme	Salmonella typhimurium LT2
+DEG10110030	323	secF	COG0341U	Cell motility	preprotein translocase	Salmonella typhimurium LT2
+DEG10110036	214	adk	COG0563F	Nucleotide transport and metabolism	adenylate-kinase	Salmonella typhimurium LT2
+DEG10110045	292	ybeX	COG4535P	General function prediction only	hypothetical protein, containing CBS domain	Salmonella typhimurium LT2
+DEG10110104	277	hemK	COG2890J	Translation, ribosomal structure and biogenesis	rRNA or tRNA methylase	Salmonella typhimurium LT2
+DEG10110143	490	engA	COG1160R	Function unknown	GTPase	Salmonella typhimurium LT2
+DEG10110153	876	alaS	COG0013J	Translation, ribosomal structure and biogenesis	alanyl tRNA synthetase	Salmonella typhimurium LT2
+DEG10110177	329	rpoA	COG0202K	Transcription	RNA polymerase alpha subunit	Salmonella typhimurium LT2
+DEG10110178	129	rpsK	COG0100J	Translation, ribosomal structure and biogenesis	30S ribosomal protein S11	Salmonella typhimurium LT2
+DEG10110180	443	secY	COG0201U	Cell motility	preprotein translocase subunit	Salmonella typhimurium LT2
+DEG10110206	492	yigC	COG0043H	Coenzyme transport and metabolism	3-polyprenyl-4-hydroxybenzoate decarboxylase	Salmonella typhimurium LT2
+DEG10110207	928	polA	COG0749L	Replication, recombination and repair	 DNA exonuclease	Salmonella typhimurium LT2
+DEG10120017	90	rpsT	COG0268J	translation, ribosomal structure and biogenesis	ribosomal protein S20	Francisella novicida U112
+DEG10120039	468	gltX	COG0008J	other metabolism - biosynthesis	glutamyl-tRNA synthetase	Francisella novicida U112
+DEG10120073	441	secY	COG0201U	motility, attachment and secretion structure	preprotein translocase, subunit Y, membrane protein	Francisella novicida U112
+DEG10120075	118	rpsM	COG0099J	translation, ribosomal structure and biogenesis	30S ribosomal protein S13	Francisella novicida U112
+DEG10120079	145	rplQ	COG0203J	translation, ribosomal structure and biogenesis	50S ribosomal protein L17	Francisella novicida U112
+DEG10120110	465	engA	COG1160R	putative enzymes	GTP-binding protein	Francisella novicida U112
+DEG10120133	479	murE	COG0769M	cell wall / LPS / capsule	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Francisella novicida U112
+DEG10120164	906	secA	COG0653U	motility, attachment and secretion structure	preprotein translocase, subunit A (ATPase, RNA helicase)	Francisella novicida U112
+DEG10120168	190	gmk	COG0194F	nucleotides and nucleosides metabolism	guanylate kinase	Francisella novicida U112
+DEG10120181	865	alaS	COG0013J	other metabolism - biosynthesis	alanyl-tRNA synthetase	Francisella novicida U112
+DEG10120212	173	ppa	COG0221C	carbohydrate metabolism - degradation, utilization, assimilation	inorganic pyrophosphatase	Francisella novicida U112
+DEG10120237	327	lipA	COG0320H	cofactors, prosthetic groups, electron carriers metabolism	lipoic acid synthetase	Francisella novicida U112
+DEG10120245	314	secF	COG0341U	motility, attachment and secretion structure	preprotein translocase, subunit F, membrane protein	Francisella novicida U112
+DEG10120261	143	FTN_1163	COG2867I	fatty acids and lipids metabolism	oligoketide cyclase/lipid transport protein	Francisella novicida U112
+DEG10120264	627	gidA	COG0445D	cell cycle	glucose inhibited division protein A	Francisella novicida U112
+DEG10120287	142	rplM	COG0102J	translation, ribosomal structure and biogenesis	50S ribosomal protein L13	Francisella novicida U112
+DEG10120288	129	rpsI	COG0103J	translation, ribosomal structure and biogenesis	30S ribosomoal protein S9	Francisella novicida U112
+DEG10120349	253	tpiA	COG0149G	energy metabolism	triosephosphate isomerase	Francisella novicida U112
+DEG10120375	788	nuoG	COG1034C	energy metabolism	NADH dehydrogenase I, G subunit	Francisella novicida U112
+DEG10130033	175	ppa	COG0221C	Central intermediary metabolism	inorganic pyrophosphatase	Acinetobacter baylyi ADP1
+DEG10130057	265	tpiA	COG0149G	Energy metabolism	triosephosphate isomerase	Acinetobacter baylyi ADP1
+DEG10130096	469	engA	COG1160R	-	putative GTP-binding protein EngA	Acinetobacter baylyi ADP1
+DEG10130097	322	secF	COG0341U	Protein fate	preprotein translocase, IISP family, membrane subunit	Acinetobacter baylyi ADP1
+DEG10130105	428	folC	COG0285H	Biosynthesis of cofactors, prosthetic groups, and carriers	bifunctional protein [Includes: folylpolyglutamate synthase (FPGS); dihydrofolate synthase ].	Acinetobacter baylyi ADP1
+DEG10130107	905	secA	COG0653U	Protein fate	preprotein translocase, secretion protein of IISP family	Acinetobacter baylyi ADP1
+DEG10130162	219	adk	COG0563F	-	adenylate kinase	Acinetobacter baylyi ADP1
+DEG10130165	450	rnhA-dnaQ	COG0847L	-	bifunctional protein [Includes: ribonuclease HI; DNA polymerase III ,epsilon subunit, 3-5 exonucleolytic proofreading function]	Acinetobacter baylyi ADP1
+DEG10130175	878	alaS	COG0013J	Protein synthesis	alanyl-tRNA synthetase	Acinetobacter baylyi ADP1
+DEG10130176	340	epd/gap	COG0057G	Energy metabolism	D-erythrose 4-phosphate dehydrogenase	Acinetobacter baylyi ADP1
+DEG10130197	184	frr	COG0233J	Protein synthesis	ribosome releasing factor	Acinetobacter baylyi ADP1
+DEG10130203	162	fabZ	COG0764I	Fatty acid and phospholipid metabolism	(3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase	Acinetobacter baylyi ADP1
+DEG10130204	89	rpsT	COG0268J	Protein synthesis	30S ribosomal protein S20	Acinetobacter baylyi ADP1
+DEG10130216	248	tatC	COG0805U	Protein fate	Sec-independent protein secretion pathway, component C.	Acinetobacter baylyi ADP1
+DEG10130237	395	pgk	COG0126G	Energy metabolism	phosphoglycerate kinase	Acinetobacter baylyi ADP1
+DEG10130249	336	ACIAD2029	COG2890J	-	putative adenine-specific methylase	Acinetobacter baylyi ADP1
+DEG10130371	142	rplM	COG0102J	Protein synthesis	50S ribosomal protein L13	Acinetobacter baylyi ADP1
+DEG10130376	920	polA	COG0749L	DNA metabolism	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+DEG10130403	277	pssA	COG1183I	Fatty acid and phospholipid metabolism	phosphatidylserine synthase	Acinetobacter baylyi ADP1
+DEG10130407	125	rplQ	COG0203J	Protein synthesis	50S ribosomal protein L17	Acinetobacter baylyi ADP1
+DEG10130408	335	rpoA	COG0202K	Transcription	RNA polymerase, alpha subunit	Acinetobacter baylyi ADP1
+DEG10130412	452	secY	COG0201U	Protein fate	secretion protein	Acinetobacter baylyi ADP1
+DEG10130451	207	gmk	COG0194F	-	guanylate kinase	Acinetobacter baylyi ADP1
+DEG10130458	499	murE	COG0769M	Cell envelope	UDP-N-acetylmuramoylalanyl-D-glutamate-2, 6-diaminopimelate ligase	Acinetobacter baylyi ADP1
+DEG10140009	442	trmE	COG0486R	-	tRNA modification GTPase TrmE	Mycoplasma pulmonis UAB CTIP
+DEG10140018	349	gap	COG0057G	-	Glyceraldehyde 3-phosphate dehydrogenase	Mycoplasma pulmonis UAB CTIP
+DEG10140029	230	hemK	COG2890J	-	Protoporphirogen oxidase	Mycoplasma pulmonis UAB CTIP
+DEG10140086	771	pgk	COG0126G	-	Phosphoglycerate kinase	Mycoplasma pulmonis UAB CTIP
+DEG10140088	611	gidA	COG0445D	-	Glucose-inhibited division protein A	Mycoplasma pulmonis UAB CTIP
+DEG10140135	145	smpB	COG0691O	-	SsrA-binding protein	Mycoplasma pulmonis UAB CTIP
+DEG10140169	248	tpiA	COG0149G	-	Triosephosphate isomerase	Mycoplasma pulmonis UAB CTIP
+DEG10140190	144	rplM	COG0102J	-	Ribosomal protein L13	Mycoplasma pulmonis UAB CTIP
+DEG10140221	214	adk	COG0563F	-	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+DEG10140254	89	rpsT	COG0268J	-	Ribosomal protein S20	Mycoplasma pulmonis UAB CTIP
+DEG10140291	383	dnaJ	COG0484O	-	Heat shock protein DnaJ	Mycoplasma pulmonis UAB CTIP
+DEG10150051	118	rpsM	COG0099J	Translation, post-translational modification, degradation	30S ribosomal protein S13	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150052	129	rpsK	COG0100J	Translation, post-translational modification, degradation	30S ribosomal protein S11	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150053	129	rplQ	COG0203J	Translation, post-translational modification, degradation	50S ribosomal protein L17	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150066	327	lipA/lis	COG0320H	Biosynthesis of cofactors, prosthetic groups and carriers	lipoyl synthase	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150077	306	secF	COG0341U	Protein secretion/export apparatus	preprotein translocase subunit SecF	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150084	493	engA	COG1160R	Translation, post-translational modification, degradation	GTP-binding protein EngA	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150096	185	frr	COG0233J	Translation, post-translational modification, degradation	ribosome recycling factor	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150101	146	fabZ	COG0764I	Fatty acid and phospholipid metabolism	(3R)-hydroxymyristoyl-ACP dehydratase	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150132	210	tmk	COG0125F	Nucleotide biosynthesis and metabolism	thymidylate kinase	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150188	148	rnhA	COG0328L	DNA replication, recombination, modification and repair	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150247	916	secA	COG0653U	Protein secretion/export apparatus	preprotein translocase subunit SecA	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150255	487	murE	COG0769M	Cell wall / LPS / capsule	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150258	142	rplM	COG0102J	Translation, post-translational modification, degradation	50S ribosomal protein L13	Pseudomonas aeruginosa UCBPP-PA14
+DEG10150273	91	rpsT	COG0268J	Translation, post-translational modification, degradation	30S ribosomal protein S20	Pseudomonas aeruginosa UCBPP-PA14
+DEG10160012	495	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Salmonella enterica serovar Typhi
+DEG10160023	901	secA	COG0653U	-	preprotein translocase subunit SecA	Salmonella enterica serovar Typhi
+DEG10160040	450	yaeL	COG0750M	-	zinc metallopeptidase RseP	Salmonella enterica serovar Typhi
+DEG10160043	151	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Salmonella enterica serovar Typhi
+DEG10160061	490	engA	COG1160R	-	GTP-binding protein EngA	Salmonella enterica serovar Typhi
+DEG10160067	471	gltX	COG0008J	-	glutamyl-tRNA synthetase	Salmonella enterica serovar Typhi
+DEG10160162	214	adk	COG0563F	-	adenylate kinase	Salmonella enterica serovar Typhi
+DEG10160171	323	secF	COG0341U	-	preprotein translocase subunit SecF	Salmonella enterica serovar Typhi
+DEG10160183	453	ffh	COG0541U	-	signal recognition particle protein	Salmonella enterica serovar Typhi
+DEG10160188	876	alaS	COG0013J	-	alanyl-tRNA synthetase	Salmonella enterica serovar Typhi
+DEG10160203	387	pgk	COG0126G	-	phosphoglycerate kinase	Salmonella enterica serovar Typhi
+DEG10160236	130	rpsI	COG0103J	-	30S ribosomal protein S9	Salmonella enterica serovar Typhi
+DEG10160245	492	yigC	COG0043H	-	3-octaprenyl-4-hydroxybenzoate decarboxylase	Salmonella enterica serovar Typhi
+DEG10160269	928	polA	COG0749L	-	DNA polymerase I	Salmonella enterica serovar Typhi
+DEG10160278	207	gmk	COG0194F	-	guanylate kinase	Salmonella enterica serovar Typhi
+DEG10160320	443	prlA/secY	COG0201U	-	preprotein translocase subunit SecY	Salmonella enterica serovar Typhi
+DEG10160323	129	rpsK	COG0100J	-	30S ribosomal protein S11	Salmonella enterica serovar Typhi
+DEG10160325	329	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Salmonella enterica serovar Typhi
+DEG10160326	127	rplQ	COG0203J	-	50S ribosomal protein L17	Salmonella enterica serovar Typhi
+DEG10160346	176	ppa	COG0221C	-	inorganic pyrophosphatase	Salmonella enterica serovar Typhi
+DEG10170023	205	tmk	COG0125F	Pyrimidine biosynthesis	thymidylate kinase	Staphylococcus aureus NCTC 8325
+DEG10170036	484	gltX	COG0008J	tRNA synthetase	glutamyl-tRNA synthetase	Staphylococcus aureus NCTC 8325
+DEG10170077	336	SAOUHSC_00795	COG0057G	Glycolysis	glyceraldehyde-3-phosphate dehydrogenase, type I	Staphylococcus aureus NCTC 8325
+DEG10170078	396	pgk	COG0126G	Glycolysis	phosphoglycerate kinase	Staphylococcus aureus NCTC 8325
+DEG10170079	253	tpiA	COG0149G	Glycolysis	triosephosphate isomerase	Staphylococcus aureus NCTC 8325
+DEG10170083	154	smpB	COG0691O	Translation factors	SsrA-binding protein	Staphylococcus aureus NCTC 8325
+DEG10170147	455	SAOUHSC_01207	COG0541U	Protein translocation	signal recognition particle protein	Staphylococcus aureus NCTC 8325
+DEG10170158	184	frr	COG0233J	Translation factors	ribosome recycling factor	Staphylococcus aureus NCTC 8325
+DEG10170193	90	SAOUHSC_01490	COG0776L	DNA packaging and segregation	DNA-binding protein HU, putative	Staphylococcus aureus NCTC 8325
+DEG10170194	436	engA	COG1160R	GTP binding	GTP-binding protein EngA	Staphylococcus aureus NCTC 8325
+DEG10170213	379	SAOUHSC_01682	COG0484O	Protein folding	chaperone protein DnaJ	Staphylococcus aureus NCTC 8325
+DEG10170223	876	alaS	COG0013J	tRNA synthetase	alanyl-tRNA synthetase	Staphylococcus aureus NCTC 8325
+DEG10170232	759	SAOUHSC_01746	COG0341U	Protein translocation	bifunctional preprotein translocase subunit SecD/SecF	Staphylococcus aureus NCTC 8325
+DEG10170291	452	SAOUHSC_02317	COG0770M	Peptidoglycan biosynthesis	UDP-N-acetylmuramoylalanyl-D-glutamyl-2,6-diaminopimelate--D-alanyl-D-alanyl ligase	Staphylococcus aureus NCTC 8325
+DEG10170294	146	fabZ	COG0764I	Lipids	(3R)-hydroxymyristoyl-ACP dehydratase	Staphylococcus aureus NCTC 8325
+DEG10170306	145	rplM	COG0102J	Ribosomal proteins	50S ribosomal protein L13	Staphylococcus aureus NCTC 8325
+DEG10170309	129	SAOUHSC_02486	COG0100J	Ribosomal proteins	30S ribosomal protein S11	Staphylococcus aureus NCTC 8325
+DEG10170310	121	rpsM	COG0099J	Ribosomal proteins	30S ribosomal protein S13	Staphylococcus aureus NCTC 8325
+DEG10170313	215	adk	COG0563F	Purine biosynthesis	adenylate kinase	Staphylococcus aureus NCTC 8325
+DEG10170348	625	SAOUHSC_03052	COG0445D	Cell division	tRNA uridine 5-carboxymethylaminomethyl modification enzyme GidA	Staphylococcus aureus NCTC 8325
+DEG10170349	459	trmE	COG0486R	RNA modification	tRNA modification GTPase TrmE	Staphylococcus aureus NCTC 8325
+DEG10180004	87	rpsT	COG0268J	-	30S ribosomal protein S20	Escherichia coli MG1655 I
+DEG10180016	495	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase (EC 6.3.2.13)	Escherichia coli MG1655 I
+DEG10180026	901	secA	COG0653U	-	Preprotein translocase secA subunit	Escherichia coli MG1655 I
+DEG10180047	151	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase (EC 4.2.1.-)	Escherichia coli MG1655 I
+DEG10180056	155	rnhA	COG0328L	-	Ribonuclease HI (EC 3.1.26.4)	Escherichia coli MG1655 I
+DEG10180074	323	secF	COG0341U	-	Protein-export membrane protein secF	Escherichia coli MG1655 I
+DEG10180089	214	adk	COG0563F	-	Adenylate kinase (EC 2.7.4.3)	Escherichia coli MG1655 I
+DEG10180181	213	tmk	COG0125F	-	Thymidylate kinase (EC 2.7.4.9)	Escherichia coli MG1655 I
+DEG10180206	277	hemK/prmC	COG2890J	-	Protein methyltranferase hemK (EC 2.1.1.-)	Escherichia coli MG1655 I
+DEG10180303	331	gapA	COG0057G	-	Glyceraldehyde 3-phosphate dehydrogenase A (EC 1.2.1.12)	Escherichia coli MG1655 I
+DEG10180366	471	gltX	COG0008J	-	Glutamyl-tRNA synthetase (EC 6.1.1.17)	Escherichia coli MG1655 I
+DEG10180380	490	engA/der	COG1160R	-	Probable GTP-binding protein engA	Escherichia coli MG1655 I
+DEG10180407	453	ffh	COG0541U	-	Signal recognition particle protein	Escherichia coli MG1655 I
+DEG10180418	876	alaS	COG0013J	-	Alanyl-tRNA synthetase (EC 6.1.1.7)	Escherichia coli MG1655 I
+DEG10180437	387	pgk	COG0126G	-	Phosphoglycerate kinase (EC 2.7.2.3)	Escherichia coli MG1655 I
+DEG10180480	130	rpsI	COG0103J	-	30S ribosomal protein S9	Escherichia coli MG1655 I
+DEG10180492	443	secY	COG0201U	-	Preprotein translocase secY subunit	Escherichia coli MG1655 I
+DEG10180524	198	yhhF/rsmD	COG0742L	-	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+DEG10180540	207	gmk	COG0194F	-	Guanylate kinase (EC 2.7.4.8)	Escherichia coli MG1655 I
+DEG10180543	454	trmE/mnmE	COG0486R	-	Probable tRNA modification GTPase trmE	Escherichia coli MG1655 I
+DEG10180554	298	xerC	COG4973L	-	Integrase/recombinase xerC	Escherichia coli MG1655 I
+DEG10180595	176	ppa	COG0221C	-	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+DEG10190009	495	murE	COG0769M	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate:meso-diaminopimelate ligase	Escherichia coli MG1655 II
+DEG10190021	901	secA	COG0653U	-	preprotein translocase subunit, ATPase	Escherichia coli MG1655 II
+DEG10190035	450	yaeL/rseP	COG0750M	-	inner membrane zinc RIP metalloprotease; RpoE activator, by degrading RseA	Escherichia coli MG1655 II
+DEG10190038	151	fabZ	COG0764I	-	(3R)-hydroxymyristol acyl carrier protein dehydratase	Escherichia coli MG1655 II
+DEG10190048	323	secF	COG0341U	-	SecYEG protein translocase auxillary subunit	Escherichia coli MG1655 II
+DEG10190055	214	adk	COG0563F	-	adenylate kinase	Escherichia coli MG1655 II
+DEG10190091	213	tmk	COG0125F	-	thymidylate kinase	Escherichia coli MG1655 II
+DEG10190106	277	prmC	COG2890J	-	N5-glutamine methyltransferase, modifies release factors RF-1 and RF-2	Escherichia coli MG1655 II
+DEG10190123	331	gapA	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase A	Escherichia coli MG1655 II
+DEG10190138	471	gltX	COG0008J	-	glutamyl-tRNA synthetase	Escherichia coli MG1655 II
+DEG10190143	490	der	COG1160R	-	GTPase; multicopy suppressor of ftsJ	Escherichia coli MG1655 II
+DEG10190158	453	ffh	COG0541U	-	Signal Recognition Particle (SRP) component with 4.5S RNA (ffs)	Escherichia coli MG1655 II
+DEG10190170	387	pgk	COG0126G	-	phosphoglycerate kinase	Escherichia coli MG1655 II
+DEG10190193	130	rpsI	COG0103J	-	30S ribosomal subunit protein S9	Escherichia coli MG1655 II
+DEG10190204	127	rplQ	COG0203J	-	50S ribosomal subunit protein L17	Escherichia coli MG1655 II
+DEG10190205	329	rpoA	COG0202K	-	RNA polymerase, alpha subunit	Escherichia coli MG1655 II
+DEG10190207	129	rpsK	COG0100J	-	30S ribosomal subunit protein S11	Escherichia coli MG1655 II
+DEG10190209	443	secY	COG0201U	-	preprotein translocase membrane subunit	Escherichia coli MG1655 II
+DEG10190251	207	gmk	COG0194F	-	guanylate kinase	Escherichia coli MG1655 II
+DEG10190267	497	ubiD	COG0043H	-	3-octaprenyl-4-hydroxybenzoate decarboxylase	Escherichia coli MG1655 II
+DEG10190292	176	ppa	COG0221C	-	inorganic pyrophosphatase	Escherichia coli MG1655 II
+DEG10200004	96	rpsT	COG0268J	-	30S ribosomal protein S20	Caulobacter crescentus
+DEG10200011	177	-	COG0221C	-	inorganic pyrophosphatase	Caulobacter crescentus
+DEG10200022	552	lysK	COG1384J	-	lysyl-tRNA synthetase	Caulobacter crescentus
+DEG10200154	451	secY	COG0201U	-	preprotein translocase subunit SecY	Caulobacter crescentus
+DEG10200156	122	rpsM	COG0099J	-	30S ribosomal protein S13	Caulobacter crescentus
+DEG10200157	129	rpsK	COG0100J	-	30S ribosomal protein S11	Caulobacter crescentus
+DEG10200158	338	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Caulobacter crescentus
+DEG10200159	137	rplQ	COG0203J	-	50S ribosomal protein L17	Caulobacter crescentus
+DEG10200168	408	-	COG0156H	-	5-aminolevulinate synthase	Caulobacter crescentus
+DEG10200175	157	rplM	COG0102J	-	50S ribosomal protein L13	Caulobacter crescentus
+DEG10200176	157	rpsI	COG0103J	-	30S ribosomal protein S9	Caulobacter crescentus
+DEG10200205	588	engA	COG1160R	-	GTP-binding protein EngA	Caulobacter crescentus
+DEG10200213	213	gmk	COG0194F	-	guanylate kinase	Caulobacter crescentus
+DEG10200224	325	-	COG0320H	-	lipoyl synthase	Caulobacter crescentus
+DEG10200229	208	-	COG0125F	-	thymidylate kinase	Caulobacter crescentus
+DEG10200253	159	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Caulobacter crescentus
+DEG10200260	188	frr	COG0233J	-	ribosome recycling factor	Caulobacter crescentus
+DEG10200267	443	-	COG0442J	-	prolyl-tRNA synthetase	Caulobacter crescentus
+DEG10200277	686	nuoG	COG1034C	-	NADH dehydrogenase subunit G	Caulobacter crescentus
+DEG10200291	321	-	COG0341U	-	protein translocase subunit SecF	Caulobacter crescentus
+DEG10200297	300	-	COG0805U	-	Sec-independent protein translocase protein TatC	Caulobacter crescentus
+DEG10200306	463	fumC	COG0114C	-	fumarate hydratase	Caulobacter crescentus
+DEG10200316	186	-	COG2941H	-	2-polyprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase	Caulobacter crescentus
+DEG10200338	880	alaS	COG0013J	-	alanyl-tRNA synthetase	Caulobacter crescentus
+DEG10200349	462	-	COG0770M	-	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D- alanine ligase	Caulobacter crescentus
+DEG10200350	486	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Caulobacter crescentus
+DEG10200375	923	-	COG0653U	-	preprotein translocase subunit SecA	Caulobacter crescentus
+DEG10200434	437	-	COG0285H	-	folylpolyglutamate synthase/dihydrofolate synthase	Caulobacter crescentus
+DEG10200455	508	srp	COG0541U	-	signal recognition particle GTPase, SRP	Caulobacter crescentus
+DEG10200476	267	parA	COG1192D	-	chromosome partitioning protein ParA	Caulobacter crescentus
+DEG10210008	880	polA	COG0749L	-	DNA polymerase I	Streptococcus sanguinis
+DEG10210026	212	adk	COG0563F	-	adenylate kinase	Streptococcus sanguinis
+DEG10210041	398	pgk	COG0126G	-	phosphoglycerate kinase	Streptococcus sanguinis
+DEG10210064	91	-	COG0776L	-	DNA-binding protein HU	Streptococcus sanguinis
+DEG10210091	254	tpiA	COG0149G	-	triosephosphate isomerase	Streptococcus sanguinis
+DEG10210115	524	ffh	COG0541U	-	SRP54, signal recognition particle GTPase protein	Streptococcus sanguinis
+DEG10210152	212	tmk	COG0125F	-	thymidylate kinase	Streptococcus sanguinis
+DEG10210164	210	gmk	COG0194F	-	guanylate kinase	Streptococcus sanguinis
+DEG10210178	140	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Streptococcus sanguinis
+DEG10210187	377	dnaJ	COG0484O	-	chaperone protein DnaJ	Streptococcus sanguinis
+DEG10210189	148	rplM	COG0102J	-	50S ribosomal protein L13	Streptococcus sanguinis
+DEG10210197	335	gapA	COG0057G	-	glyceraldehyde 3-phosphate dehydrogenase	Streptococcus sanguinis
+DEG10210203	485	gltX	COG0008J	-	glutamyl-tRNA synthetase	Streptococcus sanguinis
+DEG10220037	258	-	COG1192D	-	ParA chromosome partitioning protein	Porphyromonas gingivalis ATCC 33277
+DEG10220068	442	-	COG1253R	-	hypothetical protein	Porphyromonas gingivalis ATCC 33277
+DEG10220080	418	pgk	COG0126G	-	phosphoglycerate kinase	Porphyromonas gingivalis ATCC 33277
+DEG10220136	251	tpiA	COG0149G	-	triosephosphate isomerase	Porphyromonas gingivalis ATCC 33277
+DEG10220151	365	-	COG0564J	-	ribosomal large subunit pseudouridine synthase	Porphyromonas gingivalis ATCC 33277
+DEG10220201	221	-	COG0688I	-	phosphatidylserine decarboxylase	Porphyromonas gingivalis ATCC 33277
+DEG10220284	92	-	COG0776L	-	DNA-binding protein HU	Porphyromonas gingivalis ATCC 33277
+DEG10220298	153	smpB	COG0691O	-	SsrA-binding protein	Porphyromonas gingivalis ATCC 33277
+DEG10220311	428	-	COG0285H	-	folylpolyglutamate synthase	Porphyromonas gingivalis ATCC 33277
+DEG10220338	128	rpsI	COG0103J	-	30S ribosomal protein S9	Porphyromonas gingivalis ATCC 33277
+DEG10220371	383	dnaJ	COG0484O	-	molecular chaperone DnaJ	Porphyromonas gingivalis ATCC 33277
+DEG10220391	186	frr	COG0233J	-	ribosome recycling factor	Porphyromonas gingivalis ATCC 33277
+DEG10220397	126	rpsM	COG0099J	-	30S ribosomal protein S13	Porphyromonas gingivalis ATCC 33277
+DEG10220444	462	-	COG0774M	-	bifunctional UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase/(3R)-hydroxymyristoyl-ACP dehydratase	Porphyromonas gingivalis ATCC 33277
+DEG10230069	491	-	COG0285H	-	folylpolyglutamate synthase	Bacteroides thetaiotaomicron VPI-5482
+DEG10230083	440	-	COG0541U	-	signal recognition protein	Bacteroides thetaiotaomicron VPI-5482
+DEG10230087	419	pgk	COG0126G	-	phosphoglycerate kinase	Bacteroides thetaiotaomicron VPI-5482
+DEG10230122	228	-	COG0688I	-	phosphatidylserine decarboxylase	Bacteroides thetaiotaomicron VPI-5482
+DEG10230123	235	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Bacteroides thetaiotaomicron VPI-5482
+DEG10230126	186	frr	COG0233J	-	ribosome recycling factor	Bacteroides thetaiotaomicron VPI-5482
+DEG10230144	126	rpsM	COG0099J	-	30S ribosomal protein S13	Bacteroides thetaiotaomicron VPI-5482
+DEG10230211	482	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Bacteroides thetaiotaomicron VPI-5482
+DEG10230250	437	engA	COG1160R	-	GTP-binding protein EngA	Bacteroides thetaiotaomicron VPI-5482
+DEG10230264	252	tpiA	COG0149G	-	triosephosphate isomerase	Bacteroides thetaiotaomicron VPI-5482
+DEG10240023	329	lipA	COG0320H	-	lipoyl synthase	Burkholderia thailandensis E264
+DEG10240055	92	rpsT	COG0268J	-	30S ribosomal protein S20	Burkholderia thailandensis E264
+DEG10240056	220	adk	COG0563F	-	adenylate kinase	Burkholderia thailandensis E264
+DEG10240074	175	ppa	COG0221C	-	inorganic pyrophosphatase	Burkholderia thailandensis E264
+DEG10240081	216	-	COG0688I	-	phosphatidylserine decarboxylase	Burkholderia thailandensis E264
+DEG10240082	290	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferse	Burkholderia thailandensis E264
+DEG10240085	251	tpiA	COG0149G	-	triosephosphate isomerase	Burkholderia thailandensis E264
+DEG10240093	776	-	COG1034C	-	NADH dehydrogenase subunit G	Burkholderia thailandensis E264
+DEG10240105	514	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Burkholderia thailandensis E264
+DEG10240117	930	secA	COG0653U	-	preprotein translocase subunit SecA	Burkholderia thailandensis E264
+DEG10240144	142	rplM	COG0102J	-	50S ribosomal protein L13	Burkholderia thailandensis E264
+DEG10240145	130	rpsI	COG0103J	-	30S ribosomal protein S9	Burkholderia thailandensis E264
+DEG10240149	316	secF	COG0341U	-	preprotein translocase subunit SecF	Burkholderia thailandensis E264
+DEG10240158	376	dnaJ	COG0484O	-	chaperone protein DnaJ	Burkholderia thailandensis E264
+DEG10240176	227	gmk	COG0194F	-	guanylate kinase	Burkholderia thailandensis E264
+DEG10240237	186	frr	COG0233J	-	ribosome recycling factor	Burkholderia thailandensis E264
+DEG10240244	160	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Burkholderia thailandensis E264
+DEG10240255	206	tmk	COG0125F	-	thymidylate kinase	Burkholderia thailandensis E264
+DEG10240278	445	engA	COG1160R	-	GTP-binding protein EngA	Burkholderia thailandensis E264
+DEG10240304	148	rnhA	COG0328L	-	RNase H	Burkholderia thailandensis E264
+DEG10240312	131	rplQ	COG0203J	-	50S ribosomal protein L17	Burkholderia thailandensis E264
+DEG10240313	325	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Burkholderia thailandensis E264
+DEG10240315	133	rpsK	COG0100J	-	30S ribosomal protein S11	Burkholderia thailandensis E264
+DEG10240319	448	secY	COG0201U	-	preprotein translocase subunit SecY	Burkholderia thailandensis E264
+DEG10240379	437	-	COG0285H	-	folylpolyglutamate synthase/dihydrofolate synthase	Burkholderia thailandensis E264
+DEG10250011	771	bioF2	COG0156H	-	Possible 8-amino-7-oxononanoate synthase BioF2 (AONS) (8-amino-7-ketopelargonate synthase) (7-keto-8-amino-pelargonic acid synthetase) (7-KAP synthetase) (L-alanine--pimelyl CoA ligase)	Mycobacterium tuberculosis H37Rv II
+DEG10250062	395	dnaJ1	COG0484O	-	Probable chaperone protein DnaJ1	Mycobacterium tuberculosis H37Rv II
+DEG10250084	286	pssA	COG1183I	-	Probable CDP-diacylglycerol--serine O-phosphatidyltransferase PssA (PS synthase) (phosphatidylserine synthase)	Mycobacterium tuberculosis H37Rv II
+DEG10250206	474	fum	COG0114C	-	Probable fumarase Fum (fumarate hydratase)	Mycobacterium tuberculosis H37Rv II
+DEG10250274	339	gap	COG0057G	-	Probable glyceraldehyde 3-phosphate dehydrogenase Gap (GAPDH)	Mycobacterium tuberculosis H37Rv II
+DEG10250275	412	pgk	COG0126G	-	Probable phosphoglycerate kinase Pgk	Mycobacterium tuberculosis H37Rv II
+DEG10250276	261	tpi	COG0149G	-	Probable triosephosphate isomerase Tpi (TIM)	Mycobacterium tuberculosis H37Rv II
+DEG10250359	318	-	COG1192D	-	Putative initiation inhibitor protein	Mycobacterium tuberculosis H37Rv II
+DEG10250437	311	lipA	COG0320H	-	Probable lipoate biosynthesis protein A LipA	Mycobacterium tuberculosis H37Rv II
+DEG10250458	382	dnaJ2	COG0484O	-	Probable chaperone protein DnaJ2	Mycobacterium tuberculosis H37Rv II
+DEG10250638	949	secA1	COG0653U	-	Probable preprotein translocase SecA1 1 subunit	Mycobacterium tuberculosis H37Rv II
+DEG10250678	124	rpsM	COG0099J	-	30S ribosomal protein S13 RpsM	Mycobacterium tuberculosis H37Rv II
+DEG10250708	162	ppa	COG0221C	-	Inorganic pyrophosphatase Ppa (pyrophosphate phospho-hydrolase) (PPASE) (inorganic diphosphatase) (diphosphate phospho-hydrolase)	Mycobacterium tuberculosis H37Rv II
+DEG10250769	347	parA	COG1192D	-	Probable chromosome partitioning protein ParA	Mycobacterium tuberculosis H37Rv II
+DEG10260085	454	trmE	-	-	tRNA modification GTPase TrmE	Salmonella enterica subsp. enterica serovar Typhimurium str. 14028S
+DEG10260094	259	tatC	-	-	TatABCE protein translocation system subunit	Salmonella enterica subsp. enterica serovar Typhimurium str. 14028S
+DEG10270012	771	bioF2	COG0156H	-	Possible 8-amino-7-oxononanoate synthase BioF2 (AONS) (8-amino-7-ketopelargonate synthase) (7-keto-8-amino-pelargonic acid synthetase) (7-KAP synthetase) (L-alanine--pimelyl CoA ligase)	Mycobacterium tuberculosis H37Rv III
+DEG10270142	552	ptrBb	COG1770E	-	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+DEG10270196	474	fum	COG0114C	-	Probable fumarase Fum (fumarate hydratase)	Mycobacterium tuberculosis H37Rv III
+DEG10270261	339	gap	COG0057G	-	Probable glyceraldehyde 3-phosphate dehydrogenase Gap (GAPDH)	Mycobacterium tuberculosis H37Rv III
+DEG10270262	412	pgk	COG0126G	-	Probable phosphoglycerate kinase Pgk	Mycobacterium tuberculosis H37Rv III
+DEG10270263	261	tpi	COG0149G	-	Probable triosephosphate isomerase Tpi (TIM)	Mycobacterium tuberculosis H37Rv III
+DEG10270326	318	-	COG1192D	-	Putative initiation inhibitor protein	Mycobacterium tuberculosis H37Rv III
+DEG10270399	311	lipA	COG0320H	-	Probable lipoate biosynthesis protein A LipA	Mycobacterium tuberculosis H37Rv III
+DEG10270566	806	nuoG	COG1034C	-	Probable NADH dehydrogenase I (chain G) NuoG (NADH-ubiquinone oxidoreductase chain G)	Mycobacterium tuberculosis H37Rv III
+DEG10270575	949	secA1	COG0653U	-	Probable preprotein translocase SecA1 1 subunit	Mycobacterium tuberculosis H37Rv III
+DEG10270607	124	rpsM	COG0099J	-	30S ribosomal protein S13 RpsM	Mycobacterium tuberculosis H37Rv III
+DEG10270637	162	ppa	COG0221C	-	Inorganic pyrophosphatase Ppa (pyrophosphate phospho-hydrolase) (PPASE) (inorganic diphosphatase) (diphosphate phospho-hydrolase)	Mycobacterium tuberculosis H37Rv III
+DEG10270686	347	parA	COG1192D	-	Probable chromosome partitioning protein ParA	Mycobacterium tuberculosis H37Rv III
+DEG10280036	312	-	COG0320H	-	lipoyl synthase	Sphingomonas wittichii RW1
+DEG10280060	257	-	COG0688I	-	phosphatidylserine decarboxylase	Sphingomonas wittichii RW1
+DEG10280061	265	-	COG1183I	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Sphingomonas wittichii RW1
+DEG10280062	185	frr	COG0233J	-	ribosome recycling factor	Sphingomonas wittichii RW1
+DEG10280068	157	-	COG0764I	-	3-hydroxyacyl-[acyl-carrier-protein] dehydratase	Sphingomonas wittichii RW1
+DEG10280072	208	-	COG0125F	-	thymidylate kinase	Sphingomonas wittichii RW1
+DEG10280146	369	-	COG0156H	-	8-amino-7-oxononanoate synthase	Sphingomonas wittichii RW1
+DEG10280159	353	-	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Sphingomonas wittichii RW1
+DEG10280160	129	-	COG0100J	-	30S ribosomal protein S11	Sphingomonas wittichii RW1
+DEG10280161	122	rpsM	COG0099J	-	30S ribosomal protein S13	Sphingomonas wittichii RW1
+DEG10280163	455	secY	COG0201U	-	preprotein translocase subunit SecY	Sphingomonas wittichii RW1
+DEG10280197	321	-	COG0341U	-	protein translocase subunit secF	Sphingomonas wittichii RW1
+DEG10280226	91	-	COG0776L	-	histone family protein DNA-binding protein	Sphingomonas wittichii RW1
+DEG10280231	437	-	COG0442J	-	prolyl-tRNA synthetase	Sphingomonas wittichii RW1
+DEG10280246	443	gltX	COG0008J	-	glutamyl-tRNA synthetase	Sphingomonas wittichii RW1
+DEG10280255	163	-	COG2941H	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+DEG10280256	127	-	COG3761C	-	NADH dehydrogenase	Sphingomonas wittichii RW1
+DEG10280266	335	-	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Sphingomonas wittichii RW1
+DEG10280268	491	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+DEG10280276	213	gmk	COG0194F	-	guanylate kinase	Sphingomonas wittichii RW1
+DEG10280298	259	-	COG1192D	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+DEG10280331	667	-	COG1034C	-	NADH dehydrogenase subunit G	Sphingomonas wittichii RW1
+DEG10280349	454	engA	COG1160R	-	GTP-binding protein EngA	Sphingomonas wittichii RW1
+DEG10280365	474	-	COG0008J	-	glutamyl-tRNA synthetase	Sphingomonas wittichii RW1
+DEG10280390	583	lysK	COG1384J	-	lysyl-tRNA synthetase	Sphingomonas wittichii RW1
+DEG10280418	404	-	COG0156H	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+DEG10280438	400	-	COG0156H	-	serine palmitoyltransferase	Sphingomonas wittichii RW1
+DEG10280445	255	-	COG0805U	-	Sec-independent protein translocase TatC	Sphingomonas wittichii RW1
+DEG10280458	472	-	COG0770M	-	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase	Sphingomonas wittichii RW1
+DEG10280459	487	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Sphingomonas wittichii RW1
+DEG10280497	159	rplM	COG0102J	-	50S ribosomal protein L13	Sphingomonas wittichii RW1
+DEG10280535	87	rpsT	COG0268J	-	30S ribosomal protein S20	Sphingomonas wittichii RW1
+DEG10290052	446	secY	COG0201U	-	preprotein translocase subunit SecY	Shewanella oneidensis MR-1
+DEG10290053	118	rpsM	COG0099J	-	30S ribosomal protein S13 RpsM	Shewanella oneidensis MR-1
+DEG10290056	329	rpoA	COG0202K	-	DNA-directed RNA polymerase alpha subunit RpoA	Shewanella oneidensis MR-1
+DEG10290057	131	rplQ	COG0203J	-	50S ribosomal protein L17 RplQ	Shewanella oneidensis MR-1
+DEG10290064	207	gmk	COG0194F	-	guanylate kinase Gmk	Shewanella oneidensis MR-1
+DEG10290093	391	pgk	COG0126G	-	phosphoglycerate kinase Pgk	Shewanella oneidensis MR-1
+DEG10290097	378	dnaJ	COG0484O	-	chaperone protein DnaJ	Shewanella oneidensis MR-1
+DEG10290133	457	ffh	COG0541U	-	signal recognition particle protein Ffh	Shewanella oneidensis MR-1
+DEG10290140	145	yfjG	COG2867I	-	lipid binding/transport family protein YfjG	Shewanella oneidensis MR-1
+DEG10290153	185	frr	COG0233J	-	ribosome recycling factor Frr	Shewanella oneidensis MR-1
+DEG10290157	456	rseP	COG0750M	-	RseA degrading zinc metalloprotease RseP	Shewanella oneidensis MR-1
+DEG10290160	154	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-(acyl-carrier-protein) dehydratase FabZ	Shewanella oneidensis MR-1
+DEG10290187	214	adk	COG0563F	-	adenylate kinase Adk	Shewanella oneidensis MR-1
+DEG10290271	431	folC	COG0285H	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase FolC	Shewanella oneidensis MR-1
+DEG10290279	487	der	COG1160R	-	50S ribosome assembly GTPase Der	Shewanella oneidensis MR-1
+DEG10290291	874	alaS	COG0013J	-	alanyl-tRNA synthetase AlaS	Shewanella oneidensis MR-1
+DEG10290309	88	rpsT	COG0268J	-	30S ribosomal protein S20 RpsT	Shewanella oneidensis MR-1
+DEG10290340	130	rpsI	COG0103J	-	30S ribosomal protein S9 RpsI	Shewanella oneidensis MR-1
+DEG10290341	142	rplM	COG0102J	-	50S ribosomal protein L13 RplM	Shewanella oneidensis MR-1
+DEG10290357	908	secA	COG0653U	-	preprotein translocase ATPase subunit SecA	Shewanella oneidensis MR-1
+DEG10290369	492	murE	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase MurE	Shewanella oneidensis MR-1
+DEG10290385	215	rsmD	-	-	16S rRNA (guanine966-N2)-methyltransferase RsmD	Shewanella oneidensis MR-1
+DEG10290388	922	polA	COG0749L	-	DNA polymerase I PolA	Shewanella oneidensis MR-1
+DEG10300060	450	-	COG0750M	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+DEG10300083	159	smpB	COG0691O	-	SsrA-binding protein	Pseudomonas aeruginosa PAO1
+DEG10300111	474	aspA	COG1027E	-	aspartate ammonia-lyase	Pseudomonas aeruginosa PAO1
+DEG10300115	913	polA	COG0749L	-	DNA polymerase I	Pseudomonas aeruginosa PAO1
+DEG10310023	187	frr	COG0233J	-	ribosome recycling factor	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310060	842	alaS	COG0013J	-	alanyl-tRNA synthetase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310071	600	ubiD	COG0043H	-	3-octaprenyl-4-hydroxybenzoate carboxy-lyase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310117	98	hupB	COG0776L	-	DNA-binding protein HU	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310173	463	gltX	COG0008J	-	glutamyl-tRNA synthetase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310185	332	gapA	COG0057G	-	glyceraldehyde 3-phosphate dehydrogenase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10310204	130	rpsK	COG0100J	-	30S ribosomal protein S11	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10320003	87	rpsT	-	-	30S ribosomal protein S20	Salmonella enterica serovar Typhimurium SL1344
+DEG10320013	495	murE	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320024	901	secA	-	-	preprotein translocase subunit SecA	Salmonella enterica serovar Typhimurium SL1344
+DEG10320042	151	fabZ	-	-	(3R)-hydroxymyristoyl-ACP dehydratase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320052	323	secF	-	-	protein-export membrane protein SecF	Salmonella enterica serovar Typhimurium SL1344
+DEG10320059	214	adk	-	-	adenylate kinase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320064	321	lipA	-	-	lipoic acid synthetase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320192	471	gltX	-	-	glutamyl-tRNA synthetase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320198	490	engA	-	-	GTP-binding protein engA	Salmonella enterica serovar Typhimurium SL1344
+DEG10320217	453	ffh	-	-	signal recognition particle protein	Salmonella enterica serovar Typhimurium SL1344
+DEG10320224	876	alaS	-	-	alanyl-tRNA synthetase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320237	387	pgk	-	-	phosphoglycerate kinase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320257	130	rpsI	-	-	30S ribosomal protein S9	Salmonella enterica serovar Typhimurium SL1344
+DEG10320264	127	rplQ	-	-	50S ribosomal protein L17	Salmonella enterica serovar Typhimurium SL1344
+DEG10320265	329	pez	-	-	DNA-directed RNA polymerase subunit alpha	Salmonella enterica serovar Typhimurium SL1344
+DEG10320269	443	prlA	-	-	preprotein translocase subunit	Salmonella enterica serovar Typhimurium SL1344
+DEG10320306	207	gmk	-	-	5'guanylate kinase	Salmonella enterica serovar Typhimurium SL1344
+DEG10320319	492	-	-	-	hypothetical protein	Salmonella enterica serovar Typhimurium SL1344
+DEG10320347	176	ppa	-	-	inorganic pyrophosphatase	Salmonella enterica serovar Typhimurium SL1344
+DEG10330013	495	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	Salmonella enterica serovar Typhi Ty2
+DEG10330024	901	secA	COG0653U	-	preprotein translocase subunit SecA	Salmonella enterica serovar Typhi Ty2
+DEG10330041	450	yaeL	COG0750M	-	zinc metallopeptidase RseP	Salmonella enterica serovar Typhi Ty2
+DEG10330044	151	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Salmonella enterica serovar Typhi Ty2
+DEG10330062	490	engA	COG1160R	-	GTP-binding protein EngA	Salmonella enterica serovar Typhi Ty2
+DEG10330068	471	gltX	COG0008J	-	glutamyl-tRNA synthetase	Salmonella enterica serovar Typhi Ty2
+DEG10330093	331	gapA	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Salmonella enterica serovar Typhi Ty2
+DEG10330165	214	adk	COG0563F	-	adenylate kinase	Salmonella enterica serovar Typhi Ty2
+DEG10330174	323	secF	COG0341U	-	preprotein translocase subunit SecF	Salmonella enterica serovar Typhi Ty2
+DEG10330185	453	ffh	COG0541U	-	signal recognition particle protein	Salmonella enterica serovar Typhi Ty2
+DEG10330190	876	alaS	COG0013J	-	alanyl-tRNA synthetase	Salmonella enterica serovar Typhi Ty2
+DEG10330206	387	pgk	COG0126G	-	phosphoglycerate kinase	Salmonella enterica serovar Typhi Ty2
+DEG10330239	130	rpsI	COG0103J	-	30S ribosomal protein S9	Salmonella enterica serovar Typhi Ty2
+DEG10330248	492	yigC	COG0043H	-	3-octaprenyl-4-hydroxybenzoate carboxy-lyase	Salmonella enterica serovar Typhi Ty2
+DEG10330273	928	polA	COG0749L	-	DNA polymerase I	Salmonella enterica serovar Typhi Ty2
+DEG10330282	207	gmk	COG0194F	-	guanylate kinase	Salmonella enterica serovar Typhi Ty2
+DEG10330324	443	secY	COG0201U	-	preprotein translocase subunit SecY	Salmonella enterica serovar Typhi Ty2
+DEG10330327	129	rpsK	COG0100J	-	30S ribosomal protein S11	Salmonella enterica serovar Typhi Ty2
+DEG10330329	329	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Salmonella enterica serovar Typhi Ty2
+DEG10330330	127	rplQ	COG0203J	-	50S ribosomal protein L17	Salmonella enterica serovar Typhi Ty2
+DEG10330351	176	ppa	COG0221C	-	inorganic pyrophosphatase	Salmonella enterica serovar Typhi Ty2
+DEG10340018	941	polA	-	-	putative DNA polymerase I	Bacteroides fragilis 638R
+DEG10340078	432	murF	-	-	putative UDP-N-acetylmuramoyl-tripeptide--D-alanyl-d-alanine ligase	Bacteroides fragilis 638R
+DEG10340098	186	frr	-	-	putative ribosome recycling factor	Bacteroides fragilis 638R
+DEG10340105	236	-	-	-	putative phosphatidylserine synthase	Bacteroides fragilis 638R
+DEG10340116	255	parA	-	-	putative ParA chromosome partitioning protein	Bacteroides fragilis 638R
+DEG10340137	333	gap	-	-	putative glyceraldehyde 3-phosphate dehydrogenase	Bacteroides fragilis 638R
+DEG10340195	439	-	-	-	putative transmembrane CorC/HlyC family transporter associated protein	Bacteroides fragilis 638R
+DEG10340345	150	-	-	-	putative SsrA-binding protein	Bacteroides fragilis 638R
+DEG10340351	439	ffh	-	-	signal recognition particle protein	Bacteroides fragilis 638R
+DEG10340353	419	pgk	-	-	putative phosphoglycerate kinase	Bacteroides fragilis 638R
+DEG10340409	251	tpiA	-	-	putative triosephosphate isomerase	Bacteroides fragilis 638R
+DEG10340424	128	rpsI	-	-	putative 30S ribosomal protein S9	Bacteroides fragilis 638R
+DEG10340425	153	rplM	-	-	putative 50S ribosomal protein L13	Bacteroides fragilis 638R
+DEG10340439	437	-	-	-	putative GTP-binding protein	Bacteroides fragilis 638R
+DEG10340458	126	rpsM	-	-	putative 30S ribosomal protein S13	Bacteroides fragilis 638R
+DEG10350005	467	trmE	COG0486R	-	tRNA modification GTPase TrmE	Burkholderia pseudomallei K96243
+DEG10350013	310	xerC	COG4973L	-	site-specific tyrosine recombinase XerC	Burkholderia pseudomallei K96243
+DEG10350023	329	lipA	COG0320H	-	lipoyl synthase	Burkholderia pseudomallei K96243
+DEG10350054	220	adk	COG0563F	-	adenylate kinase	Burkholderia pseudomallei K96243
+DEG10350075	216	-	COG0688I	-	phosphatidylserine decarboxylase	Burkholderia pseudomallei K96243
+DEG10350076	290	-	COG1183I	-	phosphatidyltransferase	Burkholderia pseudomallei K96243
+DEG10350083	776	-	COG1034C	-	NADH dehydrogenase subunit G	Burkholderia pseudomallei K96243
+DEG10350092	148	rnhA	COG0328L	-	ribonuclease HI	Burkholderia pseudomallei K96243
+DEG10350102	206	tmk	COG0125F	-	thymidylate kinase	Burkholderia pseudomallei K96243
+DEG10350227	874	alaS	COG0013J	-	alanyl-tRNA synthetase	Burkholderia pseudomallei K96243
+DEG10350326	227	gmk	COG0194F	-	guanylate kinase	Burkholderia pseudomallei K96243
+DEG10350355	142	rplM	COG0102J	-	50S ribosomal protein L13	Burkholderia pseudomallei K96243
+DEG10350385	514	murE	COG0769M	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Burkholderia pseudomallei K96243
+DEG10350394	325	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Burkholderia pseudomallei K96243
+DEG10350396	448	secY	COG0201U	-	preprotein translocase subunit SecY	Burkholderia pseudomallei K96243
+DEG10360021	353	epd	-	-	D-erythrose 4-phosphate dehydrogenase	Pseudomonas aeruginosa PAO1
+DEG10360038	874	alaS	-	-	alanyl-tRNA synthetase	Pseudomonas aeruginosa PAO1
+DEG10360077	148	rnhA	-	-	ribonuclease H	Pseudomonas aeruginosa PAO1
+DEG10360100	210	tmk	-	-	thymidylate kinase	Pseudomonas aeruginosa PAO1
+DEG10360140	146	fabZ	-	-	(3R)-hydroxymyristoyl-ACP dehydratase	Pseudomonas aeruginosa PAO1
+DEG10360146	185	frr	-	-	ribosome recycling factor	Pseudomonas aeruginosa PAO1
+DEG10360179	175	ppa	-	-	inorganic pyrophosphatase	Pseudomonas aeruginosa PAO1
+DEG10360186	129	rplQ	-	-	50S ribosomal protein L17	Pseudomonas aeruginosa PAO1
+DEG10360187	333	rpoA	-	-	DNA-directed RNA polymerase subunit alpha	Pseudomonas aeruginosa PAO1
+DEG10360189	129	rpsK	-	-	30S ribosomal protein S11	Pseudomonas aeruginosa PAO1
+DEG10360190	118	rpsM	-	-	30S ribosomal protein S13	Pseudomonas aeruginosa PAO1
+DEG10360191	442	secY	-	-	preprotein translocase subunit SecY	Pseudomonas aeruginosa PAO1
+DEG10360217	916	secA	-	-	preprotein translocase subunit SecA	Pseudomonas aeruginosa PAO1
+DEG10360228	487	murE	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Pseudomonas aeruginosa PAO1
+DEG10360233	130	rpsI	-	-	30S ribosomal protein S9	Pseudomonas aeruginosa PAO1
+DEG10360234	142	rplM	-	-	50S ribosomal protein L13	Pseudomonas aeruginosa PAO1
+DEG10360269	251	tpiA	-	-	triosephosphate isomerase	Pseudomonas aeruginosa PAO1
+DEG10360278	144	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+DEG10360315	488	-	-	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+DEG10360324	203	gmk	-	-	guanylate kinase	Pseudomonas aeruginosa PAO1
+DEG10370021	121	rpsM	COG0099J	-	30S ribosomal protein S13	Streptococcus pyogenes MGAS5448
+DEG10370023	312	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Streptococcus pyogenes MGAS5448
+DEG10370029	880	polA	COG0749L	-	DNA polymerase I	Streptococcus pyogenes MGAS5448
+DEG10370032	481	gltX	COG0008J	-	glutamyl-tRNA synthetase	Streptococcus pyogenes MGAS5448
+DEG10370037	336	plr	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Streptococcus pyogenes MGAS5448
+DEG10370051	211	tmk	COG0125F	-	thymidylate kinase	Streptococcus pyogenes MGAS5448
+DEG10370131	520	ffh	COG0541U	-	signal recognition particle subunit FFH/SRP54	Streptococcus pyogenes MGAS5448
+DEG10370192	385	dnaJ	COG0484O	-	molecular chaperone DnaJ	Streptococcus pyogenes MGAS5448
+DEG10370204	398	pgk	COG0126G	-	phosphoglycerate kinase	Streptococcus pyogenes MGAS5448
+DEG10380017	212	adk	COG0563F	-	adenylate kinase	Streptococcus pyogenes NZ131
+DEG10380018	121	rpsM	COG0099J	-	30S ribosomal protein S13	Streptococcus pyogenes NZ131
+DEG10380019	312	rpoA	COG0202K	-	DNA-directed RNA polymerase subunit alpha	Streptococcus pyogenes NZ131
+DEG10380025	880	polA	COG0749L	-	DNA polymerase I	Streptococcus pyogenes NZ131
+DEG10380029	496	gltX	COG0008J	-	glutamyl-tRNA synthetase	Streptococcus pyogenes NZ131
+DEG10380032	336	plr	COG0057G	-	NAD-dependent glyceraldehyde-3-phosphate dehydrogenase	Streptococcus pyogenes NZ131
+DEG10380048	211	tmk	COG0125F	-	thymidylate kinase	Streptococcus pyogenes NZ131
+DEG10380130	458	trmE	COG0486R	-	tRNA modification GTPase TrmE	Streptococcus pyogenes NZ131
+DEG10380142	520	ffh	COG0541U	-	signal recognition particle subunit Ffh SRP54	Streptococcus pyogenes NZ131
+DEG10380202	378	dnaJ	COG0484O	-	molecular chaperone DnaJ	Streptococcus pyogenes NZ131
+DEG10380234	632	gidA	COG0445D	-	tRNA uridine 5-carboxymethylaminomethyl modification protein GidA	Streptococcus pyogenes NZ131
+DEG10390037	442	-	COG1253R	-	hypothetical protein	Porphyromonas gingivalis ATCC 33277
+DEG10390079	251	tpiA	COG0149G	-	triosephosphate isomerase	Porphyromonas gingivalis ATCC 33277
+DEG10390086	365	-	COG0564J	-	ribosomal large subunit pseudouridine synthase	Porphyromonas gingivalis ATCC 33277
+DEG10390168	92	-	COG0776L	-	DNA-binding protein HU	Porphyromonas gingivalis ATCC 33277
+DEG10390201	128	rpsI	COG0103J	-	30S ribosomal protein S9	Porphyromonas gingivalis ATCC 33277
+DEG10390221	383	dnaJ	COG0484O	-	molecular chaperone DnaJ	Porphyromonas gingivalis ATCC 33277
+DEG10390228	186	frr	COG0233J	-	ribosome recycling factor	Porphyromonas gingivalis ATCC 33277
+DEG10390268	462	-	COG0774M	-	bifunctional UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase/(3R)-hydroxymyristoyl-ACP dehydratase	Porphyromonas gingivalis ATCC 33277
+DEG10400007	388	-	COG0156H	-	8-amino-7-oxononanoate synthase	Synechococcus elongatus PCC 7942
+DEG10400136	182	frr	COG0233J	-	ribosome recycling factor	Synechococcus elongatus PCC 7942
+DEG10400150	297	-	COG0320H	-	lipoyl synthase	Synechococcus elongatus PCC 7942
+DEG10400241	155	fabZ	COG0764I	-	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+DEG10400246	412	-	COG0285H	-	FolC bifunctional protein	Synechococcus elongatus PCC 7942
+DEG10400282	402	pgk	COG0126G	-	phosphoglycerate kinase	Synechococcus elongatus PCC 7942
+DEG10400312	263	tpiA	COG0149G	-	triosephosphate isomerase	Synechococcus elongatus PCC 7942
+DEG10400344	170	-	COG0221C	-	inorganic diphosphatase	Synechococcus elongatus PCC 7942
+DEG10400391	98	rpsT	COG0268J	-	30S ribosomal protein S20	Synechococcus elongatus PCC 7942
+DEG10400402	462	trmE	COG0486R	-	tRNA modification GTPase TrmE	Synechococcus elongatus PCC 7942
+DEG10400436	339	-	COG0057G	-	glyceraldehyde-3-phosphate dehydrogenase	Synechococcus elongatus PCC 7942
+DEG10400440	496	-	COG0541U	-	signal recognition particle subunit FFH/SRP54 (srp54)	Synechococcus elongatus PCC 7942
+DEG10400448	326	-	COG0484O	-	molecular chaperone DnaJ	Synechococcus elongatus PCC 7942
+DEG10400451	154	smpB	COG0691O	-	SsrA-binding protein	Synechococcus elongatus PCC 7942
+DEG10400459	455	-	COG0770M	-	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D- alanine ligase	Synechococcus elongatus PCC 7942
+DEG10400550	151	rplM	COG0102J	-	50S ribosomal protein L13	Synechococcus elongatus PCC 7942
+DEG10400557	186	adk	COG0563F	-	adenylate kinase	Synechococcus elongatus PCC 7942
+DEG10400558	439	secY	COG0201U	-	preprotein translocase subunit SecY	Synechococcus elongatus PCC 7942
+DEG10400579	91	-	COG0776L	-	nucleoid protein Hbs	Synechococcus elongatus PCC 7942
+DEG10400606	453	engA	COG1160R	-	GTP-binding protein EngA	Synechococcus elongatus PCC 7942
+DEG10400619	481	gltX	COG0008J	-	glutamyl-tRNA synthetase	Synechococcus elongatus PCC 7942
+DEG10400626	635	-	COG0445D	-	tRNA uridine 5-carboxymethylaminomethyl modification enzyme GidA	Synechococcus elongatus PCC 7942
+DEG10400673	506	-	COG0043H	-	3-octaprenyl-4-hydroxybenzoate carboxy-lyase	Synechococcus elongatus PCC 7942
+DEG10410028	442	-	COG0285	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+DEG10410065	516	-	COG0541	-	signal recognition particle protein	Rhodopseudomonas palustris CGA009
+DEG10410076	284	-	COG1192	-	chromosome partitioning protein ParA	Rhodopseudomonas palustris CGA009
+DEG10410102	178	-	COG0221	-	inorganic pyrophosphatase	Rhodopseudomonas palustris CGA009
+DEG10410125	946	-	COG0653	-	protein translocase subunit SecA	Rhodopseudomonas palustris CGA009
+DEG10410134	289	-	COG2890	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Rhodopseudomonas palustris CGA009
+DEG10410173	398	pgk	COG0126	-	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+DEG10410174	335	gapA	COG0057	-	glyceraldehyde-3-phosphate dehydrogenase	Rhodopseudomonas palustris CGA009
+DEG10410242	232	-	COG0688	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+DEG10410243	289	-	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+DEG10410272	319	-	COG0320	-	lipoyl synthase	Rhodopseudomonas palustris CGA009
+DEG10410283	157	-	COG0691	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+DEG10410299	154	-	COG0102	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+DEG10410300	160	-	COG0103	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+DEG10410301	230	-	COG0125	-	thymidylate kinase	Rhodopseudomonas palustris CGA009
+DEG10410305	372	-	COG0341	-	preprotein translocase subunit SecF	Rhodopseudomonas palustris CGA009
+DEG10410309	271	-	COG0805	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+DEG10410326	151	-	COG0764	-	3-hydroxyacyl-ACP dehydratase	Rhodopseudomonas palustris CGA009
+DEG10410329	383	-	COG0750	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+DEG10410332	186	-	COG0233	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+DEG10410338	438	-	COG0442	-	proline--tRNA ligase	Rhodopseudomonas palustris CGA009
+DEG10410347	691	-	-	-	NADH dehydrogenase	Rhodopseudomonas palustris CGA009
+DEG10410353	103	-	COG0776	-	DNA-binding protein	Rhodopseudomonas palustris CGA009
+DEG10410366	220	-	COG0194	-	guanylate kinase	Rhodopseudomonas palustris CGA009
+DEG10410374	459	-	COG1160	-	GTPase Der	Rhodopseudomonas palustris CGA009
+DEG10410385	139	-	COG0203	-	50S ribosomal protein L17	Rhodopseudomonas palustris CGA009
+DEG10410386	339	-	COG0202	-	DNA-directed RNA polymerase subunit alpha	Rhodopseudomonas palustris CGA009
+DEG10410387	129	-	COG0100	-	30S ribosomal protein S11	Rhodopseudomonas palustris CGA009
+DEG10410388	122	-	COG0099	-	30S ribosomal protein S13	Rhodopseudomonas palustris CGA009
+DEG10410389	443	-	COG0201	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+DEG10410443	479	-	COG0770	-	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanine ligase	Rhodopseudomonas palustris CGA009
+DEG10410444	485	-	COG0769	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Rhodopseudomonas palustris CGA009
+DEG10410471	889	-	COG0013	-	alanine--tRNA ligase	Rhodopseudomonas palustris CGA009
+DEG10410536	545	lysK	COG1384	-	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+DEG10410552	88	-	COG0268	-	30S ribosomal protein S20	Rhodopseudomonas palustris CGA009
+DEG10420033	212	-	-	-	adenylate kinase	Streptococcus agalactiae A909
+DEG10420035	121	-	-	-	30S ribosomal protein S13	Streptococcus agalactiae A909
+DEG10420043	371	-	-	-	molecular chaperone DnaJ	Streptococcus agalactiae A909
+DEG10420048	484	-	-	-	glutamate--tRNA ligase	Streptococcus agalactiae A909
+DEG10420061	148	-	-	-	50S ribosomal protein L13	Streptococcus agalactiae A909
+DEG10420062	130	-	-	-	30S ribosomal protein S9	Streptococcus agalactiae A909
+DEG10420075	209	-	-	-	guanylate kinase	Streptococcus agalactiae A909
+DEG10420087	140	-	-	-	beta-hydroxyacyl-ACP dehydratase	Streptococcus agalactiae A909
+DEG10420107	91	-	-	-	transcriptional regulator	Streptococcus agalactiae A909
+DEG10420132	252	-	-	-	triose-phosphate isomerase	Streptococcus agalactiae A909
+DEG10420170	521	-	-	-	signal recognition particle protein	Streptococcus agalactiae A909
+DEG10420243	185	-	-	-	ribosome recycling factor	Streptococcus agalactiae A909
+DEG10420251	211	-	-	-	thymidylate kinase	Streptococcus agalactiae A909
+DEG10420277	398	-	-	-	phosphoglycerate kinase	Streptococcus agalactiae A909
+DEG10420310	633	-	-	-	tRNA uridine(34) 5-carboxymethylaminomethyl synthesis enzyme MnmG	Streptococcus agalactiae A909
+DEG10430038	130	-	-	-	inorganic pyrophosphatase	Acinetobacter baumannii ATCC 17978
+DEG10430058	246	tpiA	-	-	triosephosphate isomerase	Acinetobacter baumannii ATCC 17978
+DEG10430090	399	engA	-	-	GTP-binding protein EngA	Acinetobacter baumannii ATCC 17978
+DEG10430108	879	-	-	-	DNA polymerase I	Acinetobacter baumannii ATCC 17978
+DEG10430166	459	-	-	-	hypothetical protein	Acinetobacter baumannii ATCC 17978
+DEG10430168	837	alaS	-	-	alanyl-tRNA synthetase	Acinetobacter baumannii ATCC 17978
+DEG10430169	310	-	-	-	glyceraldehyde 3-phosphate dehydrogenase	Acinetobacter baumannii ATCC 17978
+DEG10430314	233	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+DEG10430366	142	rplM	-	-	50S ribosomal protein L13	Acinetobacter baumannii ATCC 17978
+DEG10430378	310	-	-	-	DNA-directed RNA polymerase subunit alpha	Acinetobacter baumannii ATCC 17978
+DEG10430381	118	rpsM	-	-	30S ribosomal protein S13	Acinetobacter baumannii ATCC 17978
+DEG10430382	452	secY	-	-	preprotein translocase subunit SecY	Acinetobacter baumannii ATCC 17978
+DEG10430414	209	gmk	-	-	guanylate kinase	Acinetobacter baumannii ATCC 17978
+DEG10430421	414	-	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate-2 6-diaminopimelate ligase	Acinetobacter baumannii ATCC 17978
+DEG10430457	341	-	-	-	chaperone protein DnaJ	Acinetobacter baumannii ATCC 17978
+DEG10440014	250	-	-	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+DEG10440015	148	-	-	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+DEG10450003	447	folC	-	-	folylpolyglutamate synthase	NC_003062
+DEG10450015	377	dnaJ	-	-	molecular chaperone, DnaJ family	NC_003062
+DEG10450097	220	gmk	-	-	guanylate kinase	NC_003062
+DEG10450111	154	rplM	-	-	50S ribosomal protein L13	NC_003062
+DEG10450117	693	nuoG	-	-	NADH ubiquinone oxidoreductase chain G	NC_003062
+DEG10450125	440	proS	-	-	prolyl-tRNA synthetase	NC_003062
+DEG10450146	185	rrf	-	-	ribosome recycling factor	NC_003062
+DEG10450151	154	fabZ	-	-	(3R)-Hydroxymyristoyl-(acyl carrier protein)- Dehydratase	NC_003062
+DEG10450169	857	secD	-	-	protein-export membrane protein SECD	NC_003062
+DEG10450178	463	fumC	-	-	fumarate hydratase	NC_003062
+DEG10450201	887	alaS	-	-	alanyl-tRNA synthetase	NC_003062
+DEG10450202	141	rplQ	-	-	50S ribosomal protein L17	NC_003062
+DEG10450203	336	rpoA	-	-	DNA-directed RNA polymerase alpha subunit	NC_003062
+DEG10450204	129	rpsK	-	-	30S ribosomal protein S11	NC_003062
+DEG10450205	122	rpsM	-	-	30S ribosomal protein S13	NC_003062
+DEG10450206	196	adk	-	-	adenylate kinase	NC_003062
+DEG10450241	477	murF	-	-	UDP-MurNAc-pentapeptide synthetase	NC_003062
+DEG10450242	489	murE	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate-2,6- diaminopimelate ligase	NC_003062
+DEG10450267	347	hemA	-	-	5-aminolevulinate synthase	NC_003062
+DEG10450279	177	ppa	-	-	inorganic pyrophosphatase	NC_003062
+DEG10450283	523	ffh	-	-	signal recognition particle protein	NC_003062
+DEG10450300	264	parA	-	-	Chromosome partitioning protein	NC_003062
+DEG10450331	404	repA	-	-	replication protein A	NC_003063
+DEG10450351	435	repA	-	-	replication protein A	NC_003064
+DEG10460005	951	-	-	-	preprotein translocase subunit SecA	Brevundimonas subvibrioides ATCC 15264
+DEG10460079	518	-	-	-	signal recognition particle protein	Brevundimonas subvibrioides ATCC 15264
+DEG10460087	194	-	-	-	ubiquinone biosynthesis protein UbiB	Brevundimonas subvibrioides ATCC 15264
+DEG10460092	192	-	-	-	inorganic pyrophosphatase	Brevundimonas subvibrioides ATCC 15264
+DEG10460121	881	-	-	-	alanine--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+DEG10460126	335	gapA	-	-	type I glyceraldehyde-3-phosphate dehydrogenase	Brevundimonas subvibrioides ATCC 15264
+DEG10460158	459	-	-	-	preprotein translocase subunit SecY	Brevundimonas subvibrioides ATCC 15264
+DEG10460160	122	-	-	-	30S ribosomal protein S13	Brevundimonas subvibrioides ATCC 15264
+DEG10460161	129	-	-	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+DEG10460162	339	-	-	-	DNA-directed RNA polymerase subunit alpha	Brevundimonas subvibrioides ATCC 15264
+DEG10460163	138	-	-	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+DEG10460193	449	-	-	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+DEG10460217	158	-	-	-	50S ribosomal protein L13	Brevundimonas subvibrioides ATCC 15264
+DEG10460218	166	-	-	-	30S ribosomal protein S9	Brevundimonas subvibrioides ATCC 15264
+DEG10460228	681	-	-	-	NADH-quinone oxidoreductase subunit G	Brevundimonas subvibrioides ATCC 15264
+DEG10460238	437	-	-	-	proline--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+DEG10460250	208	-	-	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+DEG10460253	260	-	-	-	triose-phosphate isomerase	Brevundimonas subvibrioides ATCC 15264
+DEG10460256	464	fumC	-	-	class II fumarate hydratase	Brevundimonas subvibrioides ATCC 15264
+DEG10460270	130	-	-	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+DEG10460291	556	lysK	-	-	lysine--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+DEG10460294	320	-	-	-	lipoyl synthase	Brevundimonas subvibrioides ATCC 15264
+DEG10460312	185	-	-	-	ribosome recycling factor	Brevundimonas subvibrioides ATCC 15264
+DEG10460324	537	-	-	-	ribosome biogenesis GTPase Der	Brevundimonas subvibrioides ATCC 15264
+DEG10460328	279	-	-	-	MttB family protein	Brevundimonas subvibrioides ATCC 15264
+DEG10460339	213	-	-	-	guanylate kinase	Brevundimonas subvibrioides ATCC 15264
+DEG10460346	327	-	-	-	protein-export membrane protein SecF	Brevundimonas subvibrioides ATCC 15264
+DEG10460380	483	-	-	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+DEG10460399	425	-	-	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Brevundimonas subvibrioides ATCC 15264
+DEG10460412	89	-	-	-	30S ribosomal protein S20	Brevundimonas subvibrioides ATCC 15264
+DEG10470398	754	-	-	-	protein translocase subunit SecDF	Bacillus thuringiensis BMB171
+DEG10470461	835	-	-	-	protein translocase subunit SecA	Bacillus thuringiensis BMB171
+DEG10470512	253	-	-	-	sporulation initiation inhibitor Soj	Bacillus thuringiensis BMB171
+DEG10470513	629	-	-	-	tRNA uridine(34) 5-carboxymethylaminomethyl synthesis enzyme MnmG	Bacillus thuringiensis BMB171
+DEG10480014	495	murE	-	-	UDP-N-acetylmuramoylalanyl-D-glutamate--2, 6-diaminopimelate ligase	Escherichia coli ST131 strain EC958
+DEG10480025	901	secA	-	-	preprotein translocase SecA	Escherichia coli ST131 strain EC958
+DEG10480042	182	fabZ	-	-	(3R)-hydroxymyristol acyl carrier protein dehydratase	Escherichia coli ST131 strain EC958
+DEG10480052	338	secF	-	-	protein-export membrane protein SecF	Escherichia coli ST131 strain EC958
+DEG10480059	234	-	-	-	adenylate kinase	Escherichia coli ST131 strain EC958
+DEG10480064	321	lipA	-	-	lipoate synthesis protein	Escherichia coli ST131 strain EC958
+DEG10480097	213	-	-	-	thymidylate kinase	Escherichia coli ST131 strain EC958
+DEG10480132	334	gapA	-	-	glyceraldehyde-3-phosphate dehydrogenase A	Escherichia coli ST131 strain EC958
+DEG10480164	503	engA	-	-	probable GTP-binding protein EngA	Escherichia coli ST131 strain EC958
+DEG10480181	453	-	-	-	signal recognition particle protein	Escherichia coli ST131 strain EC958
+DEG10480184	876	alaS	-	-	alanyl-tRNA synthetase	Escherichia coli ST131 strain EC958
+DEG10480197	408	-	-	-	phosphoglycerate kinase	Escherichia coli ST131 strain EC958
+DEG10480228	127	rplQ	-	-	50S ribosomal subunit protein L17	Escherichia coli ST131 strain EC958
+DEG10480229	329	rpoA	-	-	RNA polymerase, alpha subunit	Escherichia coli ST131 strain EC958
+DEG10480231	129	rpsK	-	-	30S ribosomal subunit protein S11	Escherichia coli ST131 strain EC958
+DEG10480233	443	secY	-	-	putative ATPase subunit of translocase	Escherichia coli ST131 strain EC958
+DEG10480272	226	-	-	-	guanylate kinase	Escherichia coli ST131 strain EC958
+DEG10480285	497	yigC	-	-	putative oxidoreductase	Escherichia coli ST131 strain EC958
+DEG10480302	176	-	-	-	inorganic pyrophosphatase	Escherichia coli ST131 strain EC958
+DEG10490019	146	fabZ	-	-	3-hydroxyacyl-ACP dehydratase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10490054	245	tatC	-	-	Sec-independent protein translocase TatC	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10490060	172	ppa	-	-	inorganic pyrophosphatase	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10490120	323	secF	-	-	protein translocase subunit SecF	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10490152	117	rplQ	-	-	50S ribosomal protein L17	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+DEG10500081	261	-	-	-	ParA family chromosome partitioning ATPase	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500084	242	pssA	-	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500117	245	tatC	-	-	Sec-independent protein translocase TatC	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500159	150	smpB	-	-	SsrA-binding protein	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500196	442	trmE	-	-	tRNA modification GTPase TrmE	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500201	619	gidA	-	-	tRNA uridine 5-carboxymethylaminomethyl modification enzyme GidA	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500213	188	gidB	-	-	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500222	146	rnhA	-	-	ribonuclease H	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500233	87	rpsT	-	-	30S ribosomal protein S20	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500249	185	frr	-	-	ribosome recycling factor	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500255	172	ppa	-	-	inorganic pyrophosphatase	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500262	117	rplQ	-	-	50S ribosomal protein L17	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500292	129	rpsI	-	-	30S ribosomal protein S9	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500294	130	rpsK	-	-	30S ribosomal protein S11	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500310	332	gapA	-	-	glyceraldehyde 3-phosphate dehydrogenase A	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500320	600	-	-	-	3-octaprenyl-4-hydroxybenzoate carboxy-lyase, putative	Campylobacter jejuni subsp. jejuni 81-176
+DEG10500331	463	gltX	-	-	glutamyl-tRNA synthetase	Campylobacter jejuni subsp. jejuni 81-176

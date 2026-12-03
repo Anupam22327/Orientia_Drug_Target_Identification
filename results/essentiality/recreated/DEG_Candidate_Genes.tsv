@@ -1,0 +1,54 @@
+Orthogroup	Best_DEG_ID	Best_Gene_Name	Best_Function
+OG0000302	DEG10280418	-	5-aminolevulinate synthase
+OG0000306	DEG10120264	gidA	glucose inhibited division protein A
+OG0000307	DEG10460250	-	dTMP kinase
+OG0000310	DEG10200205	engA	GTP-binding protein EngA
+OG0000320	DEG10410134	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase
+OG0000321	DEG10050599	truA	tRNA pseudouridine synthase A
+OG0000322	DEG10410299	-	50S ribosomal protein L13
+OG0000323	DEG10410300	-	30S ribosomal protein S9
+OG0000325	DEG10280298	-	chromosome segregation ATPase
+OG0000326	DEG10500213	gidB	methyltransferase GidB
+OG0000327	DEG10410309	-	preprotein translocase subunit TatC
+OG0000338	DEG10450201	alaS	alanyl-tRNA synthetase
+OG0000340	DEG10050571	radA	DNA repair protein RadA
+OG0000341	DEG10180524	yhhF/rsmD	Putative methylase yhhF (EC 2.1.1.-)
+OG0000342	DEG10400241	fabZ	(3R)-hydroxymyristoyl-ACP dehydratase
+OG0000344	DEG10100295	xerD	site-specific tyrosine recombinase XerD
+OG0000346	DEG10410283	-	SsrA-binding protein
+OG0000347	DEG10200224	-	lipoyl synthase
+OG0000348	DEG10360278	-	hypothetical protein
+OG0000358	DEG10410329	-	zinc metalloprotease
+OG0000368	DEG10410332	-	ribosome-recycling factor
+OG0000369	DEG10450117	nuoG	NADH ubiquinone oxidoreductase chain G
+OG0000380	DEG10200267	-	prolyl-tRNA synthetase
+OG0000382	DEG10410173	pgk	phosphoglycerate kinase
+OG0000383	DEG10020194	gapB	Glyceraldehyde-3-phosphate dehydrogenase 2
+OG0000391	DEG10150188	rnhA	ribonuclease H
+OG0000392	DEG10460270	-	NADH:ubiquinone oxidoreductase subunit NDUFA12
+OG0000394	DEG10020067	uvrA	exinuclease ABC subunit A
+OG0000404	DEG10280061	-	CDP-diacylglycerol--serine O-phosphatidyltransferase
+OG0000405	DEG10410242	-	phosphatidylserine decarboxylase proenzyme
+OG0000406	DEG10280255	-	ubiquinone biosynthesis protein COQ7
+OG0000408	DEG10410536	lysK	lysyl-tRNA synthetase
+OG0000409	DEG10010239	tpiA	triose phosphate isomerase
+OG0000418	DEG10440014	-	site-specific tyrosine recombinase
+OG0000419	DEG10440015	-	DnaK suppressor protein
+OG0000420	DEG10180595	ppa	Inorganic pyrophosphatase (EC 3.6.1.1)
+OG0000428	DEG10270142	ptrBb	Probable protease II PtrBb [second part] (oligopeptidase B)
+OG0000429	DEG10200004	rpsT	30S ribosomal protein S20
+OG0000430	DEG10460163	-	50S ribosomal protein L17
+OG0000431	DEG10450203	rpoA	DNA-directed RNA polymerase alpha subunit
+OG0000432	DEG10460161	-	30S ribosomal protein S11
+OG0000434	DEG10140221	adk	Adenylate kinase
+OG0000435	DEG10410389	-	preprotein translocase subunit SecY
+OG0000445	DEG10280268	-	signal recognition particle subunit FFH/SRP54 (srp54)
+OG0000448	DEG10450097	gmk	guanylate kinase
+OG0000450	DEG10450241	murF	UDP-MurNAc-pentapeptide synthetase
+OG0000451	DEG10460380	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase
+OG0000452	DEG10450015	dnaJ	molecular chaperone, DnaJ family
+OG0000453	DEG10460193	-	glutamate--tRNA ligase
+OG0000459	DEG10200306	fumC	fumarate hydratase
+OG0000462	DEG10200291	-	protein translocase subunit SecF
+OG0000464	DEG10200375	-	preprotein translocase subunit SecA
+OG0000467	DEG10360315	-	hypothetical protein

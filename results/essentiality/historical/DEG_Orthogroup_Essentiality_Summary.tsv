@@ -1,0 +1,62 @@
+Orthogroup	Strains_With_DEG_Hit	Protein_Hits	Average_Identity	Average_Coverage	Best_Bit_Score	Best_DEG_ID	Best_Gene_Name	Best_Function	Best_Organism
+OG0000448	20	20	42.6445	86.45	185	DEG10450097	gmk	guanylate kinase	NC_003062
+OG0000389	1	1	35.616	94	50.1	DEG10050079	HI0175	hypothetical protein	Haemophilus influenzae Rd KW20
+OG0000340	20	20	42.5576	98	365	DEG10050571	radA	DNA repair protein RadA	Haemophilus influenzae Rd KW20
+OG0000322	20	20	57.4655	96.55	188	DEG10410299	-	50S ribosomal protein L13	Rhodopseudomonas palustris CGA009
+OG0000467	20	20	53.0787	98.9	568	DEG10360315	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000341	20	20	31.172	93.95	112	DEG10180524	yhhF/rsmD	Putative methylase yhhF (EC 2.1.1.-)	Escherichia coli MG1655 I
+OG0000323	20	20	53.0795	100	160	DEG10410300	-	30S ribosomal protein S9	Rhodopseudomonas palustris CGA009
+OG0000459	20	20	59.1146	98.9	559	DEG10200306	fumC	fumarate hydratase	Caulobacter crescentus
+OG0000342	20	20	41.0743	85.15	131	DEG10400241	fabZ	(3R)-hydroxymyristoyl-ACP dehydratase	Synechococcus elongatus PCC 7942
+OG0000306	20	20	49.9974	98	560	DEG10120264	gidA	glucose inhibited division protein A	Francisella novicida U112
+OG0000420	20	20	56.7542	97.6	202	DEG10180595	ppa	Inorganic pyrophosphatase (EC 3.6.1.1)	Escherichia coli MG1655 I
+OG0000334	19	19	37.1735	96.4211	284	DEG10410028	-	bifunctional folylpolyglutamate synthase/dihydrofolate synthase	Rhodopseudomonas palustris CGA009
+OG0000325	20	20	50.9248	95.85	280	DEG10280298	-	chromosome segregation ATPase	Sphingomonas wittichii RW1
+OG0000307	20	20	37.4027	93.1	147	DEG10460250	-	dTMP kinase	Brevundimonas subvibrioides ATCC 15264
+OG0000430	20	20	64.286	87	176	DEG10460163	-	50S ribosomal protein L17	Brevundimonas subvibrioides ATCC 15264
+OG0000380	20	20	52.2546	99	485	DEG10200267	-	prolyl-tRNA synthetase	Caulobacter crescentus
+OG0000344	20	20	34.4656	95.3	172	DEG10100295	xerD	site-specific tyrosine recombinase XerD	Mycobacterium tuberculosis H37Rv
+OG0000326	20	20	32.6726	79	77.0	DEG10500213	gidB	methyltransferase GidB	Campylobacter jejuni subsp. jejuni 81-176
+OG0000431	20	20	55.0726	99	382	DEG10450203	rpoA	DNA-directed RNA polymerase alpha subunit	NC_003062
+OG0000422	4	4	30.6143	86.5	124	DEG10050140	rluC	23S rRNA pseudouridylate synthase C	Haemophilus influenzae Rd KW20
+OG0000404	20	20	38.3476	94	159	DEG10410243	-	CDP-diacylglycerol--serine O-phosphatidyltransferase	Rhodopseudomonas palustris CGA009
+OG0000327	20	20	38.756	95.2	166	DEG10410309	-	preprotein translocase subunit TatC	Rhodopseudomonas palustris CGA009
+OG0000450	20	20	31.5557	95.45	225	DEG10450241	murF	UDP-MurNAc-pentapeptide synthetase	NC_003062
+OG0000432	20	20	54.9583	95	154	DEG10460161	-	30S ribosomal protein S11	Brevundimonas subvibrioides ATCC 15264
+OG0000405	20	20	55.1156	90.9	237	DEG10410242	-	phosphatidylserine decarboxylase proenzyme	Rhodopseudomonas palustris CGA009
+OG0000391	20	20	55.7963	86	174	DEG10150188	rnhA	ribonuclease H	Pseudomonas aeruginosa UCBPP-PA14
+OG0000382	20	20	47.0709	97.9	358	DEG10410173	pgk	phosphoglycerate kinase	Rhodopseudomonas palustris CGA009
+OG0000346	20	20	52.4137	98.35	174	DEG10410283	-	SsrA-binding protein	Rhodopseudomonas palustris CGA009
+OG0000451	20	20	33.8629	93.65	277	DEG10460380	-	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2, 6-diaminopimelate ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000433	19	19	58.7143	98	152	DEG10280161	rpsM	30S ribosomal protein S13	Sphingomonas wittichii RW1
+OG0000406	20	20	37.9396	91	122	DEG10280255	-	ubiquinone biosynthesis protein COQ7	Sphingomonas wittichii RW1
+OG0000392	20	20	31.3732	92.35	82.0	DEG10460270	-	NADH:ubiquinone oxidoreductase subunit NDUFA12	Brevundimonas subvibrioides ATCC 15264
+OG0000383	20	20	45.7698	96.2	301	DEG10020194	gapB	Glyceraldehyde-3-phosphate dehydrogenase 2	Staphylococcus aureus N315
+OG0000356	19	19	42.222	88	78.6	DEG10010160	hbs	nonspecific DNA-binding protein HBsu	Bacillus subtilis 168
+OG0000347	20	20	66.6842	95.15	422	DEG10200224	-	lipoyl synthase	Caulobacter crescentus
+OG0000338	20	20	47.5251	95.6	838	DEG10450201	alaS	alanyl-tRNA synthetase	NC_003062
+OG0000452	20	20	44.851	98.95	367	DEG10450015	dnaJ	molecular chaperone, DnaJ family	NC_003062
+OG0000434	20	20	39.9363	96.75	139	DEG10140221	adk	Adenylate kinase	Mycoplasma pulmonis UAB CTIP
+OG0000348	20	20	32.3033	95	87.8	DEG10360278	-	hypothetical protein	Pseudomonas aeruginosa PAO1
+OG0000462	20	20	37.8578	98	216	DEG10200291	-	protein translocase subunit SecF	Caulobacter crescentus
+OG0000453	20	20	41.5112	98.95	364	DEG10460193	-	glutamate--tRNA ligase	Brevundimonas subvibrioides ATCC 15264
+OG0000435	20	20	51.2371	99.05	439	DEG10410389	-	preprotein translocase subunit SecY	Rhodopseudomonas palustris CGA009
+OG0000417	19	19	37.5396	98.8947	278	DEG10050356	trmE	tRNA modification GTPase TrmE	Haemophilus influenzae Rd KW20
+OG0000408	20	20	49.9612	98.95	536	DEG10410536	lysK	lysyl-tRNA synthetase	Rhodopseudomonas palustris CGA009
+OG0000394	20	20	50.5335	99.1	991	DEG10020067	uvrA	exinuclease ABC subunit A	Staphylococcus aureus N315
+OG0000358	20	20	32.2215	97.45	174	DEG10410329	-	zinc metalloprotease	Rhodopseudomonas palustris CGA009
+OG0000445	20	20	49.16	95.15	437	DEG10280268	-	signal recognition particle subunit FFH/SRP54 (srp54)	Sphingomonas wittichii RW1
+OG0000427	5	5	30.6294	85.8	103	DEG10110045	ybeX	hypothetical protein, containing CBS domain	Salmonella typhimurium LT2
+OG0000418	20	20	37.743	71.1	135	DEG10440014	-	site-specific tyrosine recombinase	Acinetobacter baumannii ATCC 17978
+OG0000409	20	20	34.0241	97.9	153	DEG10010239	tpiA	triose phosphate isomerase	Bacillus subtilis 168
+OG0000368	20	20	48.6325	96.5	183	DEG10410332	-	ribosome-recycling factor	Rhodopseudomonas palustris CGA009
+OG0000310	20	20	40.2571	99	347	DEG10200205	engA	GTP-binding protein EngA	Caulobacter crescentus
+OG0000464	20	20	49.2486	98.95	905	DEG10200375	-	preprotein translocase subunit SecA	Caulobacter crescentus
+OG0000428	20	20	36.2739	70	331	DEG10270142	ptrBb	Probable protease II PtrBb [second part] (oligopeptidase B)	Mycobacterium tuberculosis H37Rv III
+OG0000419	20	20	50	90	127	DEG10440015	-	DnaK suppressor protein	Acinetobacter baumannii ATCC 17978
+OG0000369	20	20	47.861	99.15	676	DEG10450117	nuoG	NADH ubiquinone oxidoreductase chain G	NC_003062
+OG0000320	20	20	31.2854	89.65	148	DEG10410134	-	N5-glutamine S-adenosyl-L-methionine-dependent methyltransferase	Rhodopseudomonas palustris CGA009
+OG0000311	19	19	33.8315	96.9474	525	DEG10130376	polA	DNA polymerase I, 3' --> 5' polymerase, 5' --> 3' and 3'--> 5' exonuclease	Acinetobacter baylyi ADP1
+OG0000302	20	20	46.6748	99	405	DEG10280418	-	5-aminolevulinate synthase	Sphingomonas wittichii RW1
+OG0000429	20	20	43.678	97	71.6	DEG10200004	rpsT	30S ribosomal protein S20	Caulobacter crescentus
+OG0000321	20	20	32.3784	97.95	145	DEG10050599	truA	tRNA pseudouridine synthase A	Haemophilus influenzae Rd KW20
